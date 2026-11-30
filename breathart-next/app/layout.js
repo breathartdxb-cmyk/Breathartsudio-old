@@ -1,5 +1,5 @@
 import './globals.css';
-import { Inter, Outfit, Playfair_Display, Great_Vibes } from 'next/font/google';
+import localFont from 'next/font/local';
 import dynamic from 'next/dynamic';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -13,32 +13,34 @@ const PopupForm = dynamic(() => import('@/components/PopupForm'));
 const ScrollTopButton = dynamic(() => import('@/components/ScrollTopButton'));
 const PaymentFloat = dynamic(() => import('@/components/PaymentFloat'));
 
-// Self-hosted Google Fonts via next/font — eliminates render-blocking external CSS
-const inter = Inter({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
+// Fonts are stored in the repo (app/fonts) so builds never need to download
+// from Google Fonts. Variable woff2 files cover every weight we use.
+const inter = localFont({
+  src: './fonts/inter.woff2',
+  weight: '300 700',
   display: 'swap',
   variable: '--font-inter',
 });
 
-const outfit = Outfit({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700', '800'],
+const outfit = localFont({
+  src: './fonts/outfit.woff2',
+  weight: '300 800',
   display: 'swap',
   variable: '--font-outfit',
 });
 
-const playfairDisplay = Playfair_Display({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
-  style: ['normal', 'italic'],
+const playfairDisplay = localFont({
+  src: [
+    { path: './fonts/playfair.woff2', weight: '400 900', style: 'normal' },
+    { path: './fonts/playfair-italic.woff2', weight: '400 900', style: 'italic' },
+  ],
   display: 'swap',
   variable: '--font-playfair',
 });
 
-const greatVibes = Great_Vibes({
-  subsets: ['latin'],
-  weight: ['400'],
+const greatVibes = localFont({
+  src: './fonts/great-vibes.woff2',
+  weight: '400',
   display: 'swap',
   variable: '--font-great-vibes',
 });
