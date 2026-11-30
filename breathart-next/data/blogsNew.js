@@ -1368,4 +1368,75 @@ We hand-edit your photos with soft, natural tones, keeping your baby's real feat
 
 Ready to book? See our [newborn photography in Dubai](/newborn-photography-dubai) page or message us on WhatsApp at **+971 52 640 0679** with your due date. Looking for a gift for new parents? A [newborn photoshoot gift voucher](/blog/newborn-photoshoot-gift-voucher-dubai) is the perfect baby shower present.`,
   },
+  {
+    slug: 'uae-national-day-event-photography',
+    title: 'UAE National Day Event Photography: Covering Eid Al Etihad Celebrations Across the UAE',
+    metaTitle: 'National Day Event Photographer Dubai & UAE | BreathART',
+    metaDescription: 'Photo and video for Eid Al Etihad celebrations in Dubai and across the UAE: company events, schools, communities and family gatherings. Book early.',
+    category: 'Event',
+    date: 'November 30, 2026',
+    image: '/assets/gallery/event/WhatsApp_Image_2026-06-25_at_17.28.30.webp',
+    faqs: [
+      {
+        q: 'Do you cover UAE National Day events outside Dubai?',
+        a: 'Yes. BreathART is based in Al Qusais, Dubai, and our photo and video team covers National Day events across the UAE, including Abu Dhabi, Sharjah and the Northern Emirates. A travel charge may apply, depending on the location.',
+      },
+      {
+        q: 'How early should we book a photographer for National Day?',
+        a: 'As early as possible. The days around 2 December are among the busiest of the year for event photographers in the UAE. Send your date, venue and hours on WhatsApp at +971 52 640 0679 and we will confirm availability and a written quote.',
+      },
+      {
+        q: 'Can you deliver photos on the same day for social media?',
+        a: 'Yes, same-day selects can be planned for company and school events so your team can post on social media while the celebration is still trending. Mention it when you book so we include it in the plan and the quote.',
+      },
+    ],
+    content: `Eid Al Etihad, the **UAE National Day on 2 December**, is a day of pride for everyone who lives in the Emirates. Companies, schools, hotels, communities and families all celebrate, and the photos and videos from the day are shared for weeks afterwards. This guide explains what to plan for **UAE National Day event photography**, from office celebrations to school assemblies and family gatherings. It is written by **BreathART Photography Studio**, a photo and video team from Al Qusais, Dubai, covering events across the UAE.
+
+![Elegant outdoor event setup with white chairs, floral centrepieces and table settings, photographed by BreathART](/assets/gallery/event/WhatsApp_Image_2026-06-25_at_17.28.30.webp)
+
+## National Day events we photograph
+
+* **Company celebrations**: office decorations, team photos in national colours, flag ceremonies, traditional performances and lunches
+* **School events**: assemblies, children in traditional dress, performances and class photos
+* **Hotel, mall and community events**: stages, guests, activities and brand moments
+* **Government and corporate gatherings**: speeches, VIP arrivals and group photos
+* **Family celebrations**: three generations in traditional dress, home gatherings and children with flags
+
+## Why professional photos matter on National Day
+
+National Day posts are some of the most-shared content of the year in the UAE. Companies use the photos on **LinkedIn, Instagram, the company website and internal newsletters**, and schools share them with parents. A professional team captures the energy of the celebration, keeps the brand and the national colours looking their best under any light, and makes sure the key moments, such as the anthem, the speeches and the group photo, are not missed.
+
+## How to plan your National Day event photography
+
+* **Share the programme** with times for the anthem, speeches, performances and the group photo
+* **Plan a group photo** early in the event, while everyone is still fresh and in place
+* **Decide on same-day photos** if your team wants to post during the celebration
+* **Think about video**: a short highlight film works very well for Reels and LinkedIn
+* **Name one contact person** on the day who knows the guests and the schedule
+
+## Respecting the flag and national symbols
+
+The UAE flag and national symbols are treated with respect in every photo. We use the national colours in decorations, outfits and flowers, and photograph flags properly displayed: never on the floor, never covering a seat and never used as a wrap.
+
+![Newborn baby in a traditional Emirati-style outfit with lanterns, a dallah and dates, a heritage setup by BreathART in Dubai](/assets/gallery/newborn/breathart-emirati-newborn-dubai.webp)
+
+## Family National Day photos
+
+Not only companies celebrate. Many families book a **National Day family or newborn session** in traditional dress or national colours, in our Al Qusais studio or at home. Read our [UAE National Day photoshoot ideas for families and newborns](/blog/uae-national-day-photoshoot-dubai).
+
+## Book early
+
+The days around **2 December** are among the busiest of the year for photographers in the UAE. Send your **date, venue, hours and whether you need photo, video or both** as early as possible, and we reply with a clear written quote.
+
+## Why choose BreathART
+
+* Photo and video from one team
+* Company, school, community and family events across the UAE
+* Same-day photos for social media on request
+* Lady photographer on request for ladies-only events
+* Clear written quotes
+* Rated **4.7 on Google**
+
+See our [events page](/services/events), [corporate photography](/services/corporate) and the guides to [event photography in Dubai](/blog/event-photography-services-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Message us on WhatsApp at **+971 52 640 0679** to book your National Day coverage.`,
+  },
 ];
