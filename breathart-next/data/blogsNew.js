@@ -1261,4 +1261,111 @@ Planning an event in Dubai too? Read our [event photography services in Dubai](/
 
 Send your **date, venue and hours** on WhatsApp at **+971 52 640 0679** for a quote for your Abu Dhabi event.`,
   },
+  {
+    slug: 'newborn-photoshoot-dubai-guide',
+    title: 'Newborn Photoshoot in Dubai: The Complete Guide for Parents',
+    metaTitle: 'Newborn Photoshoot Dubai: Complete Parent Guide | BreathART',
+    metaDescription: 'Everything about a newborn photoshoot in Dubai: best age, when to book, studio or home, what to bring, safety, themes and prices from AED 499.',
+    category: 'Newborn',
+    date: 'November 30, 2026',
+    image: '/assets/services/newborn/newborn-and-maternity/lp-star-swing.webp',
+    faqs: [
+      {
+        q: 'What is the best age for a newborn photoshoot in Dubai?',
+        a: 'The best time is within the first 5 to 14 days after birth. Babies sleep deeply and curl up naturally at this age, which makes the classic sleepy, curled newborn poses possible. Older babies can still be photographed, with more awake and family-style photos.',
+      },
+      {
+        q: 'When should I book my newborn photographer?',
+        a: 'Book during pregnancy, ideally in the third trimester. We note your due date and then confirm the exact session date once your baby arrives, so you do not miss the first two weeks.',
+      },
+      {
+        q: 'How much does a newborn photoshoot cost in Dubai?',
+        a: 'At BreathART, newborn packages start from AED 499 (Basic). Silver Nest is AED 699, Golden Nest AED 999 and Diamond Nest AED 1,800. A travel charge may apply for home sessions, depending on your location, and you can pay with Tabby or Tamara.',
+      },
+    ],
+    content: `Planning a **newborn photoshoot in Dubai** and not sure where to start? This complete guide answers the questions new parents ask us most: the best age, when to book, studio or home, what to bring, how we keep babies safe, which themes to choose and what it costs. It is written by **BreathART Photography Studio**, a newborn and family studio in Al Qusais, Dubai, with home sessions across the UAE.
+
+![Newborn baby sleeping in a swing under a starry night backdrop, a setup by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/lp-star-swing.webp)
+
+## The best age for newborn photos
+
+The ideal time for a newborn photoshoot is **within the first 5 to 14 days** after birth. In these days babies sleep deeply, stay curled up as they were in the womb and settle easily into gentle poses. After about three weeks they are more awake, stretch out more and may have baby acne, so the classic sleepy poses become harder.
+
+Missed the first two weeks? Do not worry. Older babies still make beautiful photos: more awake expressions, family portraits and simple setups. Read our [newborn photography safety guide](/blog/newborn-photography-safety-guide-uae) to see how we handle babies of every age.
+
+## When to book
+
+**Book during pregnancy**, ideally in the third trimester. Share your due date with us on WhatsApp and we keep a place for you; once your baby arrives, you message us and we confirm the exact day. Popular months fill up, and babies do not always arrive on time, so early booking keeps the first two weeks free for your session.
+
+## Studio or home session?
+
+**Our studio in Al Qusais, Dubai** is kept warm and calm, with many themes, wraps, props and outfits ready. It is the best choice if you want several setups and a wide choice of themes.
+
+**A home session** means mum and baby stay comfortable in their own space. We bring lighting, props and wraps, and photograph newborn, family and sibling portraits at home, anywhere in the UAE including Abu Dhabi. A travel charge may apply, depending on your location. Read more in [at-home newborn photography in Dubai](/blog/at-home-newborn-photography-dubai).
+
+![Newborn baby girl sleeping in a soft peach wrap with a small white bow, photographed by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/th-peach-dream.webp)
+
+## How a newborn session goes
+
+* **We start with a warm room** and soft music, so your baby feels calm and sleepy
+* **Feeding and settling come first**: we pause whenever your baby needs a feed, a cuddle or a nappy change
+* **Gentle posing only**: our photographers are trained in newborn handling and never force a pose
+* **Setups one by one**: wraps, baskets, props and the themes you chose
+* **Family photos**: parents and siblings join for a few portraits, usually when the baby is most settled
+* **No rush**: newborn sessions follow the baby's rhythm, so allow plenty of time
+
+## What to bring
+
+* Enough milk or formula for two or three feeds, plus nappies and wipes
+* A pacifier if your baby uses one
+* Simple, solid-colour clothes for parents and siblings (cream, white, beige or soft pastels work beautifully)
+* Any special item you want in the photos: a name sign, a family heirloom, a hospital bracelet
+* For home sessions, a warm room and a little space near a window
+
+## Safety comes first
+
+Safety is the most important part of any newborn shoot. At BreathART, every pose is handled by photographers trained in newborn safety, the studio is kept warm and clean, and a parent or our team keeps a hand close at all times. Some poses you see online are made by combining two photos, where the baby is always supported. Ask any newborn photographer how they handle safety before you book; our [how to choose a newborn photographer in Dubai](/blog/how-to-choose-newborn-photographer-dubai) guide lists the questions to ask.
+
+## Themes and ideas
+
+From soft neutrals to festive and seasonal setups, there is a theme for every family:
+
+* **Soft and classic**: cream wraps, natural baskets, simple bows
+* **Floral**: flower swings and pastel wraps
+* **Night sky and moons**: stars, clouds and swings
+* **Playful themes**: little wizards, teddies, bunnies and storybook setups
+* **Cultural and seasonal**: Emirati heritage, Ramadan, National Day and Christmas setups
+
+![Newborn baby in a knitted hat, tiny glasses and a striped wrap in a playful wizard-themed setup by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/th-little-wizard.webp)
+
+See more in [newborn photoshoot themes and ideas in Dubai](/blog/newborn-photoshoot-themes-ideas-dubai).
+
+## Newborn photoshoot prices in Dubai
+
+At BreathART, newborn packages start from **AED 499**:
+
+* **Basic**: AED 499
+* **Silver Nest**: AED 699
+* **Golden Nest**: AED 999
+* **Diamond Nest**: AED 1,800
+
+Bigger packages include more edited photos and setups. A travel charge may apply for home sessions, depending on your location, and you can split the payment with **Tabby or Tamara**. For a full comparison, read the [newborn photoshoot price guide](/blog/newborn-photoshoot-price-dubai).
+
+![Smiling newborn baby in an orange wrap on a flower swing, photographed by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/th-floral-swing.webp)
+
+## After the session
+
+We hand-edit your photos with soft, natural tones, keeping your baby's real features; read about our [natural newborn photo editing](/blog/natural-newborn-photo-editing-dubai). You receive a gallery ready to share, print and keep, and you can add prints, frames or an album.
+
+## Why parents choose BreathART
+
+* Studio in Al Qusais, Dubai, and home sessions across the UAE
+* Photographers trained in newborn safety
+* Many themes, props and outfits included in the session
+* Lady photographer on request
+* Packages from AED 499, with Tabby or Tamara
+* Rated **4.7 on Google**
+
+Ready to book? See our [newborn photography in Dubai](/newborn-photography-dubai) page or message us on WhatsApp at **+971 52 640 0679** with your due date. Looking for a gift for new parents? A [newborn photoshoot gift voucher](/blog/newborn-photoshoot-gift-voucher-dubai) is the perfect baby shower present.`,
+  },
 ];
