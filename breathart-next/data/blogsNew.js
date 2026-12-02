@@ -481,7 +481,7 @@ Message BreathART on WhatsApp at **+971 52 640 0679** with your due date and the
   {
     slug: 'natural-newborn-photo-editing-dubai',
     title: 'Natural Newborn Photo Editing: How BreathART Keeps Your Baby Looking Like Your Baby',
-    metaTitle: 'Natural Newborn Photography Dubai | Soft, Hand-Edited | BreathART',
+    metaTitle: 'Natural Newborn Photo Editing | Soft, Hand-Edited | BreathART',
     metaDescription: 'How BreathART edits newborn photos: natural skin tones, real texture and soft light — never plastic. Studio or home newborn shoots in Dubai from AED 499.',
     category: 'Newborn',
     date: 'October 27, 2026',

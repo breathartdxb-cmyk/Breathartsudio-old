@@ -9,7 +9,7 @@ export const blogs = [
     metaDescription: 'Looking for newborn photoshoot ideas in Dubai? Explore 8 popular themes, from Moon & Stars to Arabian Heritage, what is included in a session, and packages from AED 499.',
     category: 'Newborn',
     date: 'October 7, 2026',
-    content: `Choosing a theme is one of the most exciting parts of planning your baby's first photoshoot. The right setup turns beautiful photos into a story you will love looking back on for years. Here are the **newborn photoshoot themes** Dubai parents ask for most at BreathArt Studio, plus tips to pick the right one for your family.
+    content: `Choosing a theme is one of the most exciting parts of planning your baby's first photoshoot. The right setup turns beautiful photos into a story you will love looking back on for years. Here are the **newborn photoshoot themes** Dubai parents ask for most at BreathArt Studio, plus tips to pick the right one for your family. You can see every theme with sample photos on our [newborn photography Dubai](/newborn-photography-dubai) page.
 
 ## 1. Moon & Stars
 
@@ -270,90 +270,6 @@ Whether it's a high-profile corporate gala, a child's themed birthday party, or 
 
 **Planning an event in Dubai or the UAE?** Contact BreathArt Photography today to check availability and get a custom quote.`,
     image: '/assets/gallery/event/pexels-panditwiguna-2788487.webp',
-  },
-  {
-    slug: 'best-newborn-photographer-dubai',
-    title: 'Best Newborn Photographer in Dubai: A Complete Guide for New Parents',
-    metaTitle: 'Best Newborn Photographer in Dubai: A Complete Guide for New Parents | BreathArt Photography',
-    metaDescription: 'Searching for the best newborn photographer in Dubai? BreathArt Photography shares tips on timing, safety, posing, and what to expect from your newborn photoshoot in Dubai.',
-    category: 'Newborn',
-    date: 'July 3, 2026',
-    content: `Bringing your baby home is one of life's most precious moments — and it passes by faster than most parents expect. A professional **newborn photoshoot in Dubai** captures those fleeting first days: tiny fingers, soft skin, peaceful sleep, and the first family portraits together. If you're searching for the **best newborn photographer in Dubai**, this guide from **BreathArt Photography** covers everything you need to know — from timing and safety to posing styles and what to expect on the day.
-
-## Why Professional Newborn Photography Matters
-
-Newborns change dramatically in just days and weeks. The tiny, curled-up newborn look, umbilical cord stump, and that "fresh from the womb" softness only last for a short window. Professional **newborn photography in Dubai** is designed to:
-
-* Safely capture delicate poses with proper support and experience
-* Use soft, flattering lighting suited to a baby's sensitive skin
-* Create timeless, neutral-toned images that won't look dated in years to come
-* Document the entire family dynamic — parents, siblings, and grandparents — in one sitting
-
-Unlike casual phone photos, a professional **baby photographer in Dubai** understands posing safety, temperature control, and timing — all of which matter enormously with newborns.
-
-## When Should You Book a Newborn Shoot in Dubai?
-
-Timing is one of the most important factors in newborn photography:
-
-* **Best window:** 5–14 days after birth, when babies are still sleepy, curl easily into poses, and haven't yet developed baby acne or hair changes.
-* **Book early:** Many parents reserve their **newborn photographer in Dubai** during pregnancy (around 28–32 weeks) to guarantee availability, since babies can arrive earlier or later than expected.
-* **Flexible scheduling:** A good studio should offer flexible rescheduling since exact birth dates are unpredictable.
-
-At BreathArt Photography, we recommend booking your session in advance and confirming exact dates as soon as your baby arrives.
-
-## What to Expect During a Newborn Photoshoot
-
-A typical **newborn photoshoot in Dubai** with BreathArt Photography includes:
-
-1. **A relaxed, baby-led pace** — sessions can take 2–3 hours to allow time for feeding, soothing, and settling between setups.
-2. **A warm, comfortable studio environment** (or your own home, if you prefer an in-home session) kept at a baby-friendly temperature.
-3. **A mix of posed and lifestyle shots** — from classic curled poses to natural, candid family moments.
-4. **Safety-first handling** — props and poses are arranged with the baby always supported, often using composite techniques for more elaborate setups.
-5. **Wardrobe and prop options** — wraps, headbands, baskets, and neutral backdrops, often discussed with parents beforehand.
-
-## Studio vs. At-Home Newborn Photography in Dubai
-
-Many parents ask whether to book a studio session or an **at-home newborn photoshoot in Dubai**. Both have advantages:
-
-* **Studio sessions** offer controlled lighting, a wider variety of backdrops and props, and a dedicated space designed specifically for newborn safety.
-* **At-home sessions** allow babies to stay in a familiar environment (less travel stress for newborns and recovering mothers) and naturally include the nursery, favorite blankets, or family pets in the images.
-
-BreathArt Photography offers both options, so parents can choose what feels most comfortable for their family.
-
-## Tips for Parents Preparing for a Newborn Shoot
-
-* **Time it around feeding** — a full, sleepy baby is easier to photograph than a hungry, fussy one.
-* **Keep the room warm** — babies settle into poses more easily when comfortable, so studios are kept noticeably warmer than usual.
-* **Avoid major outings the day before** — overstimulated babies may struggle to settle for the session.
-* **Plan simple, neutral outfits** for parents and siblings — solid colors and soft tones photograph better than busy patterns.
-* **Trim baby's nails beforehand** — small detail, but it helps with close-up hand and foot shots.
-
-## What Makes a Great Newborn Photographer in Dubai
-
-When searching for the **best newborn photographer in Dubai**, look for:
-
-* A portfolio with genuine safety-conscious posing (not just aesthetically pleasing but technically sound)
-* Experience handling newborns calmly, including knowledge of soothing techniques
-* Clear hygiene and safety practices in the studio
-* Flexible session timing given how unpredictable newborn schedules are
-* A style that matches what you want — light and airy, warm and moody, or natural lifestyle photography
-
-## Why Choose BreathArt Photography for Your Newborn Shoot
-
-At **BreathArt Photography**, newborn sessions are handled with patience, safety, and an artistic eye. Our approach includes:
-
-* Calm, baby-paced sessions with no rushed posing
-* Both studio and at-home newborn photography options across Dubai and the UAE
-* A soft, timeless editing style that keeps focus on your baby and family
-* Flexible rescheduling to work around your baby's actual arrival date
-* Packages that can include parents, siblings, and even pets in the session
-
-## Final Thoughts
-
-Your baby's newborn days are unrepeatable — soft, sleepy, and over before you know it. Choosing the **best newborn photographer in Dubai** means trusting someone who combines safe handling with genuine artistry to preserve these moments forever. **BreathArt Photography** is here to guide you through every step, from booking to the final delivered gallery.
-
-**Expecting a baby or recently welcomed one home?** Get in touch with BreathArt Photography to book your newborn session in Dubai today.`,
-    image: '/assets/gallery/newborn/A98C22F0-2F0E-4A32-B285-1E23FB0AD1E3.webp',
   },
   {
     slug: 'corporate-photography-dubai-headshots',
