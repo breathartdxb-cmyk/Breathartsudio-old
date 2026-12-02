@@ -265,6 +265,15 @@ function FaqItem({ q, a }) {
   );
 }
  
+const guides = [
+  { href: '/blog/newborn-photoshoot-price-dubai', title: 'Newborn photoshoot prices in Dubai', text: 'What studio and home sessions cost, and what is included.' },
+  { href: '/blog/newborn-photography-safety-guide-uae', title: 'Is newborn photography safe?', text: 'How we pose, warm and handle babies during a session.' },
+  { href: '/blog/at-home-newborn-photography-dubai', title: 'At-home newborn sessions', text: 'How a home shoot works and how to get your room ready.' },
+  { href: '/blog/how-to-choose-newborn-photographer-dubai', title: 'How to choose a newborn photographer', text: 'Seven things to check before you book anyone.' },
+  { href: '/blog/newborn-photoshoot-themes-ideas-dubai', title: 'Newborn photoshoot themes', text: 'Popular setups Dubai parents choose, with photos.' },
+  { href: '/blog/newborn-photographer-abu-dhabi', title: 'Newborn photographer in Abu Dhabi', text: 'Home sessions for families in Abu Dhabi.' },
+];
+
 export default function NewbornLandingPage() {
   return (
     <main className={styles.page}>
@@ -556,9 +565,26 @@ export default function NewbornLandingPage() {
         </div>
       </section>
  
+      {/* ---------- Guides for parents ---------- */}
+      <section className={styles.section}>
+        <div className={styles.center}>
+          <span className={styles.eyebrow}>Guides for parents</span>
+          <h2 className={styles.h2}>Planning your newborn photoshoot</h2>
+        </div>
+        <ul className={styles.guides}>
+          {guides.map((g) => (
+            <li key={g.href}>
+              <Link href={g.href} className={styles.guide}>
+                <strong>{g.title}</strong>
+                <span>{g.text}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       {/* ---------- Final CTA ---------- */}
       <section className={styles.final}>
-        alt="Newborn photoshoot in Dubai by BreathART"
         <div className={styles.finalInner}>
           <h2>They&apos;ll only be this small once.</h2>
           <p>Book your newborn photoshoot in Dubai today. Packages from {STARTING_PRICE}.</p>
