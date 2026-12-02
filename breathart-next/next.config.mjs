@@ -21,6 +21,12 @@ const nextConfig = {
         destination: '/newborn-photography-dubai',
         permanent: true,
       },
+      // Old blog that competed with the newborn page for the same searches
+      {
+        source: '/blog/best-newborn-photographer-dubai',
+        destination: '/newborn-photography-dubai',
+        permanent: true,
+      },
     ];
   },
 };
