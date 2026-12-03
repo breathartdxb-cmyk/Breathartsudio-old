@@ -46,7 +46,7 @@ const MAPS_LINK =
 const OPENING_HOURS = '';
  
 const trustPoints = [
-  { icon: Star, text: '5+ Years Experience' },
+  { icon: Star, text: '12+ Years Experience' },
   { icon: Users, text: 'Female Photographer on Request' },
   { icon: Shield, text: 'Trained Newborn Photographers' },
   { icon: Wallet, text: 'Transparent Pricing' },
