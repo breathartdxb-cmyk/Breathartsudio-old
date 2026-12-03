@@ -660,7 +660,7 @@ export default function NewbornMaternityPage() {
 
         {/* Trust Points */}
         {[
-          { text: '5+ Years Experience', icon: 'fas fa-award' },
+          { text: '12+ Years Experience', icon: 'fas fa-award' },
           { text: 'Premium Quality', icon: 'fas fa-gem' },
           { text: 'Female Staff', icon: 'fas fa-female' },
           { text: 'Trained Photographers', icon: 'fas fa-baby' },
