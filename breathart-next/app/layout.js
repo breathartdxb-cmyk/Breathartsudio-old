@@ -91,6 +91,7 @@ export const metadata = {
     google: '6aDKn65egxmkQVXrF4P7RBf-S6vlIN3LXdA2h-NmJb0',
     other: {
       'p:domain_verify': '938f33cbf4b86a690523ea5a85b7a397',
+      'localplanet-verify': 'lpv-9f6d6a4a0bbf2033aec9',
     },
   },
   robots: {
