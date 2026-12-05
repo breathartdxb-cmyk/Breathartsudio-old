@@ -29,7 +29,7 @@ const allServices = [
   { label: 'Newborn & Maternity', href: '/newborn-photography-dubai' },
   { label: 'Family & Cake Smash', href: '/services/family-couple' },
   { label: 'Wedding', href: '/services/wedding' },
-  { label: 'Corporate', href: '/services/corporate' },
+  { label: 'Corporate & Events', href: '/services/corporate' },
   { label: 'Events', href: '/services/events' },
   { label: 'Videography', href: '/services/videography' },
   { label: 'Real Estate & Commercial', href: '/services/real-estate' },
