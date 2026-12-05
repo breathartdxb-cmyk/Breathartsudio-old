@@ -37,7 +37,7 @@ export default function Footer() {
                 <Link href="/services/wedding">Wedding Photography</Link>
               </li>
               <li>
-                <Link href="/services/corporate">Corporate &amp; Commercial</Link>
+                <Link href="/services/corporate">Corporate &amp; Events</Link>
               </li>
               <li>
                 <Link href="/services/events">Events &amp; Printing</Link>
