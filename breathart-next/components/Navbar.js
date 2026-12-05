@@ -200,7 +200,7 @@ export default function Navbar() {
         { heading: 'Wedding & Romance', href: '/services/wedding' },
         { heading: 'Family & Couple', href: '/services/family-couple' },
         { heading: 'Events By BreathArt', href: '/services/events' },
-        { heading: 'Corporate Photography', href: '/services/corporate' },
+        { heading: 'Corporate & Events', href: '/services/corporate' },
         { heading: 'Real Estate Showcase', href: '/services/real-estate' },
         { heading: 'Videography Films', href: '/services/videography' },
         { heading: 'Gifts & Vouchers', href: '/services/gifts' }
@@ -245,7 +245,7 @@ export default function Navbar() {
                       <span className="mega-desc" style={{ color: '#000', fontSize: '0.9rem', fontWeight: '600' }}>Family &amp; Couple</span>
                     </Link>
                     <Link href="/services/corporate" style={{ padding: '0.25rem 0', display: 'block' }}>
-                      <span className="mega-desc" style={{ color: '#000', fontSize: '0.9rem', fontWeight: '600' }}>Corporate</span>
+                      <span className="mega-desc" style={{ color: '#000', fontSize: '0.9rem', fontWeight: '600' }}>Corporate &amp; Events</span>
                     </Link>
                     <Link href="/services/real-estate" style={{ padding: '0.25rem 0', display: 'block' }}>
                       <span className="mega-desc" style={{ color: '#000', fontSize: '0.9rem', fontWeight: '600' }}>Real Estate</span>
