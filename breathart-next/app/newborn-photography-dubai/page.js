@@ -350,8 +350,8 @@ export default function NewbornLandingPage() {
         <div className={styles.heroMedia}>
           <div className={styles.heroImgMain}>
             <Image
-              src={`${IMG}lp-hero-sleeping.webp`}
-              alt="Sleeping newborn in a white hat in a cosy basket, photographed in Dubai"
+              src={`${IMG}lp-hero-newborn-wrap.webp`}
+              alt="Newborn baby wrapped in a soft muslin cloth, photographed by BreathART in Dubai"
               fill
               priority
               sizes="(max-width: 900px) 100vw, 45vw"
