@@ -647,7 +647,7 @@ BreathART Photography Studio is in **Al Qusais, Dubai**, and photographs familie
   {
     slug: 'pre-wedding-photoshoot-dubai',
     title: 'Pre-Wedding Photoshoot in Dubai: Best Locations, Outfits & Packages',
-    metaTitle: 'Pre-Wedding Photoshoot Dubai | Locations & Packages from AED 499',
+    metaTitle: 'Pre-Wedding Shoot Ideas Dubai: Locations, Timing & Outfits Guide',
     metaDescription: 'Plan your pre-wedding or engagement photoshoot in Dubai: the best locations, when to shoot, what to wear and BreathART couple packages from AED 499.',
     category: 'Wedding',
     date: 'October 30, 2026',
@@ -666,7 +666,7 @@ BreathART Photography Studio is in **Al Qusais, Dubai**, and photographs familie
         a: 'October to April is the most comfortable season. Shoot in the hour before sunset (golden hour) or early morning for soft light and fewer crowds.',
       },
     ],
-    content: `A **pre-wedding photoshoot in Dubai** is the perfect way to celebrate your engagement — and to feel relaxed in front of the camera before the big day. This guide covers the best locations, timing, outfits and what a shoot costs with **BreathART Photography Studio**.
+    content: `A **pre-wedding photoshoot in Dubai** is the perfect way to celebrate your engagement — and to feel relaxed in front of the camera before the big day. This guide covers the best locations, timing, outfits and what a shoot costs with **BreathART Photography Studio**. To book, see our [pre-wedding photoshoot Dubai](/services/wedding#pre-wedding) packages.
 
 ## Best pre-wedding photoshoot locations in Dubai
 
@@ -711,7 +711,7 @@ Pay by card or cash, or split it with Tabby or Tamara. See all [couple packages]
 * Female photographer on request
 * Rated 4.8 on Google
 
-Planning the wedding itself? See our [wedding photography service](/services/wedding) and our guide to the [top wedding photography locations in Dubai](/blog/top-wedding-photography-locations-dubai-uae). Message us on WhatsApp at **+971 52 640 0679** with your date and favourite location.`,
+Ready to book? See our [pre-wedding and wedding photography](/services/wedding) page and our guide to the [top wedding photography locations in Dubai](/blog/top-wedding-photography-locations-dubai-uae). Message us on WhatsApp at **+971 52 640 0679** with your date and favourite location.`,
   },
     {
     slug: 'wedding-photographer-dubai-cost',
