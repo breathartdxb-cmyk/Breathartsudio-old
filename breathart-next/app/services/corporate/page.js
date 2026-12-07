@@ -1,7 +1,5 @@
-
-import ServiceLanding from '@/components/ServiceLanding';
-import { pages } from '@/data/servicePages';
+import CorporateLanding from '@/components/CorporateLanding';
 
 export default function Page() {
-  return <ServiceLanding data={pages.corporate} />;
+  return <CorporateLanding />;
 }
