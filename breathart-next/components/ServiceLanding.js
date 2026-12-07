@@ -67,7 +67,7 @@ export default function ServiceLanding({ data }) {
           </div>
           <ul className={s.trust}>
             <li>
-              <span className={home.stars}>★★★★★</span> 4.8 · 48 Google reviews
+              <span className={home.stars}>★★★★★</span> 4.8 · 66 Google reviews
             </li>
             <li>Dubai &amp; Abu Dhabi</li>
             {d.priceFrom ? <li>From AED {d.priceFrom}</li> : <li>Custom quotes</li>}
@@ -93,6 +93,56 @@ export default function ServiceLanding({ data }) {
           ))}
         </div>
       </section>
+
+      {d.guide && (
+        <section id={d.guide.id} className={`${home.section} ${home.tinted}`}>
+          <div className={home.sectionHead}>
+            <p className={home.eyebrow}>{d.guide.eyebrow}</p>
+            <h2 className={home.h2}>{d.guide.title}</h2>
+            {d.guide.lead && <p className={home.lead}>{d.guide.lead}</p>}
+          </div>
+          <div className={`${s.offerGrid} ${s.guideGrid}`}>
+            {d.guide.blocks.map((b) => (
+              <div key={b.title} className={s.offer}>
+                <h3>{b.title}</h3>
+                <ul className={s.guideList}>
+                  {b.items.map((it) => (
+                    <li key={it}>{it}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          {d.guide.packages && (
+            <>
+              <h3 className={s.guideSub}>Packages</h3>
+              <div className={`${s.offerGrid} ${s.guideGrid}`}>
+                {d.guide.packages.map((pk) => (
+                  <div key={pk.name} className={s.offer}>
+                    <span className={home.reasonNum}>{pk.name}</span>
+                    <h3>{pk.price}</h3>
+                    <ul className={s.guideList}>
+                      {pk.items.map((it) => (
+                        <li key={it}>{it}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
+          <div className={home.ctaRow} style={{ justifyContent: 'center', marginTop: '2rem' }}>
+            <a href={wa(msg)} target="_blank" rel="noopener noreferrer" className={home.btnGold}>
+              Book a couple shoot
+            </a>
+            {d.guide.more && (
+              <Link href={d.guide.more.href} className={home.linkDark}>
+                {d.guide.more.label} →
+              </Link>
+            )}
+          </div>
+        </section>
+      )}
 
       {d.giftCards && <GiftCards cards={d.giftCards} />}
 
