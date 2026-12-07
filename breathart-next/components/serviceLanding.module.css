@@ -9,7 +9,7 @@
 .overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(20, 12, 9, 0.6) 0%, rgba(20, 12, 9, 0.35) 38%, rgba(20, 12, 9, 0.9) 100%);
+  background: linear-gradient(180deg, rgba(20, 12, 9, 0.5) 0%, rgba(20, 12, 9, 0.22) 40%, rgba(20, 12, 9, 0.88) 100%);
 }
 .heroContent {
   position: relative;
@@ -240,5 +240,16 @@
 @media (max-width: 640px) {
   .guideGrid {
     grid-template-columns: 1fr;
+  }
+}
+.heroMob {
+  display: none;
+}
+@media (max-width: 700px) {
+  .heroDesk {
+    display: none;
+  }
+  .heroMob {
+    display: block;
   }
 }

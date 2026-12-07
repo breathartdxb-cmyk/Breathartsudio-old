@@ -51,7 +51,10 @@ export default function ServiceLanding({ data }) {
 
       {/* Hero */}
       <section className={s.hero}>
-        <Image src={d.hero.src} alt={d.hero.alt} fill priority sizes="100vw" style={{ objectFit: 'cover', objectPosition: d.hero.pos || 'center' }} />
+        <Image src={d.hero.src} alt={d.hero.alt} fill priority sizes="100vw" quality={90} className={d.heroMobile ? s.heroDesk : undefined} style={{ objectFit: 'cover', objectPosition: d.hero.pos || 'center' }} />
+        {d.heroMobile && (
+          <Image src={d.heroMobile.src} alt={d.heroMobile.alt} fill priority sizes="100vw" quality={90} className={s.heroMob} style={{ objectFit: 'cover', objectPosition: d.heroMobile.pos || 'center' }} />
+        )}
         <div className={s.overlay} />
         <div className={s.heroContent}>
           <p className={home.heroEyebrow}>{d.eyebrow}</p>
@@ -67,7 +70,7 @@ export default function ServiceLanding({ data }) {
           </div>
           <ul className={s.trust}>
             <li>
-              <span className={home.stars}>★★★★★</span> 4.8 · 66 Google reviews
+              <span className={home.stars}>★★★★★</span> 4.8 on Google
             </li>
             <li>Dubai &amp; Abu Dhabi</li>
             {d.priceFrom ? <li>From AED {d.priceFrom}</li> : <li>Custom quotes</li>}
@@ -234,6 +237,8 @@ export default function ServiceLanding({ data }) {
         </div>
       </section>
 
+      {!d.hideReviews && (
+        <>
       {/* Reviews */}
       <section className={home.section}>
         <div className={home.sectionHead}>
@@ -252,6 +257,8 @@ export default function ServiceLanding({ data }) {
           ))}
         </div>
       </section>
+        </>
+      )}
 
       {/* FAQ */}
       <section className={`${home.section} ${home.tinted}`}>
