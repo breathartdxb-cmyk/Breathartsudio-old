@@ -253,3 +253,11 @@
     display: block;
   }
 }
+@media (min-width: 641px) {
+  .guideTwo {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

@@ -104,7 +104,7 @@ export default function ServiceLanding({ data }) {
             <h2 className={home.h2}>{d.guide.title}</h2>
             {d.guide.lead && <p className={home.lead}>{d.guide.lead}</p>}
           </div>
-          <div className={`${s.offerGrid} ${s.guideGrid}`}>
+          <div className={`${s.offerGrid} ${s.guideGrid} ${d.guide.blocks.length === 2 ? s.guideTwo : ''}`}>
             {d.guide.blocks.map((b) => (
               <div key={b.title} className={s.offer}>
                 <h3>{b.title}</h3>
