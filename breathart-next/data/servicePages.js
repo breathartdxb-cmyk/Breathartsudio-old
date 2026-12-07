@@ -19,7 +19,9 @@ export const pages = {
     lead: 'Pre-wedding and couple photoshoots at Dubai’s best locations, plus nikah, wedding day and engagement photography and films — by a calm, experienced BreathART team. Couple shoots from AED 499.',
     waMessage: "Hi BreathART! I'd like a quote for a pre-wedding / wedding photoshoot.",
     priceFrom: 499,
-    hero: { ...img(`${W}breathart-pre-wedding-dubai.webp`, 'Couple pre-wedding photoshoot in Downtown Dubai by BreathART'), pos: 'center 30%' },
+    hero: { ...img(`${W}breathart-pre-wedding-hero-tram-dubai.webp`, 'Pre-wedding couple on a vintage red tram in Downtown Dubai by BreathART'), pos: 'center 40%' },
+    heroMobile: { ...img(`${W}breathart-pre-wedding-hero-burj-khalifa.webp`, 'Pre-wedding couple with the Burj Khalifa behind them, by BreathART'), pos: 'center 35%' },
+    hideReviews: true,
     offerTitle: 'Pre-wedding, couple and wedding coverage',
     offerLead: 'Choose a couple shoot, wedding photography, a film or all of them — for one session or your whole celebration.',
     offerings: [
@@ -53,15 +55,6 @@ export const pages = {
             'Golden hour before sunset gives the softest light',
             'Early morning means empty streets and fewer crowds',
             'Some locations need a permit; we advise you when you book',
-          ],
-        },
-        {
-          title: 'What to wear',
-          items: [
-            'Two outfits work well: one elegant, one casual',
-            'Coordinate colours rather than matching exactly',
-            'Flowing dresses look beautiful in the desert breeze',
-            'Bring comfortable shoes for walking between spots',
           ],
         },
       ],
