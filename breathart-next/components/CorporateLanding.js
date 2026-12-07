@@ -6,8 +6,6 @@ const A = '/assets/corporate-events/';
 const WA = 'https://wa.me/971526400679?text=' + encodeURIComponent("Hi BreathART! I'd like a quote for corporate / event photography.");
 const TEL = 'tel:+971526400679';
 
-const events = ['YPO MENA', 'AI Everything Abu Dhabi', 'Dell Technologies Forum', 'Make it in the Emirates', 'Forex Expo Dubai', 'YDA', 'Emircom', 'CWS Infra'];
-
 const services = [
   { img: 'headshot-bw.webp', pos: 'center 25%', alt: 'Executive headshot', t: 'Executive headshots', d: 'Polished portraits for LinkedIn, websites, press and company profiles.' },
   { img: 'team-meeting.webp', alt: 'Team at a meeting', t: 'Team & office photos', d: 'Consistent team headshots, group portraits and workplace culture.' },
@@ -155,11 +153,6 @@ export default function CorporateLanding() {
           </div>
         </div>
       </section>
-
-      <div className="ce-w ce-strip">
-        <span style={{ fontSize: 11, letterSpacing: 3, color: '#8E8177' }}>EVENTS WE&apos;VE FILMED</span>
-        <div className="ce-strip-names ce-serif">{events.map((e) => <span key={e}>{e}</span>)}</div>
-      </div>
 
       <div className="ce-w ce-stats">
         <div><span className="ce-serif ce-stat">4.9★</span><span className="ce-lbl">RATED ON GOOGLE</span></div>
