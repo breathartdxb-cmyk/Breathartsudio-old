@@ -36,7 +36,7 @@ export const pages = {
       id: 'pre-wedding',
       eyebrow: 'Pre-wedding photoshoot Dubai',
       title: 'Plan your pre-wedding or couple shoot',
-      lead: 'Everything couples ask before a pre-wedding photoshoot in Dubai: where to shoot, when, what to wear and what it costs.',
+      lead: 'Everything couples ask before a pre-wedding photoshoot in Dubai: where to shoot, when to go and what it costs.',
       blocks: [
         {
           title: 'Best locations in Dubai',
