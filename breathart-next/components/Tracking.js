@@ -26,6 +26,37 @@ const CLARITY_ID = 'yf0xwl0vdr';
 // Google Analytics 4 — property "BreathArt", web stream "BreathArt studio"
 const GA4_ID = 'G-3F0TEP3BPX';
 
+// Meta Pixel — dataset "newborn" (used for Meta retargeting audiences)
+const META_PIXEL_ID = '1498346198155779';
+
+function ensureFbq() {
+  if (typeof window === 'undefined') return;
+  if (window.__baFbqReady) return;
+  if (!window.fbq) {
+    const n = (window.fbq = function () {
+      if (n.callMethod) n.callMethod.apply(n, arguments);
+      else n.queue.push(arguments);
+    });
+    if (!window._fbq) window._fbq = n;
+    n.push = n;
+    n.loaded = true;
+    n.version = '2.0';
+    n.queue = [];
+    const t = document.createElement('script');
+    t.async = true;
+    t.src = 'https://connect.facebook.net/en_US/fbevents.js';
+    document.head.appendChild(t);
+  }
+  window.fbq('init', META_PIXEL_ID);
+  window.__baFbqReady = true;
+}
+
+function sendFbq(...args) {
+  if (typeof window === 'undefined') return;
+  ensureFbq();
+  window.fbq(...args);
+}
+
 function ensureGtag() {
   if (typeof window === 'undefined') return;
   if (window.__baGtagReady) return;
@@ -57,11 +88,15 @@ export default function Tracking() {
 
   useEffect(() => { ensureGtag(); }, []);
 
+  // Meta Pixel page view on every page (including client-side navigation)
+  useEffect(() => { sendFbq('track', 'PageView'); }, [pathname]);
+
   // Form lead: the booking forms redirect to /thank-you after a successful submit
   useEffect(() => {
     if (pathname === '/thank-you') {
       sendConversion(`${ADS_ID}/${FORM_LABEL}`);
       sendGa4Event('generate_lead', { method: 'form' });
+      sendFbq('track', 'Lead');
     }
   }, [pathname]);
 
@@ -74,9 +109,11 @@ export default function Tracking() {
       if (href.includes('wa.me/') || href.includes('api.whatsapp.com')) {
         sendConversion(`${ADS_ID}/${WHATSAPP_LABEL}`);
         sendGa4Event('whatsapp_click', { page_path: window.location.pathname });
+        sendFbq('track', 'Contact', { method: 'whatsapp' });
       } else if (href.startsWith('tel:')) {
         sendConversion(`${ADS_ID}/${CALL_LABEL}`);
         sendGa4Event('phone_click', { page_path: window.location.pathname });
+        sendFbq('track', 'Contact', { method: 'phone' });
       }
     };
     document.addEventListener('click', onClick, true);
