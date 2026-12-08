@@ -9,7 +9,7 @@ export const newBlogs = [
     metaDescription: 'A simple checklist for your newborn photoshoot in Dubai: what to bring, how to prepare your baby, what to wear as parents and what BreathART provides.',
     category: 'Newborn',
     date: 'December 8, 2026',
-    image: '/assets/services/newborn/newborn-and-maternity/th-cream-cocoon.webp',
+    image: '/assets/services/newborn/newborn-and-maternity/newborn-checklist-hero-smile-bow.webp',
     faqs: [
       {
         q: 'What should I bring to a newborn photoshoot?',
