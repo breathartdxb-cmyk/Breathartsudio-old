@@ -69,7 +69,35 @@ export default async function BlogPostPage({ params }) {
     ],
   };
 
-  const isNewborn = blog.category === 'Newborn';
+  const CTA = {
+    Newborn: {
+      href: '/newborn-photography-dubai',
+      hero: 'See Newborn Packages from AED 499 →',
+      boxTitle: 'Planning your baby\'s newborn photoshoot?',
+      boxText: 'See our themes, sample photos and packages — studio in Al Qusais or a home session anywhere in the UAE.',
+      boxBtn: 'View Newborn Photography →',
+      endBtn: 'See Newborn Packages & Themes →',
+    },
+    Wedding: {
+      href: '/services/wedding',
+      hero: 'See Couple Packages from AED 499 →',
+      boxTitle: 'Planning a pre-wedding, proposal or couple shoot?',
+      boxText: 'See our real couple photos, the best Dubai locations and packages — plus nikah and full wedding coverage.',
+      boxBtn: 'View Wedding & Pre-Wedding Photography →',
+      endBtn: 'See Couple & Wedding Packages →',
+    },
+    Event: {
+      href: '/services/corporate',
+      hero: 'See Our Corporate & Event Work →',
+      boxTitle: 'Planning a conference, launch or company event?',
+      boxText: 'See our recent events, films and reels — photo and video from one team across Dubai, Abu Dhabi and the UAE.',
+      boxBtn: 'View Corporate & Event Photography →',
+      endBtn: 'Get an Event Photography Quote →',
+    },
+  };
+  CTA.Corporate = CTA.Event;
+  const cta = CTA[blog.category];
+  const isNewborn = Boolean(cta);
   const NB_STYLE = `
     .nb-cta-btn{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.75rem;padding:1rem 1.75rem;border-radius:999px;
       background:linear-gradient(135deg,#f6dfae 0%,#d9a66f 100%);color:#2b1a12 !important;font-weight:700;font-size:1.02rem;
@@ -128,8 +156,8 @@ export default async function BlogPostPage({ params }) {
             <span>Dubai, UAE</span>
           </div>
           {isNewborn && (
-            <Link href="/newborn-photography-dubai" className="nb-cta-btn">
-              See Newborn Packages from AED 499 →
+            <Link href={cta.href} className="nb-cta-btn">
+              {cta.hero}
             </Link>
           )}
         </div>
@@ -140,9 +168,9 @@ export default async function BlogPostPage({ params }) {
         <div className="post-content">
           {isNewborn && (
             <div className="nb-cta-box">
-              <p><strong>Planning your baby&apos;s newborn photoshoot?</strong> See our themes, sample photos and packages — studio in Al Qusais or a home session anywhere in the UAE.</p>
-              <Link href="/newborn-photography-dubai" className="nb-cta-btn">
-                View Newborn Photography →
+              <p><strong>{cta.boxTitle}</strong> {cta.boxText}</p>
+              <Link href={cta.href} className="nb-cta-btn">
+                {cta.boxBtn}
               </Link>
             </div>
           )}
@@ -169,8 +197,8 @@ export default async function BlogPostPage({ params }) {
             <h3 className="post-cta-title">Ready to capture your story?</h3>
             <p className="post-cta-desc">Our team is ready to help you plan the perfect session in our Dubai studio or at your home anywhere in the UAE.</p>
             {isNewborn && (
-              <Link href="/newborn-photography-dubai" className="nb-cta-btn" style={{ marginTop: 0, marginBottom: '1.25rem' }}>
-                See Newborn Packages & Themes →
+              <Link href={cta.href} className="nb-cta-btn" style={{ marginTop: 0, marginBottom: '1.25rem' }}>
+                {cta.endBtn}
               </Link>
             )}
             <a
