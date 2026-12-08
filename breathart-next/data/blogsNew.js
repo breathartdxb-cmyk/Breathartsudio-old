@@ -3,6 +3,261 @@
 
 export const newBlogs = [
   {
+    slug: 'newborn-photoshoot-checklist-dubai',
+    title: 'What to Bring to a Newborn Photoshoot in Dubai: A Simple Checklist for Parents',
+    metaTitle: 'Newborn Photoshoot Checklist Dubai: What to Bring & How to Prepare',
+    metaDescription: 'A simple checklist for your newborn photoshoot in Dubai: what to bring, how to prepare your baby, what to wear as parents and what BreathART provides.',
+    category: 'Newborn',
+    date: 'December 8, 2026',
+    image: '/assets/services/newborn/newborn-and-maternity/th-cream-cocoon.webp',
+    faqs: [
+      {
+        q: 'What should I bring to a newborn photoshoot?',
+        a: 'Just your baby, enough milk or formula for two feeds, nappies and wipes, a dummy if your baby uses one, and a spare outfit for parents. BreathART provides all wraps, outfits, props and themed setups.',
+      },
+      {
+        q: 'Do I need to buy outfits or props for my baby?',
+        a: 'No. Wraps, bonnets, headbands, baskets and themed setups are all provided and cleaned between sessions. You are welcome to bring something meaningful, like a family blanket or a name sign.',
+      },
+      {
+        q: 'How long does a newborn photoshoot take?',
+        a: 'Plan for around two to three hours. We follow your baby’s rhythm, so there is plenty of time for feeding, settling and cuddles.',
+      },
+      {
+        q: 'What should parents wear for the family photos?',
+        a: 'Soft, plain colours such as white, cream, beige or light grey work best. Avoid logos and busy patterns. Mums often feel most comfortable in a simple dress or a loose top.',
+      },
+      {
+        q: 'Can you come to our home instead?',
+        a: 'Yes. Our team brings lighting, props and outfits to your home anywhere in the UAE. A travel charge may apply depending on your location.',
+      },
+    ],
+    content: `A newborn photoshoot is easier than most parents expect. Your baby only needs to be fed, warm and comfortable, and our team takes care of everything else. This checklist covers what to bring, how to prepare your baby and what **BreathART Photography Studio** provides, so you can arrive relaxed.
+
+![Sleeping newborn curled in a cream cocoon during a BreathART studio session in Dubai](/assets/services/newborn/newborn-and-maternity/th-cream-cocoon.webp)
+
+## The quick checklist
+
+Pack a small bag the night before:
+
+* **Milk or formula** for two feeds, plus bottles if you use them
+* **Nappies and wipes**, more than you think you will need
+* **A dummy** if your baby already uses one
+* **Burp cloths** and a muslin
+* **A spare top for each parent**, just in case
+* **Snacks and water** for you
+* **Anything meaningful** you would like in the photos: a family blanket, a name sign, a hospital bracelet or your wedding rings
+
+That is all. Wraps, bonnets, headbands, baskets, outfits and themed setups are provided in the studio.
+
+## Choose the right age
+
+The first **5 to 14 days** are ideal. Babies sleep deeply and curl naturally into the classic newborn poses at this age. Book while you are still pregnant if you can, and message us when your baby arrives so we can fix the date. Older babies photograph beautifully too, so do not worry if you have missed that window.
+
+![Newborn baby held safely in a parent's hands, photographed by BreathART](/assets/services/newborn/newborn-and-maternity/lp-hands.webp)
+
+## How to prepare your baby on the day
+
+* **Keep your baby awake** for a little while before you leave home, so they are ready for a long sleep in the studio
+* **Feed on arrival**, not in the car. A full tummy at the start helps your baby settle quickly
+* **Dress your baby in a loose, front-opening outfit** that is easy to take off without waking them
+* **Skip lotions and oils** for a day or two before, so the skin photographs naturally
+
+Our studio in Al Qusais is kept warm, and our photographers are trained in newborn handling. We never force a pose, and parents can stay close throughout. Read more in our [newborn photography safety guide](/blog/newborn-photography-safety-guide-uae).
+
+## What parents should wear
+
+Most parents join a few family portraits at the end. Soft, plain colours look best next to a newborn:
+
+* White, cream, beige, blush or light grey
+* No logos, slogans or busy patterns
+* A simple dress or loose top for mum, a plain shirt or t-shirt for dad
+* Siblings in matching soft tones
+
+![Parents holding their newborn baby during a family portrait at BreathART](/assets/services/newborn/newborn-and-maternity/lp-family.webp)
+
+## Pick a theme before the day
+
+Choosing a theme in advance saves time on the day. Popular choices include soft cream wraps, the moon bowl, the cloud boat and seasonal setups. Browse our [newborn photoshoot themes](/blog/newborn-photoshoot-themes-ideas-dubai) and send us your favourites on WhatsApp.
+
+![Newborn sleeping in a moon bowl setup with stars, a popular BreathART theme](/assets/services/newborn/newborn-and-maternity/lp-moon-bowl.webp)
+
+## Studio or home?
+
+If travelling with a newborn feels like too much, we come to you. Our team brings lighting, props and outfits to your home anywhere in the UAE. See our [at-home newborn photography](/blog/at-home-newborn-photography-dubai) guide for how to prepare a room.
+
+## Packages
+
+Newborn packages start from **AED 499**, with Silver Nest at AED 699, Golden Nest at AED 999 and Diamond Nest at AED 1,800. You can split payments with Tabby or Tamara. See full details on our [newborn photography Dubai](/newborn-photography-dubai) page, then message us on WhatsApp at **+971 52 640 0679** with your due date.`,
+  },
+  {
+    slug: 'conference-exhibition-photography-dubai',
+    title: 'Conference & Exhibition Photography in Dubai: A Planning Guide for Event Teams',
+    metaTitle: 'Conference & Exhibition Photography Dubai | Planning Guide',
+    metaDescription: 'How to plan photo and video coverage for a conference, exhibition or launch in Dubai and Abu Dhabi: shot lists, timings, reels and delivery, from the BreathART events team.',
+    category: 'Event',
+    date: 'December 8, 2026',
+    image: '/assets/corporate-events/exhibition-crowd.webp',
+    faqs: [
+      {
+        q: 'How many photographers do we need for a conference?',
+        a: 'One photographer covers a single-stage conference with up to a few hundred guests. For multiple halls, an exhibition floor or photo plus video, plan for two or more people. We recommend the team size when we quote.',
+      },
+      {
+        q: 'Can we get photos during the event for social media?',
+        a: 'Yes. We can deliver a small set of edited photos during the event or the same evening, so your team can post while the event is still trending.',
+      },
+      {
+        q: 'Do you film conferences and exhibitions too?',
+        a: 'Yes. One BreathART team can cover photo, an event highlight film and vertical reels for Instagram, LinkedIn and TikTok from the same booking.',
+      },
+      {
+        q: 'Do you cover events in Abu Dhabi?',
+        a: 'Yes. We cover conferences, exhibitions and launches across Dubai, Abu Dhabi and the wider UAE.',
+      },
+    ],
+    content: `Conferences, exhibitions and product launches move fast. Speakers change every twenty minutes, the important handshake happens once, and your marketing team wants photos on LinkedIn before the coffee break ends. This guide explains how to plan coverage that gets you the right images, based on the events our team covers across Dubai and Abu Dhabi.
+
+![Visitors walking through an exhibition hall in Dubai, photographed by BreathART](/assets/corporate-events/exhibition-crowd.webp)
+
+## Start with what the photos are for
+
+Before you write a shot list, agree how the images will be used:
+
+* **Social media during the event:** a few strong photos within hours
+* **Press and partners:** speakers, VIPs and branded moments, delivered the next day
+* **Next year's marketing:** wide shots of a busy floor, engaged audiences and your brand on stage
+* **Sponsors:** clear photos of every sponsor's logo and stand
+
+This decides team size, delivery times and whether you need video as well.
+
+## Build a simple shot list
+
+Share these with your photographer before the day:
+
+* **Run of show** with stage times and speaker names
+* **VIP list** with photos, so nobody important is missed
+* **Must-have moments:** opening, keynote, awards, ribbon cutting, group photo
+* **Sponsor and partner logos** that must appear
+* **A contact person** on site who can bring speakers for quick portraits
+
+![Dell Technologies Forum stage branding, covered by BreathART](/assets/corporate-events/dell-forum.webp)
+
+## Panels, speakers and awards
+
+Stage moments look best from more than one angle: a wide shot that shows the room, a tight shot of the speaker mid-sentence, and the audience reacting. For award moments, agree where the winner will stand so the trophy, the presenter and the backdrop all appear in one frame.
+
+At an evening of conversation and networking at Paros, Taj JLT, Dubai, our team covered the panel, the guests, the award moment and the view in both photo and an event film.
+
+![Panel discussion at a networking evening at Paros, Taj JLT, Dubai, photographed by BreathART](/assets/corporate-events/ypo-panel.webp)
+
+## Networking and the exhibition floor
+
+The candid moments between sessions often become the most used photos: guests talking at stands, demos, product close-ups and a busy floor. Ask your photographer to walk the floor during peak hours, not only when it is quiet.
+
+![Guests networking at a Dubai event, photographed by BreathART](/assets/corporate-events/ypo-networking.webp)
+
+## Launches and reveals
+
+For a product or vehicle launch, the reveal happens once. Agree the exact moment, the lighting and the angle beforehand, and plan a quiet slot before doors open for clean product shots.
+
+![Vehicle on display at a launch event, covered by BreathART](/assets/corporate-events/yda-launch.webp)
+
+## Photo, film and reels from one team
+
+Booking photo and video from one team means one brief, one point of contact and a consistent look. We also cut vertical reels for Instagram, LinkedIn and TikTok from the same shoot, like the office inauguration we filmed for CWS Infra and our coverage of AI Everything in Abu Dhabi.
+
+## Delivery
+
+Agree delivery before the event:
+
+* **Same day:** a small set of edited highlights for social media, on request
+* **Full gallery:** the complete edited set on the date we agree, with express delivery available
+* **Film and reels:** delivered on the agreed date
+
+## Plan your coverage
+
+See our [corporate and event photography](/services/corporate) page for recent work, and our guides to [event photography in Dubai](/blog/event-photography-services-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Send your date, venue and expected guest numbers on WhatsApp to **+971 52 640 0679** for a clear, fixed quote.`,
+  },
+  {
+    slug: 'surprise-proposal-photographer-dubai',
+    title: 'Surprise Proposal Photography in Dubai: How to Plan the Perfect Moment',
+    metaTitle: 'Surprise Proposal Photographer Dubai | How to Plan It',
+    metaDescription: 'Planning a surprise proposal in Dubai? Where to propose, how a hidden photographer works, the best time of day and what happens after she says yes.',
+    category: 'Wedding',
+    date: 'December 8, 2026',
+    image: '/assets/gallery/wedding/breathart-pre-wedding-red-dress-angel-wings-burj-khalifa.webp',
+    faqs: [
+      {
+        q: 'How does a hidden proposal photographer work?',
+        a: 'We agree a spot and a signal with you in advance. The photographer arrives early and waits nearby, looking like a tourist with a camera. When you give the signal and go down on one knee, we capture the whole moment, then come over to say congratulations.',
+      },
+      {
+        q: 'Where can I propose in Dubai?',
+        a: 'Popular spots include Downtown Dubai with the Burj Khalifa, the desert at sunset, Al Seef on the Dubai Creek, quiet beaches and a private yacht in Dubai Marina. Some locations need a permit, so we help you choose.',
+      },
+      {
+        q: 'Can we do a couple photoshoot after the proposal?',
+        a: 'Yes, and we recommend it. Right after the proposal you are both happy and relaxed, which makes for beautiful couple photos. Our couple packages start from AED 499.',
+      },
+      {
+        q: 'What if my partner suspects something?',
+        a: 'Keep the plan simple and give a believable reason to be there, such as dinner nearby or a walk at sunset. Our photographer stays out of sight until your signal.',
+      },
+    ],
+    content: `A proposal happens in a few seconds, and you will want to remember every one of them. With a hidden photographer, you can focus on the question while we capture the surprise, the tears and the first hug. Here is how to plan a surprise proposal in Dubai with **BreathART Photography Studio**.
+
+![Couple in red under the angel wings sculpture with the Burj Khalifa behind, photographed by BreathART](/assets/gallery/wedding/breathart-pre-wedding-red-dress-angel-wings-burj-khalifa.webp)
+
+## Choose the place
+
+Pick somewhere that feels like the two of you:
+
+* **Downtown Dubai:** the Burj Khalifa and the fountain behind you, best at golden hour
+* **The desert at sunset:** private, golden and unforgettable
+* **Al Seef and the Dubai Creek:** heritage buildings and old Dubai charm
+* **A quiet beach:** soft light and very few people early in the morning
+* **A private yacht in Dubai Marina:** the skyline, with complete privacy
+
+Some locations need a permit, and busy places are easier on weekdays. We will tell you what works when you book.
+
+![Couple holding hands on the steps below the Burj Khalifa, Downtown Dubai](/assets/gallery/wedding/breathart-pre-wedding-burj-khalifa-steps.webp)
+
+## Pick the time
+
+The hour before sunset gives the softest light and the warmest colours. Early morning is the quietest time at popular spots. From October to April the weather is comfortable for both.
+
+## How the hidden photographer works
+
+1. **We plan together** on WhatsApp: the exact spot, the time and where you will stand
+2. **We agree a signal**, for example touching your hair or taking off your sunglasses
+3. **Our photographer arrives early** and blends in like a tourist with a camera
+4. **You give the signal**, go down on one knee, and we capture everything from a distance
+5. **We come over** to congratulate you both and take a few portraits
+
+![Couple embracing by a heritage pillar on the Dubai Creek, photographed by BreathART](/assets/gallery/wedding/breathart-couple-shoot-al-seef-dubai-creek.webp)
+
+## Tips for a smooth surprise
+
+* **Give a believable reason** to be there: dinner nearby, a sunset walk or a friend's recommendation
+* **Check the ring box** before you leave home, and keep it in a pocket that does not bulge
+* **Face the camera** when you kneel, so we can see both of your faces
+* **Hint at dressing up** by booking a nice dinner afterwards
+* **Have a backup** time in case of wind or a crowd
+
+## Continue with a couple shoot
+
+Right after the yes, you are both happy and relaxed, which makes it the perfect moment for a short couple session nearby. Many couples later use these photos for their save-the-dates and wedding invitations.
+
+![Couple sharing a joyful moment under the trees at golden hour, photographed by BreathART](/assets/gallery/wedding/breathart-couple-shoot-golden-hour-trees.webp)
+
+## Packages
+
+Couple and pre-wedding packages start from **AED 499** for a 1 to 2 hour session with 15 to 20 edited photos and unlimited raw photos. AED 799 adds a cinematic romance video, and AED 999 covers two locations. You can split payments with Tabby or Tamara.
+
+See more couple work on our [pre-wedding and wedding photography](/services/wedding) page, read our [pre-wedding photoshoot guide](/blog/pre-wedding-photoshoot-dubai), and message us privately on WhatsApp at **+971 52 640 0679** with your date and idea.`,
+  },
+  {
     slug: 'best-newborn-photography-studio-uae',
     title: 'Best Newborn Photography Studio in the UAE: Why Parents in Dubai & Abu Dhabi Choose BreathART',
     metaTitle: 'Best Newborn Photography Studio in UAE | Dubai & Abu Dhabi | BreathART',
