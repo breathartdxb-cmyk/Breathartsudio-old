@@ -76,6 +76,24 @@ const reasons = [
   },
 ];
  
+const familyMoments = [
+  { src: `${IMG}fam-parents-forehead-touch-newborn.webp`, alt: "Parents touching foreheads while cradling their newborn, studio family photo in Dubai", wide: true },
+  { src: `${IMG}fam-forehead-touch-baby-in-arms.webp`, alt: "Mum and dad forehead to forehead with their sleeping baby between them", wide: false },
+  { src: `${IMG}fam-dad-kissing-baby-hand.webp`, alt: "Dad kissing his newborn's tiny hand while mum holds the baby", wide: false },
+  { src: `${IMG}fam-mum-cheek-to-cheek-baby.webp`, alt: "Smiling mum holding her sleeping baby cheek to cheek", wide: false },
+  { src: `${IMG}fam-dad-mum-cuddle-newborn.webp`, alt: "Dad and mum cuddling their newborn, smiling at each other", wide: false },
+  { src: `${IMG}fam-newborn-cream-wrap-overhead.webp`, alt: "Sleeping newborn in a cream wrap and hat, photographed from above", wide: true },
+  { src: `${IMG}fam-family-smiling-portrait.webp`, alt: "Smiling parents holding their swaddled newborn, white studio portrait", wide: true },
+  { src: `${IMG}fam-mum-nose-kiss-baby.webp`, alt: "Mum touching noses with her sleeping baby", wide: false },
+  { src: `${IMG}fam-family-embrace-sleeping-baby.webp`, alt: "Family embrace with a sleeping newborn in a knotted cream hat", wide: false },
+  { src: `${IMG}fam-baby-girl-headband-portrait.webp`, alt: "Newborn girl with a big blush bow headband looking at the camera", wide: false },
+  { src: `${IMG}fam-parents-smiling-over-baby.webp`, alt: "Parents smiling over their newborn in a cream wrap", wide: false },
+  { src: `${IMG}fam-baby-girl-headband-awake.webp`, alt: "Awake newborn girl with a blush headband lying on a cream backdrop", wide: true },
+  { src: `${IMG}fam-parents-looking-down-at-baby.webp`, alt: "Parents in white looking down at their swaddled newborn", wide: true },
+  { src: `${IMG}fam-newborn-close-up-eyes-open.webp`, alt: "Close-up of a newborn with eyes open", wide: false },
+  { src: `${IMG}fam-mum-holding-baby-green.webp`, alt: "Mum smiling at her newborn in a sage green outfit", wide: false },
+];
+
 const themes = [
   { src: `${IMG}th-starry-night.webp`, name: 'Starry Night', note: 'Dreamy clouds and twinkling stars' },
   { src: `${IMG}th-honey-bee.webp`, name: 'Little Honey Bee', note: 'Sunny yellow and the sweetest smiles' },
@@ -461,6 +479,30 @@ export default function NewbornLandingPage() {
         </div>
       </section>
  
+      {/* ---------- Family moments ---------- */}
+      <section className={styles.section} id="family">
+        <style dangerouslySetInnerHTML={{ __html: '.fm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1320px;margin:0 auto}.fm-grid figure{position:relative;margin:0;border-radius:22px;overflow:hidden;background:#f3ece6;box-shadow:0 18px 40px -28px rgba(59,35,26,.45);aspect-ratio:2/3}.fm-grid figure.fm-wide{grid-column:span 2;aspect-ratio:auto}.fm-grid img{transition:transform 1s ease}.fm-grid figure:hover img{transform:scale(1.04)}@media(max-width:700px){.fm-grid{grid-template-columns:repeat(2,1fr);gap:10px}.fm-grid figure{border-radius:14px}.fm-grid figure.fm-wide{aspect-ratio:3/2}}' }} />
+        <div className={styles.center}>
+          <span className={styles.eyebrow}>Parents &amp; siblings welcome</span>
+          <h2 className={styles.h2}>Family moments with your newborn</h2>
+          <p className={styles.lead}>
+            Parents and siblings are welcome to join your newborn session. Here are a few of our favourite family moments.
+          </p>
+        </div>
+        <div className="fm-grid">
+          {familyMoments.map((f) => (
+            <figure key={f.src} className={f.wide ? 'fm-wide' : undefined}>
+              <Image src={f.src} alt={f.alt} fill sizes={f.wide ? '(max-width: 700px) 100vw, 50vw' : '(max-width: 700px) 50vw, 25vw'} style={{ objectFit: 'cover' }} />
+            </figure>
+          ))}
+        </div>
+        <div className={styles.center}>
+          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className={styles.btnGhost}>
+            <MessageCircle size={18} /> Ask about family portraits
+          </a>
+        </div>
+      </section>
+
       {/* ---------- How it works ---------- */}
       <section className={styles.section}>
         <div className={styles.center}>
