@@ -46,6 +46,23 @@ export default function ServiceLanding({ data }) {
     '@type': 'FAQPage',
     mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
+  // Portfolio gallery: on pages with the sliding hero (wedding) it sits right after the offerings.
+  const gallerySection = (
+      <section id="work" className={`${home.section} ${home.tinted}`}>
+          <div className={home.sectionHead}>
+            <p className={home.eyebrow}>Portfolio</p>
+            <h2 className={home.h2}>{d.galleryTitle || 'Selected work'}</h2>
+          </div>
+          <div className={s.gallery}>
+            {d.gallery.map((g) => (
+              <figure key={g.src} className={s.galleryItem} style={d.galleryRatio ? { aspectRatio: d.galleryRatio } : undefined}>
+                <Image src={g.src} alt={g.alt} fill sizes="(max-width: 640px) 50vw, 25vw" style={{ objectFit: d.galleryFit || 'cover' }} />
+              </figure>
+            ))}
+          </div>
+        </section>
+  );
+
   return (
     <main className={home.page}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -124,6 +141,9 @@ export default function ServiceLanding({ data }) {
           ))}
         </div>
       </section>
+
+      {/* Gallery right after the offerings on the wedding page */}
+      {d.heroSlides && gallerySection}
 
       {d.guide && (
         <section id={d.guide.id} className={`${home.section} ${home.tinted}`}>
@@ -213,19 +233,7 @@ export default function ServiceLanding({ data }) {
       </section>
 
       {/* Gallery */}
-      <section id="work" className={`${home.section} ${home.tinted}`}>
-        <div className={home.sectionHead}>
-          <p className={home.eyebrow}>Portfolio</p>
-          <h2 className={home.h2}>{d.galleryTitle || 'Selected work'}</h2>
-        </div>
-        <div className={s.gallery}>
-          {d.gallery.map((g) => (
-            <figure key={g.src} className={s.galleryItem} style={d.galleryRatio ? { aspectRatio: d.galleryRatio } : undefined}>
-              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 640px) 50vw, 25vw" style={{ objectFit: d.galleryFit || 'cover' }} />
-            </figure>
-          ))}
-        </div>
-      </section>
+      {!d.heroSlides && gallerySection}
 
       {/* Packages / pricing */}
       <section className={home.section}>
