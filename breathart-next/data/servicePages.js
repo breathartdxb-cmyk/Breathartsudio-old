@@ -21,6 +21,13 @@ export const pages = {
     priceFrom: 499,
     hero: { ...img(`${W}breathart-pre-wedding-hero-burj-khalifa-pink-wide.webp`, 'Pre-wedding couple in a flowing pink dress below the Burj Khalifa, by BreathART'), pos: 'right 60%' },
     heroMobile: { ...img(`${W}breathart-pre-wedding-hero-burj-khalifa-pink-mobile.webp`, 'Pre-wedding couple in a flowing pink dress below the Burj Khalifa, by BreathART'), pos: 'center 55%' },
+    heroSlides: [
+      { ...img(`${W}breathart-pre-wedding-hero-burj-khalifa-pink-wide.webp`, 'Pre-wedding couple in a flowing pink dress below the Burj Khalifa, by BreathART'), pos: 'right 60%', mobile: `${W}breathart-pre-wedding-hero-burj-khalifa-pink-mobile.webp`, mobilePos: 'center 55%', keyword: 'Wedding & Pre-Wedding Photographer in Dubai', tagline: 'Love, Framed by the Skyline' },
+      { ...img(`${W}breathart-pre-wedding-dubai-cover.webp`, 'Pre-wedding couple photoshoot in Downtown Dubai by BreathART'), pos: 'center', mobile: `${W}breathart-couple-burj-khalifa-stairs.webp`, mobilePos: 'center', keyword: 'Pre-Wedding Photoshoot at Burj Khalifa & Downtown Dubai', tagline: 'Moments Above the City' },
+      { ...img(`${W}breathart-couple-picnic-shoot-guitar.webp`, 'Couple picnic shoot with a guitar in Dubai by BreathART'), pos: 'center', mobile: `${W}breathart-couple-shoot-beach-lift.webp`, mobilePos: 'center', keyword: 'Couple & Engagement Photography in Dubai', tagline: 'Effortlessly Yours' },
+      { ...img(`${W}breathart-couple-shoot-vintage-tram.webp`, 'Couple on a vintage red tram in Dubai by BreathART'), pos: 'center', mobile: `${W}breathart-couple-shoot-old-dubai-arches.webp`, mobilePos: 'center', keyword: 'Old Dubai & Al Seef Couple Shoots', tagline: 'Timeless, Together' },
+      { ...img(`${W}breathart-wedding-dubai-cover.webp`, 'Bride with henna holding a bouquet, wedding photography in Dubai by BreathART'), pos: 'center', mobile: `${W}breathart-wedding-dubai-details.webp`, mobilePos: 'center', keyword: 'Nikah & Wedding Photography in Dubai & Abu Dhabi', tagline: 'Your Day, Beautifully Told' },
+    ],
     hideReviews: true,
     offerTitle: 'Pre-wedding, couple and wedding coverage',
     offerLead: 'Choose a couple shoot, wedding photography, a film or all of them — for one session or your whole celebration.',
