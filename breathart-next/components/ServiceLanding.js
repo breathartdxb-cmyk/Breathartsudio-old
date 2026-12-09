@@ -54,27 +54,27 @@ export default function ServiceLanding({ data }) {
       {d.heroSlides ? (
         <HeroSlider
           slides={d.heroSlides}
-          lead={d.lead}
           ctas={
             <>
-              <a href={wa(msg)} target="_blank" rel="noopener noreferrer" className={home.btnGold}>
-                {d.ctaLabel || 'Get a quote on WhatsApp'}
+              <a href={wa(msg)} target="_blank" rel="noopener noreferrer" className="hs-gold">
+                Book on WhatsApp
               </a>
-              <a href="tel:+971526400679" className={home.btnGlass}>
-                Call +971 52 640 0679
+              <a href="#work" className="hs-out">
+                View our work
               </a>
             </>
           }
           trust={
             <>
               <li>
-                <span className={home.stars}>★★★★★</span> 4.9 on Google
+                <b>★★★★★</b> Rated 4.9 on Google
               </li>
               <li>Dubai &amp; Abu Dhabi</li>
-              {d.priceFrom ? <li>From AED {d.priceFrom}</li> : <li>Custom quotes</li>}
+              {d.priceFrom ? <li>From <b>AED {d.priceFrom}</b></li> : <li>Custom quotes</li>}
               <li>On-time delivery</li>
             </>
           }
+          intro={{ eyebrow: d.introEyebrow, title: d.introTitle, lead: d.lead }}
         />
       ) : (
       <section className={s.hero}>
@@ -213,7 +213,7 @@ export default function ServiceLanding({ data }) {
       </section>
 
       {/* Gallery */}
-      <section className={`${home.section} ${home.tinted}`}>
+      <section id="work" className={`${home.section} ${home.tinted}`}>
         <div className={home.sectionHead}>
           <p className={home.eyebrow}>Portfolio</p>
           <h2 className={home.h2}>{d.galleryTitle || 'Selected work'}</h2>
