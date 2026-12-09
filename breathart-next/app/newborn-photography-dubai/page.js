@@ -350,12 +350,12 @@ export default function NewbornLandingPage() {
         <div className={styles.heroMedia}>
           <div className={styles.heroImgMain}>
             <Image
-              src={`${IMG}lp-hero-newborn-wrap.webp`}
-              alt="Newborn baby wrapped in a soft muslin cloth, photographed by BreathART in Dubai"
+              src={`${IMG}lp-hero-newborn-smile-bow.webp`}
+              alt="Smiling newborn baby girl with a bow headband, sleeping on a soft peach wrap, photographed by BreathART in Dubai"
               fill
               priority
               sizes="(max-width: 900px) 100vw, 45vw"
-              style={{ objectFit: 'cover' }}
+              style={{ objectFit: 'cover', objectPosition: '42% center' }}
             />
           </div>
           <div className={styles.heroImgSmall}>
