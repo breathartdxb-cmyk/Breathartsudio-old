@@ -77,17 +77,12 @@ const reasons = [
 ];
  
 const themes = [
-  { src: `${IMG}th-honey-bear.webp`, name: 'Honey Bear', note: 'Mustard knits and fresh lemons' },
-  { src: `${IMG}th-little-lion.webp`, name: 'Little Lion', note: 'Knitted lion mane with a tiny tail' },
-  { src: `${IMG}th-lavender-bloom.webp`, name: 'Lavender Bloom', note: 'Pink bear bonnet with lavender flowers' },
-  { src: `${IMG}th-red-rose-bow.webp`, name: 'Red Rose Bow', note: 'A bright red bow and a bed of roses' },
   { src: `${IMG}th-starry-night.webp`, name: 'Starry Night', note: 'Dreamy clouds and twinkling stars' },
   { src: `${IMG}th-honey-bee.webp`, name: 'Little Honey Bee', note: 'Sunny yellow and the sweetest smiles' },
   { src: `${IMG}th-dreamy-pony.webp`, name: 'Dreamy Pony', note: 'Soft neutrals with moon and clouds' },
   { src: `${IMG}th-moon-teddies.webp`, name: 'Moon & Teddies', note: 'Cosy knits and tiny crochet friends' },
   { src: `${IMG}th-little-sailor.webp`, name: 'Little Sailor', note: 'Welcome aboard, by the seaside' },
   { src: `${IMG}1photo.jpeg`, name: 'Arabian Heritage', note: 'Lanterns, dallah and golden accents' },
-  { src: `${IMG}th-floral-swing.webp`, name: 'Floral Swing', note: 'Blooming flowers and warm colours' },
   { src: `${IMG}th-pink-bunny.webp`, name: 'Pink Bunny', note: 'Pastel knits with a little bunny' },
   { src: `${IMG}th-cream-cocoon.webp`, name: 'Cream Cocoon', note: 'Soft knit wrap and a sleepy cap' },
   { src: `${IMG}th-blush-wrap.webp`, name: 'Blush Wrap', note: 'Soft peach wrap with a little bow' },
@@ -350,11 +345,12 @@ export default function NewbornLandingPage() {
         <div className={styles.heroMedia}>
           <div className={styles.heroImgMain}>
             <Image
-              src={`${IMG}lp-hero-newborn-smile-bow.webp`}
+              src={`${IMG}lp-hero-newborn-smile-bow-hq.webp`}
               alt="Smiling newborn baby girl with a bow headband, sleeping on a soft peach wrap, photographed by BreathART in Dubai"
               fill
               priority
               sizes="(max-width: 900px) 100vw, 45vw"
+              quality={90}
               style={{ objectFit: 'cover', objectPosition: '42% center' }}
             />
           </div>
