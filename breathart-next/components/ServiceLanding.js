@@ -3,6 +3,7 @@ import Image from 'next/image';
 import home from '../app/(home)/home.module.css';
 import s from './serviceLanding.module.css';
 import GiftCards from './GiftCards';
+import HeroSlider from './HeroSlider';
 
 const wa = (msg) => `https://wa.me/971526400679?text=${encodeURIComponent(msg)}`;
 
@@ -50,6 +51,32 @@ export default function ServiceLanding({ data }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
+      {d.heroSlides ? (
+        <HeroSlider
+          slides={d.heroSlides}
+          lead={d.lead}
+          ctas={
+            <>
+              <a href={wa(msg)} target="_blank" rel="noopener noreferrer" className={home.btnGold}>
+                {d.ctaLabel || 'Get a quote on WhatsApp'}
+              </a>
+              <a href="tel:+971526400679" className={home.btnGlass}>
+                Call +971 52 640 0679
+              </a>
+            </>
+          }
+          trust={
+            <>
+              <li>
+                <span className={home.stars}>★★★★★</span> 4.9 on Google
+              </li>
+              <li>Dubai &amp; Abu Dhabi</li>
+              {d.priceFrom ? <li>From AED {d.priceFrom}</li> : <li>Custom quotes</li>}
+              <li>On-time delivery</li>
+            </>
+          }
+        />
+      ) : (
       <section className={s.hero}>
         <Image src={d.hero.src} alt={d.hero.alt} fill priority sizes="100vw" quality={90} className={d.heroMobile ? s.heroDesk : undefined} style={{ objectFit: 'cover', objectPosition: d.hero.pos || 'center' }} />
         {d.heroMobile && (
@@ -70,7 +97,7 @@ export default function ServiceLanding({ data }) {
           </div>
           <ul className={s.trust}>
             <li>
-              <span className={home.stars}>★★★★★</span> 4.8 on Google
+              <span className={home.stars}>★★★★★</span> 4.9 on Google
             </li>
             <li>Dubai &amp; Abu Dhabi</li>
             {d.priceFrom ? <li>From AED {d.priceFrom}</li> : <li>Custom quotes</li>}
@@ -78,6 +105,7 @@ export default function ServiceLanding({ data }) {
           </ul>
         </div>
       </section>
+)}
 
       {/* Offerings */}
       <section className={home.section}>
@@ -243,7 +271,7 @@ export default function ServiceLanding({ data }) {
       <section className={home.section}>
         <div className={home.sectionHead}>
           <p className={home.eyebrow}>Kind words</p>
-          <h2 className={home.h2}>Rated 4.8 out of 5 on Google</h2>
+          <h2 className={home.h2}>Rated 4.9 on Google</h2>
         </div>
         <div className={home.reviewGrid}>
           {reviews.map((r) => (
