@@ -3,6 +3,113 @@
 
 export const newBlogs = [
   {
+    slug: 'gift-for-new-parents-dubai',
+    title: 'Best Gift for New Parents in Dubai: Why a Newborn Photoshoot Beats Another Baby Outfit',
+    metaTitle: 'Best Gift for New Parents Dubai | Newborn Photoshoot Gift',
+    metaDescription: 'Looking for a unique gift for new parents or a baby shower in Dubai? Gift a newborn photoshoot: packages from AED 499, studio or home, with Tabby and Tamara.',
+    category: 'Newborn',
+    date: 'December 10, 2026',
+    image: '/assets/services/newborn/newborn-and-maternity/gift-new-parents-family-newborn-white.webp',
+    faqs: [
+      {
+        q: 'What is a good gift for new parents in Dubai?',
+        a: 'A newborn photoshoot is one of the most meaningful gifts for new parents. Unlike clothes or toys, the photos last forever, and most parents never find time to book a shoot themselves in the busy first weeks.',
+      },
+      {
+        q: 'Is a newborn photoshoot a good baby shower gift?',
+        a: 'Yes. It is a popular group gift for baby showers in Dubai. Friends or colleagues can split the cost, and the parents book their date after the baby arrives, ideally in the first 5 to 14 days.',
+      },
+      {
+        q: 'Which newborn package should I gift?',
+        a: 'Basic at AED 499 includes a 1 to 2 hour session and 20 retouched images. Silver Nest at AED 699 adds a longer session, 30 retouched images, a reel video and a digital album. Golden Nest at AED 999 includes 3 to 4 hours, 40 retouched images, a cinematic highlight video and 3 premium photo frames.',
+      },
+      {
+        q: 'Can the parents choose the date and a home session?',
+        a: 'Yes. The parents book the date that suits them and can choose our studio in Al Qusais, Dubai, or a home session anywhere in the UAE. A travel charge may apply for home sessions.',
+      },
+      {
+        q: 'Can I pay in instalments?',
+        a: 'Yes. You can pay by card or cash, or split the payment with Tabby or Tamara.',
+      },
+    ],
+    content: `New parents in Dubai receive a lot of gifts: baby clothes, blankets, toys and nappy cakes. Most are outgrown in a few weeks. If you want a **gift for new parents** that they will keep for the rest of their lives, give them the one thing they rarely book for themselves: a **newborn photoshoot**. This guide explains why it makes the perfect baby shower or new baby gift, and which **BreathART** package to choose.
+
+![New parents dressed in white looking down at their sleeping newborn, a family newborn portrait by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/gift-new-parents-family-newborn-white.webp)
+
+## Why a newborn photoshoot is the best new baby gift
+
+* **It lasts forever:** babies change every day, and the first two weeks never come back
+* **Parents rarely book it themselves:** in the busy first weeks with a newborn, there is no time to plan a shoot
+* **It is for the whole family:** mum, dad, siblings and grandparents enjoy the photos for years
+* **It is personal:** framed prints and albums become the family's most treasured pictures
+* **No clutter:** nothing to store, return or outgrow
+
+## Who gives a newborn photoshoot as a gift?
+
+* **Baby shower gift:** a group of friends or colleagues splitting one package
+* **Grandparents** for their first grandchild
+* **A husband for his wife:** a thoughtful push present after the birth
+* **Siblings and close friends** who want something more meaningful than clothes
+* **Companies** gifting an employee on the arrival of their baby
+
+## Which package to gift?
+
+**Basic, AED 499: simple, beautiful newborn memories**
+
+* 1 to 2 hour session
+* 20 professionally retouched images and 50+ soft images
+* 1 premium theme
+* Parents included (up to 5 family members)
+* Candid shots and a private online gallery
+
+**Silver Nest, AED 699: a complete newborn experience**
+
+* 2 to 3 hour session
+* 30 professionally retouched images and 100+ RAW images
+* 1 to 2 premium themes
+* Parents and siblings included, with candid close-up shots
+* One reel video and a digital album
+* Passport-size photo (digital)
+
+**Golden Nest, AED 999: a premium storytelling experience**
+
+* 3 to 4 hour session
+* 40 professionally retouched images and 80 to 120 soft images
+* 3 to 4 premium themes and signature newborn poses
+* Full family coverage with candid and artistic shots
+* Free cinematic highlight video and a digital album
+* 3 premium photo frames
+* Passport-size photo (digital)
+
+Not sure which one fits? A group gift for a baby shower often covers Silver Nest or Golden Nest. Message us on WhatsApp and we will help you choose. You can pay by card or cash, or split the payment with **Tabby or Tamara**.
+
+![Newborn in a knitted bear bonnet on a yellow lemon theme, a premium newborn setup by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/gift-newborn-lemon-theme-yellow.webp)
+
+## How to give it
+
+* **Message us on WhatsApp** at +971 52 640 0679 with the package and the parents' names
+* **Pay** by card, cash, Tabby or Tamara
+* **We prepare the gift** for you to give at the baby shower, at the hospital or with flowers
+* **The parents book their date** when the baby arrives, ideally in the first 5 to 14 days
+
+For full details on validity and how the voucher works, read our [newborn photoshoot gift voucher guide](/blog/newborn-photoshoot-gift-voucher-dubai).
+
+## Studio or home: the parents choose
+
+Parents can visit our **studio in Al Qusais, Dubai**, with themes, props and outfits ready, or choose a **home session** anywhere in the UAE, including [Abu Dhabi](/blog/newborn-photographer-abu-dhabi), so mum does not need to travel in the first days. A travel charge may apply for home sessions.
+
+![Awake newborn lying on a cream blanket with a soft muslin wrap, a natural newborn portrait by BreathART](/assets/services/newborn/newborn-and-maternity/gift-newborn-awake-muslin-wrap.webp)
+
+## Gift tips
+
+* **Give it early:** at the baby shower or in the third trimester, so the parents can plan their date
+* **Add a personal card** and a small bouquet
+* **Include a theme idea:** browse our [newborn photoshoot themes](/blog/newborn-photoshoot-themes-ideas-dubai) together
+* **Gifting for Christmas or New Year?** See our [Christmas newborn photoshoot](/blog/christmas-newborn-photoshoot-dubai-abu-dhabi) ideas
+
+See all themes on our [newborn photography Dubai](/newborn-photography-dubai) page, or message us on WhatsApp at **+971 52 640 0679** to arrange the gift.`,
+  },
+  {
     slug: 'pre-wedding-photoshoot-poses-ideas-dubai',
     title: 'Pre-Wedding Photoshoot Poses in Dubai: 15 Natural Couple Pose Ideas',
     metaTitle: 'Pre-Wedding Photoshoot Poses & Ideas Dubai | 15 Couple Poses',
