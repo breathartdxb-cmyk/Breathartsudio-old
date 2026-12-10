@@ -22,7 +22,7 @@ import {
   MapPin,
 } from 'lucide-react';
 import styles from './page.module.css';
-import { SEASON_ON, SeasonalStyles, XmasBar, PhotoStrip, Snow, NewbornGallery } from '@/components/NewbornSeasonal';
+import { SEASON_ON, SeasonalStyles, XmasBar, FullHero, Snow, NewbornGallery, NewbornPackages } from '@/components/NewbornSeasonal';
  
 /* ------------------------------------------------------------------ */
 /*  Content — edit text, prices and photos here                        */
@@ -111,20 +111,15 @@ const themes = [
   { src: `${IMG}th-seashell.webp`, name: 'Seashell Princess', note: 'Pearly shell, coral and soft roses' },
   { src: `${IMG}th-butterfly.webp`, name: 'Butterfly Dreams', note: 'Pastel wings framed with flowers' },
   { src: `${IMG}th-sunflower-bouquet.webp`, name: 'Sunflower Bouquet', note: 'Wrapped like a bunch of sunshine' },
+  { src: `${IMG}th-peacock-krishna.webp`, name: 'Little Krishna', note: 'Peacock feathers and a tiny flute' },
 ];
  
 
-// Hero photo strip (3 photos at a time on computers, 1 on phones)
-const heroStrip = [
-  { src: `${IMG}lp-hero-newborn-smile-bow-hq.webp`, alt: 'Smiling newborn baby girl with a bow headband, photographed by BreathART in Dubai', pos: '40% center' },
-  { src: `${IMG}fam-parents-forehead-touch-newborn.webp`, alt: 'Parents touching foreheads while cradling their newborn' },
-  { src: `${IMG}fam-baby-girl-headband-portrait.webp`, alt: 'Newborn girl with a big blush bow headband', pos: 'center 40%' },
-  { src: `${IMG}nbg-sleeping-girl-lace-wrap.webp`, alt: 'Sleeping newborn girl with a bow headband under a lace wrap' },
-  { src: `${IMG}nbg-froggy-pose-cream-hat.webp`, alt: 'Newborn resting chin on hands in a cream knitted hat', pos: 'center 40%' },
-  { src: `${IMG}fam-mum-nose-kiss-baby.webp`, alt: 'Mum touching noses with her sleeping baby', pos: 'center 40%' },
-  { src: `${IMG}nbg-baby-feet-wedding-rings.webp`, alt: 'Newborn feet with mum and dad\'s wedding rings' },
-  { src: `${IMG}fam-dad-kissing-baby-hand.webp`, alt: 'Dad kissing his newborn\'s tiny hand', pos: 'center 40%' },
-  { src: `${IMG}nbg-awake-baby-muslin-wrap.webp`, alt: 'Wide-eyed newborn under a muslin wrap', pos: 'center 45%' },
+// Hero photos (full-screen, sliding). mpos = focus point on phones.
+const heroPhotos = [
+  { src: `${IMG}hero-nb-smile-bow-wrap.webp`, alt: 'Smiling newborn girl with a bow headband in a peach wrap, photographed by BreathART in Dubai', pos: 'center 55%', mpos: '40% 50%' },
+  { src: `${IMG}hero-nb-white-hat-sleeping.webp`, alt: 'Sleeping newborn in a white knitted hat resting on soft fur', pos: 'center 58%', mpos: 'center 55%' },
+  { src: `${IMG}hero-nb-lace-wrap-bow.webp`, alt: 'Sleeping newborn girl with a bow headband under a cream lace wrap', pos: 'center 40%', mpos: '50% 40%' },
 ];
 
 const nbGallery = [
@@ -143,8 +138,30 @@ const nbGallery = [
   { src: `${IMG}nbg-sleeping-baby-cream-hat.webp`, alt: "Close-up of a sleeping newborn in a cream hat", pos: 'center 45%' },
   { src: `${IMG}nbg-baby-asleep-on-forearm-bw.webp`, alt: "Black and white photo of a newborn asleep along dad's forearm", pos: 'center' },
   { src: `${IMG}nbg-baby-girl-blush-headband.webp`, alt: "Awake newborn girl with a blush headband on a cream backdrop", pos: 'center' },
+  { src: `${IMG}nbg-parents-silhouette-newborn.webp`, alt: "Silhouette of mum and dad touching foreheads over their newborn", pos: 'center 45%' },
   { src: `${IMG}nbg-parents-lifting-baby-green.webp`, alt: "Parents lifting their sleeping newborn in a sage green outfit", pos: 'center' },
-  { src: `${IMG}nbg-tiny-fingers-hand-hold.webp`, alt: "Tiny newborn fingers holding mum's hand", pos: 'center 50%' },
+  { src: `${IMG}nbg-mum-kiss-pink-wrap.webp`, alt: "Mum leaning in to her sleeping newborn girl in a pink wrap and flower headband", pos: 'center 35%' },
+];
+
+
+// Newborn packages shown on this page
+const packages = [
+  {
+    name: 'Basic', tone: 'basic', price: '499', tagline: 'Simple, beautiful newborn memories',
+    items: ['1–2 hour session', '20 professionally retouched images', '50+ soft images', '1 premium theme', 'Parents included (up to 5 members)', 'Private online gallery', 'Candid shots'],
+  },
+  {
+    name: 'Silver Nest', tone: 'silver', price: '699', tagline: 'A complete newborn experience',
+    items: ['2–3 hour session', '30 professionally retouched images', '100+ RAW images', '1–2 premium themes', 'Parents & siblings included', 'Candid close-up shots', 'One reel video', 'Digital album', 'Passport size photo (digital)'],
+  },
+  {
+    name: 'Golden Nest', tone: 'golden', price: '999', tagline: 'Premium storytelling experience',
+    items: ['3 to 4 hour session', '40 professionally retouched images', '80–120 soft images', '3–4 premium themes', 'Full family coverage', 'Signature newborn poses', 'Candid + artistic shots', 'FREE cinematic highlight video', 'Digital album', '3 premium photo frames', 'Passport size photo (digital)'],
+  },
+  {
+    name: 'Diamond Nest', tone: 'diamond', price: '1,800', tagline: 'The ultimate newborn experience',
+    items: ['Unlimited session time', '70 professionally retouched images', '4–5 premium themes', 'Full family coverage', 'Signature + creative concept shots', 'FREE cinematic highlight video (2 min)', 'Digital album + premium printed album', '3 premium photo frames', 'Passport size photo (digital)'],
+  },
 ];
 
 // Christmas & New Year announcement (header only). Set SEASON_ON to false in components/NewbornSeasonal.js after the season.
@@ -357,41 +374,50 @@ export default function NewbornLandingPage() {
         </div>
       </header>
  
-      {/* ---------- Hero: photo strip + intro card ---------- */}
-      <section aria-label="Newborn photography in Dubai">
-        <PhotoStrip images={heroStrip} />
-        <div className="nbx-intro">
-          {SEASON_ON && (
-            <a href={XMAS_WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="nbx-badge">
-              <span aria-hidden="true">❄</span> Christmas &amp; New Year offer is now on <span aria-hidden="true">❄</span>
+      {/* ---------- Hero: full-screen sliding photos + script title ---------- */}
+      <FullHero
+        images={heroPhotos}
+        badge={SEASON_ON && (
+          <a href={XMAS_WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="nbf-badge">
+            <b aria-hidden="true">✦</b> Christmas &amp; New Year offer is now on
+          </a>
+        )}
+        eyebrow={`From ${STARTING_PRICE} · Home sessions across the UAE`}
+        lines={['Newborn', 'Photography', 'in Dubai']}
+        tagline="Their first days pass in a breath. Keep them forever."
+        ctas={
+          <>
+            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="p" id="hero-whatsapp">
+              <MessageCircle size={18} /> WhatsApp Us Now
             </a>
-          )}
-          <span className={styles.eyebrow}>From {STARTING_PRICE} · Home sessions across the UAE</span>
-          <h1 className={styles.heroTitle}>
-            Newborn Photography
-            <em> in Dubai</em>
-          </h1>
-          <p className={styles.heroTagline}>Their first days pass in a breath. Keep them forever.</p>
-          <p className={styles.heroLead}>
-            Gentle, baby-safe newborn photoshoots by a caring, trained team, in our cosy Dubai studio or in the comfort of
-            your home. Female photographer available on request.
-          </p>
- 
-          <div className={`${styles.homeBanner} nbx-home`}>
+            {SEASON_ON ? (
+              <a href={XMAS_WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="g">Ask about the Christmas offer</a>
+            ) : (
+              <a href="#book" className="g">Check Availability</a>
+            )}
+          </>
+        }
+        rating="Rated 4.9 on Google"
+        info={
+          <>
+            <p className="nbf-lead">
+              Gentle, baby-safe newborn photoshoots by a caring, trained team, in our cosy Dubai studio or in the comfort of
+              your home. Female photographer available on request.
+            </p>
+            <div className={`${styles.homeBanner} nbf-home`}>
             <div className={styles.homeIcon}><Home size={22} /></div>
             <div>
               <strong>The studio comes to your home</strong>
               <span>Can&apos;t travel with a newborn? Our team arrives with lighting, props &amp; outfits, so your baby never leaves home. Home sessions available across the UAE.</span>
             </div>
           </div>
- 
-          <ul className={styles.heroChecks}>
+            <ul className={styles.heroChecks}>
             <li><Check size={18} /> All props, wraps &amp; outfits included</li>
             <li><Check size={18} /> Trained in safe newborn posing</li>
             <li><Check size={18} /> Parents &amp; siblings welcome</li>
           </ul>
- 
-          <div className={`${styles.priceRow} nbx-row`}>
+            <div className="nbf-price">
+              <div className={`${styles.priceRow} nbf-row`}>
             <div className={styles.priceTag}>
               <span>Packages from</span>
               <strong>{STARTING_PRICE}</strong>
@@ -402,23 +428,17 @@ export default function NewbornLandingPage() {
               <Image src="/assets/logo/tamara-logo.webp" alt="Tamara" width={63} height={36} />
             </div>
           </div>
- 
-          <div className={`${styles.heroCtas} nbx-cta`}>
-            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className={styles.btnPrimary} id="hero-whatsapp">
-              <MessageCircle size={18} /> WhatsApp Us Now
-            </a>
-            {SEASON_ON ? (
-              <a href={XMAS_WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className={styles.btnGhost}>Ask about the Christmas offer</a>
-            ) : (
-              <a href="#book" className={styles.btnGhost}>Check Availability</a>
-            )}
-          </div>
-                </div>
-      </section>
+            </div>
+          </>
+        }
+      />
 
 
       {/* ---------- Editorial gallery ---------- */}
-      <NewbornGallery title="Every tiny detail, every first moment – captured gently, to keep forever." photos={nbGallery} pattern={[3, 2, 3, 2, 3, 2, 2]} />
+      <NewbornGallery title="Every tiny detail, every first moment – captured gently, to keep forever." photos={nbGallery} pattern={[3, 2, 3, 2, 3, 2, 'm']} />
+
+      {/* ---------- Packages ---------- */}
+      <NewbornPackages packages={packages} note="Home sessions available across the UAE. A travel charge may apply for home sessions, depending on your location. Pay later with Tabby or Tamara." />
 
       {/* ---------- Trust strip ---------- */}
       <section className={styles.trust} aria-label="Why BreathArt">
