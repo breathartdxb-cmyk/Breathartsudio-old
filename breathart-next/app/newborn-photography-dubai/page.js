@@ -22,6 +22,7 @@ import {
   MapPin,
 } from 'lucide-react';
 import styles from './page.module.css';
+import { SEASON_ON, SeasonalStyles, XmasBar, PhotoStrip, Snow, NewbornGallery } from '@/components/NewbornSeasonal';
  
 /* ------------------------------------------------------------------ */
 /*  Content — edit text, prices and photos here                        */
@@ -112,6 +113,45 @@ const themes = [
   { src: `${IMG}th-sunflower-bouquet.webp`, name: 'Sunflower Bouquet', note: 'Wrapped like a bunch of sunshine' },
 ];
  
+
+// Hero photo strip (3 photos at a time on computers, 1 on phones)
+const heroStrip = [
+  { src: `${IMG}lp-hero-newborn-smile-bow-hq.webp`, alt: 'Smiling newborn baby girl with a bow headband, photographed by BreathART in Dubai', pos: '40% center' },
+  { src: `${IMG}fam-parents-forehead-touch-newborn.webp`, alt: 'Parents touching foreheads while cradling their newborn' },
+  { src: `${IMG}fam-baby-girl-headband-portrait.webp`, alt: 'Newborn girl with a big blush bow headband', pos: 'center 40%' },
+  { src: `${IMG}nbg-sleeping-girl-lace-wrap.webp`, alt: 'Sleeping newborn girl with a bow headband under a lace wrap' },
+  { src: `${IMG}nbg-froggy-pose-cream-hat.webp`, alt: 'Newborn resting chin on hands in a cream knitted hat', pos: 'center 40%' },
+  { src: `${IMG}fam-mum-nose-kiss-baby.webp`, alt: 'Mum touching noses with her sleeping baby', pos: 'center 40%' },
+  { src: `${IMG}nbg-baby-feet-wedding-rings.webp`, alt: 'Newborn feet with mum and dad\'s wedding rings' },
+  { src: `${IMG}fam-dad-kissing-baby-hand.webp`, alt: 'Dad kissing his newborn\'s tiny hand', pos: 'center 40%' },
+  { src: `${IMG}nbg-awake-baby-muslin-wrap.webp`, alt: 'Wide-eyed newborn under a muslin wrap', pos: 'center 45%' },
+];
+
+const nbGallery = [
+  { src: `${IMG}nbg-awake-baby-muslin-wrap.webp`, alt: "Wide-eyed newborn lying on a cream backdrop under a muslin wrap", pos: 'center' },
+  { src: `${IMG}nbg-mum-white-dress-cuddle.webp`, alt: "Mum in a white lace dress cuddling her sleeping newborn", pos: 'center 30%' },
+  { src: `${IMG}nbg-froggy-pose-cream-hat.webp`, alt: "Newborn resting chin on hands in a cream knitted hat", pos: 'center 40%' },
+  { src: `${IMG}nbg-sleeping-girl-lace-wrap.webp`, alt: "Sleeping newborn girl with a bow headband under a lace wrap", pos: 'center' },
+  { src: `${IMG}nbg-parents-hands-lifting-baby.webp`, alt: "Parents' hands gently lifting their sleeping newborn against a white background", pos: 'center' },
+  { src: `${IMG}nbg-mum-baby-black-and-white.webp`, alt: "Black and white portrait of mum gazing at her sleeping newborn", pos: 'center 40%' },
+  { src: `${IMG}nbg-parents-cuddle-baby-green.webp`, alt: "Mum and dad cuddling their newborn in a sage green outfit", pos: 'center 40%' },
+  { src: `${IMG}nbg-baby-resting-on-dads-hand.webp`, alt: "Awake newborn resting on dad's hand in a cream wrap", pos: '30% 40%' },
+  { src: `${IMG}nbg-baby-feet-wedding-rings.webp`, alt: "Newborn feet with mum and dad's wedding rings", pos: 'center' },
+  { src: `${IMG}nbg-baby-curled-in-sheer-wrap.webp`, alt: "Newborn curled up in a sheer wrap, floating against white", pos: 'center' },
+  { src: `${IMG}nbg-tiny-hand-black-and-white.webp`, alt: "Black and white close-up of a newborn's tiny hand holding mum's finger", pos: 'center 55%' },
+  { src: `${IMG}nbg-mum-holding-baby-green.webp`, alt: "Smiling mum holding her newborn in a sage green outfit", pos: 'center 40%' },
+  { src: `${IMG}nbg-sleeping-baby-cream-hat.webp`, alt: "Close-up of a sleeping newborn in a cream hat", pos: 'center 45%' },
+  { src: `${IMG}nbg-baby-asleep-on-forearm-bw.webp`, alt: "Black and white photo of a newborn asleep along dad's forearm", pos: 'center' },
+  { src: `${IMG}nbg-baby-girl-blush-headband.webp`, alt: "Awake newborn girl with a blush headband on a cream backdrop", pos: 'center' },
+  { src: `${IMG}nbg-parents-lifting-baby-green.webp`, alt: "Parents lifting their sleeping newborn in a sage green outfit", pos: 'center' },
+  { src: `${IMG}nbg-tiny-fingers-hand-hold.webp`, alt: "Tiny newborn fingers holding mum's hand", pos: 'center 50%' },
+];
+
+// Christmas & New Year announcement (header only). Set SEASON_ON to false in components/NewbornSeasonal.js after the season.
+const XMAS_WHATSAPP_LINK =
+  'https://wa.me/971526400679?text=' +
+  encodeURIComponent("Hi BreathArt! I'd like to know about your Christmas & New Year newborn offer.");
+
 const steps = [
   {
     icon: CalendarHeart,
@@ -294,6 +334,11 @@ export default function NewbornLandingPage() {
       {/* On phones the sticky bar below replaces the site-wide floating buttons */}
       <style>{`@media (max-width: 640px) { .whatsapp-float { display: none !important; } .payment-float-banner { display: none !important; } }`}</style>
  
+      {SEASON_ON && <SeasonalStyles />}
+      {SEASON_ON && <Snow />}
+      {SEASON_ON && <XmasBar href={XMAS_WHATSAPP_LINK} />}
+      {!SEASON_ON && <SeasonalStyles />}
+
       {/* ---------- Top bar ---------- */}
       <header className={styles.topbar}>
         <Link href="/" className={styles.logo}>
@@ -312,9 +357,15 @@ export default function NewbornLandingPage() {
         </div>
       </header>
  
-      {/* ---------- Hero ---------- */}
-      <section className={styles.hero}>
-        <div className={styles.heroText}>
+      {/* ---------- Hero: photo strip + intro card ---------- */}
+      <section aria-label="Newborn photography in Dubai">
+        <PhotoStrip images={heroStrip} />
+        <div className="nbx-intro">
+          {SEASON_ON && (
+            <a href={XMAS_WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="nbx-badge">
+              <span aria-hidden="true">❄</span> Christmas &amp; New Year offer is now on <span aria-hidden="true">❄</span>
+            </a>
+          )}
           <span className={styles.eyebrow}>From {STARTING_PRICE} · Home sessions across the UAE</span>
           <h1 className={styles.heroTitle}>
             Newborn Photography
@@ -326,7 +377,7 @@ export default function NewbornLandingPage() {
             your home. Female photographer available on request.
           </p>
  
-          <div className={styles.homeBanner}>
+          <div className={`${styles.homeBanner} nbx-home`}>
             <div className={styles.homeIcon}><Home size={22} /></div>
             <div>
               <strong>The studio comes to your home</strong>
@@ -340,7 +391,7 @@ export default function NewbornLandingPage() {
             <li><Check size={18} /> Parents &amp; siblings welcome</li>
           </ul>
  
-          <div className={styles.priceRow}>
+          <div className={`${styles.priceRow} nbx-row`}>
             <div className={styles.priceTag}>
               <span>Packages from</span>
               <strong>{STARTING_PRICE}</strong>
@@ -352,48 +403,23 @@ export default function NewbornLandingPage() {
             </div>
           </div>
  
-          <div className={styles.heroCtas}>
+          <div className={`${styles.heroCtas} nbx-cta`}>
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className={styles.btnPrimary} id="hero-whatsapp">
               <MessageCircle size={18} /> WhatsApp Us Now
             </a>
-            <a href="#book" className={styles.btnGhost}>Check Availability</a>
+            {SEASON_ON ? (
+              <a href={XMAS_WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className={styles.btnGhost}>Ask about the Christmas offer</a>
+            ) : (
+              <a href="#book" className={styles.btnGhost}>Check Availability</a>
+            )}
           </div>
-        </div>
- 
-        <div className={styles.heroMedia}>
-          <div className={styles.heroImgMain}>
-            <Image
-              src={`${IMG}lp-hero-newborn-smile-bow-hq.webp`}
-              alt="Smiling newborn baby girl with a bow headband, sleeping on a soft peach wrap, photographed by BreathART in Dubai"
-              fill
-              priority
-              sizes="(max-width: 900px) 100vw, 45vw"
-              quality={90}
-              style={{ objectFit: 'cover', objectPosition: '42% center' }}
-            />
-          </div>
-          <div className={styles.heroImgSmall}>
-            <Image
-              src={`${IMG}lp-hands.webp`}
-              alt="Newborn safely cradled in gentle hands"
-              fill
-              sizes="200px"
-              style={{ objectFit: 'cover' }}
-            />
-          </div>
-          <div className={styles.ratingCard}>
-            <div className={styles.stars}>
-              {[1, 2, 3, 4, 5].map((i) => <Star key={i} size={14} fill="currentColor" />)}
-            </div>
-            <span>Loved by Dubai parents</span>
-          </div>
-          <div className={styles.homeCard}>
-            <Home size={18} />
-            <span>We come to<br />your home</span>
-          </div>
-        </div>
+                </div>
       </section>
- 
+
+
+      {/* ---------- Editorial gallery ---------- */}
+      <NewbornGallery title="Every tiny detail, every first moment – captured gently, to keep forever." photos={nbGallery} pattern={[3, 2, 3, 2, 3, 2, 2]} />
+
       {/* ---------- Trust strip ---------- */}
       <section className={styles.trust} aria-label="Why BreathArt">
         {trustPoints.map(({ icon: Icon, text }) => (
