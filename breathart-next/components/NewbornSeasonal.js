@@ -146,24 +146,27 @@ const GCSS = `
 .nbg .r3 figure{aspect-ratio:4/5}
 .nbg .r2 figure{aspect-ratio:5/4}
 .nbg-row.rm{grid-template-columns:.8fr 1.25fr .8fr}
+.nbg-row.rlp{grid-template-columns:1.25fr .8fr}
+.nbg .rlp figure:first-child{aspect-ratio:5/4}
+.nbg .rlp figure:last-child{aspect-ratio:4/5}
 .nbg .rm figure{aspect-ratio:4/5}
 .nbg .rm figure:nth-child(2){aspect-ratio:5/4}
 .nbg img{transition:transform 1.2s ease}
 .nbg figure:hover img{transform:scale(1.03)}
-@media(max-width:700px){.nbg .r3{grid-template-columns:repeat(2,1fr)}.nbg .r3 figure:first-child{grid-column:span 2}.nbg .r2{grid-template-columns:1fr}.nbg .rm{grid-template-columns:repeat(2,1fr)}.nbg .rm figure:nth-child(2){grid-column:span 2;order:-1}}
+@media(max-width:700px){.nbg .r3{grid-template-columns:repeat(2,1fr)}.nbg .r3 figure:first-child{grid-column:span 2}.nbg .r2{grid-template-columns:1fr}.nbg .rm{grid-template-columns:repeat(2,1fr)}.nbg .rm figure:nth-child(2){grid-column:span 2;order:-1}.nbg .rlp{grid-template-columns:1fr}}
 `;
 
 // Editorial gallery: rows of 3 tall photos, then 2 wide photos, repeating.
 export function NewbornGallery({ title, photos, pattern = [3, 2] }) {
   const rows = [];
   let i = 0; let p = 0;
-  while (i < photos.length) { const t = pattern[p % pattern.length]; const n = Math.min(t === 'm' ? 3 : t, photos.length - i); const r = photos.slice(i, i + n); r.mix = t === 'm' && n === 3; rows.push(r); i += n; p += 1; }
+  while (i < photos.length) { const t = pattern[p % pattern.length]; const n = Math.min(t === 'm' ? 3 : t === 'lp' ? 2 : t, photos.length - i); const r = photos.slice(i, i + n); r.mix = t === 'm' && n === 3; r.lp = t === 'lp' && n === 2; rows.push(r); i += n; p += 1; }
   return (
     <section className="nbg" aria-label="Newborn photography gallery">
       <style dangerouslySetInnerHTML={{ __html: GCSS }} />
       <h2>{title}</h2>
       {rows.map((row, r) => (
-        <div key={r} className={`nbg-row ${row.mix ? 'rm' : row.length === 3 ? 'r3' : 'r2'}`}>
+        <div key={r} className={`nbg-row ${row.mix ? 'rm' : row.lp ? 'rlp' : row.length === 3 ? 'r3' : 'r2'}`}>
           {row.map((ph) => (
             <figure key={ph.src}>
               <Image src={ph.src} alt={ph.alt} fill sizes={row.mix ? '(max-width: 700px) 100vw, 45vw' : row.length === 3 ? '(max-width: 700px) 50vw, 33vw' : '(max-width: 700px) 100vw, 50vw'} quality={90} style={{ objectFit: 'cover', objectPosition: ph.pos || 'center' }} />
