@@ -3,6 +3,191 @@
 
 export const newBlogs = [
   {
+    slug: 'newborn-photoshoot-with-parents-dubai',
+    title: 'Newborn Photoshoot with Parents in Dubai: Pose Ideas for Mum, Dad & Baby',
+    metaTitle: 'Newborn Photoshoot with Parents Dubai | Pose Ideas | BreathART',
+    metaDescription: 'Newborn photos with mum and dad in Dubai: 10 simple pose ideas, what to wear, lifestyle vs themed newborn photography, and how a calm session runs. From AED 499.',
+    category: 'Newborn',
+    date: 'December 10, 2026',
+    image: '/assets/services/newborn/newborn-and-maternity/fam-parents-forehead-touch-newborn.webp',
+    faqs: [
+      {
+        q: 'Can parents be in the newborn photos?',
+        a: 'Yes, and we recommend it. Most sessions end with 15 to 20 minutes of portraits with mum, dad and any siblings. These are often the photos families frame first.',
+      },
+      {
+        q: 'What should parents wear for newborn photos?',
+        a: 'White, cream, beige or soft neutral colours in plain, soft fabrics. Avoid logos and busy patterns. Simple outfits keep the focus on your baby and look timeless.',
+      },
+      {
+        q: 'What is lifestyle newborn photography?',
+        a: 'Lifestyle newborn photography focuses on natural moments between parents and baby, such as cuddles, kisses and looking down at your little one, on a clean white or cream background with very few props.',
+      },
+      {
+        q: 'I am not comfortable in front of the camera. Will you guide us?',
+        a: 'Yes. Our photographers guide every pose step by step, from where to place your hands to where to look. Most parents tell us it felt relaxed and much easier than they expected.',
+      },
+      {
+        q: 'How much is a newborn photoshoot with parents in Dubai?',
+        a: 'Newborn packages start from AED 499, with Silver Nest at AED 699, Golden Nest at AED 999 and Diamond Nest at AED 1,800. Family portraits with parents can be included in your session.',
+      },
+    ],
+    content: `The newborn photos most families frame first are not always the baby alone. They are the quiet moments: a dad kissing tiny fingers, a mum cheek to cheek with her sleeping baby, two parents leaning in with their foreheads together. This guide shares simple pose ideas for a **newborn photoshoot with parents in Dubai**, what to wear and how **BreathART Photography Studio** keeps it relaxed, even if you feel shy in front of the camera.
+
+![Parents touching foreheads while holding their sleeping newborn, a lifestyle newborn portrait by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/fam-parents-forehead-touch-newborn.webp)
+
+## Lifestyle or themed newborn photos?
+
+* **Themed newborn photos** are styled setups for your baby: wraps, baskets, moon bowls, seasonal scenes. See our [newborn photoshoot themes](/blog/newborn-photoshoot-themes-ideas-dubai).
+* **Lifestyle newborn photos** are about connection. A clean white or cream background, soft light, very few props, and the focus on how you hold, look at and love your baby.
+
+Most families choose both: themed setups for the baby first, then 15 to 20 minutes of portraits with mum and dad at the end of the session.
+
+## 10 pose ideas for mum, dad and baby
+
+* **Cheek to cheek:** mum holds baby up close, both faces towards the camera
+* **Nose kiss:** a gentle kiss on baby's nose or forehead
+* **Dad's tiny-hand kiss:** dad kisses baby's fingers while mum holds baby
+* **Forehead touch:** parents lean in, foreheads together, baby held between them
+* **Looking down together:** both parents look down at baby, natural and calm
+* **The embrace:** dad wraps his arms around mum while she holds baby
+* **Smiling at the camera:** a simple, classic family portrait
+* **Baby in dad's arms:** big hands, tiny baby, beautiful contrast
+* **Close-up details:** baby's hand around a parent's finger
+* **Siblings:** a big brother or sister gently holding baby's hand
+
+![Smiling mum holding her sleeping newborn cheek to cheek, photographed by BreathART](/assets/services/newborn/newborn-and-maternity/fam-mum-cheek-to-cheek-baby.webp)
+
+![Dad kissing his newborn's tiny hand while mum holds the baby, a lifestyle newborn moment by BreathART](/assets/services/newborn/newborn-and-maternity/fam-dad-kissing-baby-hand.webp)
+
+## What parents should wear
+
+* **White, cream or beige**, which matches the clean studio background
+* **Soft, plain fabrics**: linen shirts, simple dresses, loose tops
+* **No logos, slogans or busy patterns**
+* **Mum and dad in matching tones**, not identical outfits
+* For skin-to-skin photos, a simple strapless top or a plain vest works well
+
+![Dad hugging mum as she holds their sleeping newborn, a family newborn portrait by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/fam-family-embrace-sleeping-baby.webp)
+
+## How a calm session works
+
+* **Baby first:** we photograph your baby while they are sleepy and settled, usually after a feed
+* **Parents next:** when baby is calm, we bring you in for the family portraits
+* **Guided posing:** we show you where to place your hands and where to look, step by step
+* **Breaks whenever needed** for feeding, nappies and cuddles
+
+Our studio in Al Qusais is kept warm, and our photographers are trained in newborn handling. Read our [newborn photography safety guide](/blog/newborn-photography-safety-guide-uae) for details.
+
+![Mum gently kissing her newborn's nose, a soft lifestyle newborn photo by BreathART](/assets/services/newborn/newborn-and-maternity/fam-mum-nose-kiss-baby.webp)
+
+## Don't forget the baby-only shots
+
+Parents' portraits look best alongside a few simple photos of your baby on their own: wrapped in a soft cocoon, a close-up of open eyes, or an awake moment in a headband.
+
+![Newborn in a cream cocoon wrap and knit hat, photographed from above by BreathART](/assets/services/newborn/newborn-and-maternity/fam-newborn-cream-wrap-overhead.webp)
+
+![Awake newborn girl in a soft headband and knit outfit, a natural newborn portrait by BreathART](/assets/services/newborn/newborn-and-maternity/fam-baby-girl-headband-awake.webp)
+
+## Studio or home?
+
+The clean white look is easiest in our **studio in Al Qusais, Dubai**. We also come to your home anywhere in the UAE, including [Abu Dhabi](/blog/newborn-photographer-abu-dhabi), and use your brightest room and a window for soft light. See our [at-home newborn photography](/blog/at-home-newborn-photography-dubai) guide.
+
+## Packages
+
+Newborn packages start from **AED 499**, with Silver Nest at AED 699, Golden Nest at AED 999 and Diamond Nest at AED 1,800. You can split payments with Tabby or Tamara, and a lady photographer is available on request. Use our [newborn photoshoot checklist](/blog/newborn-photoshoot-checklist-dubai) to prepare, see all packages on our [newborn photography Dubai](/newborn-photography-dubai) page, or message us on WhatsApp at **+971 52 640 0679** with your due date.`,
+  },
+  {
+    slug: 'christmas-newborn-photoshoot-dubai-abu-dhabi',
+    title: "Christmas Newborn Photoshoot in Dubai & Abu Dhabi: Baby's First Christmas Ideas",
+    metaTitle: 'Christmas Newborn Photoshoot Dubai & Abu Dhabi | BreathART',
+    metaDescription: "Plan your baby's first Christmas newborn photoshoot in Dubai or Abu Dhabi: festive setups, the best age, studio or at-home sessions, safety and packages from AED 499.",
+    category: 'Newborn',
+    date: 'December 10, 2026',
+    image: '/assets/gallery/family/christmas-newborn-santa-portrait.jpg',
+    faqs: [
+      {
+        q: 'Can we book a Christmas newborn photoshoot in Abu Dhabi?',
+        a: 'Yes. Our team comes to your home anywhere in Abu Dhabi, including Al Reem, Saadiyat, Yas, Khalifa City and Al Ain, with lighting, wraps and a festive setup. You can also visit our studio in Al Qusais, Dubai. A travel charge may apply for home sessions.',
+      },
+      {
+        q: 'Is it too late to book a newborn shoot before Christmas?',
+        a: 'December fills up quickly, so message us as soon as possible on WhatsApp with your baby’s date of birth.',
+      },
+      {
+        q: 'What age is best for a Christmas newborn photoshoot?',
+        a: 'The first 5 to 14 days are ideal for sleepy, curled-up newborn poses. Older babies are welcome too: at a few months old they give lovely smiles and awake portraits in Santa hats.',
+      },
+      {
+        q: 'Do we need to bring Christmas outfits or props?',
+        a: 'No. Santa hats, red and cream wraps, knits, baskets and the festive setup are all provided. You are welcome to bring a family ornament or a personalised stocking to include in the photos.',
+      },
+      {
+        q: 'How much does a Christmas newborn photoshoot cost?',
+        a: 'Newborn packages start from AED 499, with Silver Nest at AED 699, Golden Nest at AED 999 and Diamond Nest at AED 1,800. Mention the Christmas setup when you book, and you can split payments with Tabby or Tamara.',
+      },
+    ],
+    content: `Your baby's first Christmas only happens once. A **Christmas newborn photoshoot** captures it in soft reds, creams and twinkling lights, with photos you will frame, send to grandparents and look back on every December. Here is how to plan one with **BreathART Photography Studio**, in our Dubai studio or at your home anywhere in Dubai and Abu Dhabi.
+
+![Sleeping newborn in a Santa hat in a basket, surrounded by Santa, reindeer and snow, photographed by BreathART](/assets/gallery/family/christmas-newborn-santa-portrait.jpg)
+
+## Christmas newborn setup ideas
+
+* **Santa and reindeer:** a sleeping baby in a tiny Santa hat, with snow, Santa and reindeer around the basket
+* **Classic red wrap:** a simple red wrap on a deep red backdrop, warm and timeless
+* **Cosy winter knits:** cream knit hats, soft teddies and fluffy textures
+* **Flat-lay scene:** baby tucked in among festive props, photographed from above
+* **Family by the tree:** parents in white or cream holding baby in red
+* **Your own details:** a family ornament, a personalised stocking or a name sign
+
+![Newborn wrapped in red on a deep red backdrop, a classic Christmas newborn setup by BreathART in Dubai](/assets/gallery/family/christmas-newborn-red-wrap-red-backdrop.webp)
+
+## The best age for Christmas newborn photos
+
+The first **5 to 14 days** after birth are ideal. Babies sleep deeply and curl naturally into the classic newborn poses. Was your baby born in November? Older babies photograph beautifully too: at two to four months they give big smiles and wide-eyed portraits in a Santa hat.
+
+## Studio in Dubai or at home in Abu Dhabi?
+
+**Our studio in Al Qusais, Dubai** has the full Christmas setup ready, kept warm, with every wrap, hat and prop on hand.
+
+**At home**, our team brings lighting, wraps and a festive setup to you, anywhere in Dubai and across Abu Dhabi:
+
+* Abu Dhabi city, Al Reem Island and Saadiyat
+* Yas Island, Al Raha Beach and Khalifa City
+* Mohammed Bin Zayed City, Al Shamkha and Al Ain
+
+Home sessions are perfect if you have just come home from hospital, or if you want your own tree and lights in the photos. A travel charge may apply depending on your location. Read more about our [newborn photographer in Abu Dhabi](/blog/newborn-photographer-abu-dhabi) service.
+
+![Newborn in a red Santa wrap and hat beside Santa and reindeer, photographed from above by BreathART](/assets/gallery/family/christmas-newborn-santa-flatlay.jpg)
+
+## Safety comes first
+
+Festive props never come before your baby's comfort. Our photographers are trained in newborn handling, the room is kept warm, props are cleaned between sessions and we never force a pose. See our [newborn photography safety guide](/blog/newborn-photography-safety-guide-uae).
+
+![Sleeping newborn in a cream knit hat with a teddy, a cosy winter newborn setup by BreathART](/assets/gallery/family/winter-newborn-knit-hat-teddy.webp)
+
+## What parents should wear
+
+Most parents join a few family portraits at the end. For Christmas photos:
+
+* **White or cream** for parents, with baby in red, looks festive without being busy
+* Soft knits and plain fabrics photograph best
+* Avoid logos and loud Christmas jumpers next to a newborn
+* Siblings can add a touch of red or green
+
+![Parents dressed in white holding their newborn in a red wrap, a family Christmas portrait at BreathART](/assets/gallery/family/christmas-family-newborn-red-wrap.jpg)
+
+## When to book
+
+December is our busiest month. **Message us now** on WhatsApp with your due date or your baby's date of birth, and we will hold the earliest available date. Booking early also leaves time to receive your edited photos for Christmas cards and gifts.
+
+Planning a bigger family session too? See our [Christmas family photoshoot guide](/blog/christmas-family-photoshoot-dubai), and use our [newborn photoshoot checklist](/blog/newborn-photoshoot-checklist-dubai) to pack for the day.
+
+## Packages
+
+Newborn packages start from **AED 499**, with Silver Nest at AED 699, Golden Nest at AED 999 and Diamond Nest at AED 1,800. You can split payments with Tabby or Tamara, and a lady photographer is available on request. See all themes and packages on our [newborn photography Dubai](/newborn-photography-dubai) page, or message us on WhatsApp at **+971 52 640 0679**.`,
+  },
+  {
     slug: 'newborn-photoshoot-checklist-dubai',
     title: 'What to Bring to a Newborn Photoshoot in Dubai: A Simple Checklist for Parents',
     metaTitle: 'Newborn Photoshoot Checklist Dubai: What to Bring & How to Prepare',
@@ -229,11 +414,11 @@ The hour before sunset gives the softest light and the warmest colours. Early mo
 
 ## How the hidden photographer works
 
-1. **We plan together** on WhatsApp: the exact spot, the time and where you will stand
-2. **We agree a signal**, for example touching your hair or taking off your sunglasses
-3. **Our photographer arrives early** and blends in like a tourist with a camera
-4. **You give the signal**, go down on one knee, and we capture everything from a distance
-5. **We come over** to congratulate you both and take a few portraits
+* **We plan together** on WhatsApp: the exact spot, the time and where you will stand
+* **We agree a signal**, for example touching your hair or taking off your sunglasses
+* **Our photographer arrives early** and blends in like a tourist with a camera
+* **You give the signal**, go down on one knee, and we capture everything from a distance
+* **We come over** to congratulate you both and take a few portraits
 
 ![Couple embracing by a heritage pillar on the Dubai Creek, photographed by BreathART](/assets/gallery/wedding/breathart-couple-shoot-al-seef-dubai-creek.webp)
 
