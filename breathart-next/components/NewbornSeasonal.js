@@ -243,7 +243,7 @@ export function NewbornPackages({ packages, note, waNumber = '971526400679' }) {
 
 
 const FCSS = `
-.nbf{position:relative;height:clamp(620px,calc(100vh - 120px),900px);min-height:560px;overflow:hidden;background:#d9d2cc;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center}
+.nbf{position:relative;min-height:clamp(600px,calc(100vh - 120px),900px);padding:3.5rem 0 4.5rem;overflow:hidden;background:#d9d2cc;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center}
 .nbf-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.8s ease}
 .nbf-slide.on{opacity:1}
 .nbf-slide.on img{animation:nbfKen 9s ease-out forwards}
