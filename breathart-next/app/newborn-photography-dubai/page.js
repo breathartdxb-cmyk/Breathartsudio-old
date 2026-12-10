@@ -137,7 +137,6 @@ const nbGallery = [
   { src: `${IMG}nbg-sleeping-baby-cream-hat.webp`, alt: "Close-up of a sleeping newborn in a cream hat", pos: 'center 45%' },
   { src: `${IMG}nbg-baby-asleep-on-forearm-bw.webp`, alt: "Black and white photo of a newborn asleep along dad's forearm", pos: 'center' },
   { src: `${IMG}nbg-baby-girl-blush-headband.webp`, alt: "Awake newborn girl with a blush headband on a cream backdrop", pos: 'center' },
-  { src: `${IMG}nbg-parents-silhouette-newborn.webp`, alt: "Silhouette of mum and dad touching foreheads over their newborn", pos: 'center 45%' },
   { src: `${IMG}nbg-parents-lifting-baby-green.webp`, alt: "Parents lifting their sleeping newborn in a sage green outfit", pos: 'center' },
   { src: `${IMG}nbg-mum-kiss-pink-wrap.webp`, alt: "Mum leaning in to her sleeping newborn girl in a pink wrap and flower headband", pos: 'center 35%' },
 ];
@@ -438,7 +437,7 @@ export default function NewbornLandingPage() {
 
 
       {/* ---------- Editorial gallery ---------- */}
-      <NewbornGallery title="Every tiny detail, every first moment – captured gently, to keep forever." photos={nbGallery} pattern={[3, 2, 3, 2, 3, 2, 'm']} />
+      <NewbornGallery title="Every tiny detail, every first moment – captured gently, to keep forever." photos={nbGallery} pattern={[3, 2, 3, 2, 3, 2, 'lp']} />
 
       {/* ---------- Packages ---------- */}
       <NewbornPackages packages={packages} note="Home sessions available across the UAE. A travel charge may apply for home sessions, depending on your location. Pay later with Tabby or Tamara." />
