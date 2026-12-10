@@ -3,6 +3,185 @@
 
 export const newBlogs = [
   {
+    slug: 'pre-wedding-photoshoot-poses-ideas-dubai',
+    title: 'Pre-Wedding Photoshoot Poses in Dubai: 15 Natural Couple Pose Ideas',
+    metaTitle: 'Pre-Wedding Photoshoot Poses & Ideas Dubai | 15 Couple Poses',
+    metaDescription: '15 natural pre-wedding and couple photoshoot poses for Dubai, from Museum of the Future to Old Dubai and the beach, plus tips for camera-shy couples. From AED 499.',
+    category: 'Wedding',
+    date: 'December 10, 2026',
+    image: '/assets/gallery/wedding/breathart-couple-shoot-museum-of-the-future-lift-wide.webp',
+    faqs: [
+      {
+        q: 'We are camera-shy. Will you tell us how to pose?',
+        a: 'Yes. Our photographers guide every pose step by step and give you small actions, like walking, whispering or spinning, instead of stiff poses. Most couples relax within the first ten minutes.',
+      },
+      {
+        q: 'How many poses and outfits can we do in one pre-wedding shoot?',
+        a: 'In a 1 to 2 hour session most couples try 10 to 15 poses and one or two outfits. Two-location packages give you time for an extra outfit change.',
+      },
+      {
+        q: 'Which Dubai locations are best for couple poses?',
+        a: 'Downtown Dubai and the Burj Khalifa, Museum of the Future, Old Dubai and Al Seef, the Dubai Creek, quiet beaches and green parks for picnic shoots. Some locations need a permit, and we advise you when you book.',
+      },
+      {
+        q: 'Can we bring our pet to the couple shoot?',
+        a: 'Yes, pets are welcome at outdoor locations where they are allowed. Tell us in advance so we can plan the poses and timing.',
+      },
+      {
+        q: 'How much is a pre-wedding photoshoot in Dubai?',
+        a: 'From AED 499 for a 1 to 2 hour session at one location, with 15 to 20 edited photos and all raw photos. AED 799 adds a cinematic romance video, and AED 999 covers two locations.',
+      },
+    ],
+    content: `Most couples tell us the same thing before their shoot: "We don't know how to pose." The good news is you don't need to. The best pre-wedding photos come from small, natural actions, not stiff poses. Here are 15 couple pose ideas we use on **pre-wedding photoshoots in Dubai** with **BreathART Photography Studio**, and the locations where they look best.
+
+![Groom lifting his bride in front of the Museum of the Future, a playful pre-wedding pose in Dubai by BreathART](/assets/gallery/wedding/breathart-couple-shoot-museum-of-the-future-lift-wide.webp)
+
+## Poses for close, romantic photos
+
+* **The forehead touch:** stand close, foreheads together, eyes closed
+* **The almost-kiss:** lean in and stop just before the kiss
+* **The whisper:** one of you whispers something silly in the other's ear, and the real laugh is the photo
+* **Back hug:** he wraps his arms around her from behind, both looking at the view
+* **Hands close-up:** your hands together, showing the ring
+
+![Couple sharing a kiss on a Downtown Dubai street, a romantic pre-wedding pose by BreathART](/assets/gallery/wedding/breathart-couple-shoot-city-kiss.webp)
+
+## Poses with movement
+
+* **The walk:** hold hands and walk towards the camera, talking to each other, not to us
+* **The twirl:** he spins her once, perfect for a flowing dress
+* **The lift:** a playful lift, great at Museum of the Future or on the beach
+* **Running together:** hand in hand along the waterfront or the sand
+* **The dip:** a classic dance dip in front of the Burj Khalifa
+
+![Groom lifting his bride on the beach, a joyful couple pose photographed by BreathART in Dubai](/assets/gallery/wedding/breathart-couple-shoot-beach-lift.webp)
+
+## Relaxed, sitting and lying poses
+
+* **On a heritage bench:** sit close, turn towards each other, coffee cups in hand
+* **Lying on the grass:** heads together, photographed from above
+* **The picnic:** a blanket, flowers and a bottle of something bubbly
+* **Leaning in a doorway:** carved wooden doors in Old Dubai frame you perfectly
+* **Looking at each other, not the camera:** the simplest pose, and often the favourite
+
+![Couple sitting on a bench by a heritage wall in Old Dubai, a relaxed pre-wedding pose by BreathART](/assets/gallery/wedding/breathart-couple-shoot-heritage-bench.webp)
+
+![Couple posing at a carved wooden door in Old Dubai, photographed by BreathART](/assets/gallery/wedding/breathart-couple-shoot-heritage-carved-door.webp)
+
+![Couple lying on the grass with heads together, photographed from above by BreathART in Dubai](/assets/gallery/wedding/breathart-couple-shoot-lying-on-grass.webp)
+
+## Match the pose to the location
+
+* **Downtown and the Burj Khalifa:** dips, twirls and walking shots with the tower behind you
+* **Museum of the Future:** lifts and wide shots with the building's curves
+* **Old Dubai and Al Seef:** doorways, benches, arches and black-and-white portraits
+* **Beaches and the waterfront:** running, lifts and walking in soft morning light
+* **Parks:** picnics, lying on the grass and golden-hour portraits under the trees
+
+For timings, permits and more locations, read our [pre-wedding photoshoot guide](/blog/pre-wedding-photoshoot-dubai) and our list of [wedding photography locations in Dubai and the UAE](/blog/top-wedding-photography-locations-dubai-uae).
+
+![Couple at the white shell structure on the Dubai waterfront, photographed by BreathART](/assets/gallery/wedding/breathart-couple-shoot-dubai-waterfront-white-shell.webp)
+
+## Tips for camera-shy couples
+
+* **Think actions, not poses:** walk, whisper, laugh, spin
+* **Keep touching:** a hand on the waist, fingers interlaced, a head on a shoulder
+* **Relax your hands and shoulders:** shake them out between shots
+* **Bring a prop:** a straw hat, flowers, a picnic basket, even your dog
+* **Trust the first ten minutes:** everyone feels awkward at first, then it gets easy
+
+![Couple in straw hat smiling together in Downtown Dubai, a natural couple portrait by BreathART](/assets/gallery/wedding/breathart-couple-shoot-straw-hat-portrait.webp)
+
+![Couple walking their pug on the Dubai waterfront, a fun pre-wedding idea by BreathART](/assets/gallery/wedding/breathart-couple-shoot-waterfront-pug.webp)
+
+## Packages
+
+Couple and pre-wedding packages start from **AED 499** for a 1 to 2 hour session with 15 to 20 edited photos and all raw photos. AED 799 adds a cinematic romance video, and AED 999 covers two locations. You can split payments with Tabby or Tamara.
+
+Planning a proposal first? Read our [surprise proposal photography guide](/blog/surprise-proposal-photographer-dubai). See more couple work on our [wedding and pre-wedding photography](/services/wedding) page, or message us on WhatsApp at **+971 52 640 0679** with your date and favourite location.`,
+  },
+  {
+    slug: 'award-night-gala-dinner-photography-dubai',
+    title: 'Award Night, Gala Dinner & Year-End Party Photography in Dubai',
+    metaTitle: 'Award Night & Gala Dinner Photography Dubai | Corporate Events',
+    metaDescription: 'Plan photo and video for your award night, gala dinner or company year-end party in Dubai and Abu Dhabi: shot list, stage and trophy moments, guest photos and reels.',
+    category: 'Event',
+    date: 'December 10, 2026',
+    image: '/assets/corporate-events/ypo-award.webp',
+    faqs: [
+      {
+        q: 'Do you photograph award nights and gala dinners in Dubai?',
+        a: 'Yes. We cover award ceremonies, gala dinners, year-end parties and company celebrations across Dubai, Abu Dhabi and the UAE, in photo and video.',
+      },
+      {
+        q: 'How do you make sure every award winner is photographed?',
+        a: 'Share the run of show and the list of awards before the event. We agree where winners will stand with the presenter and photograph every handover from the same position, so the set looks consistent.',
+      },
+      {
+        q: 'Can we get photos the same night for social media?',
+        a: 'Yes, on request we can deliver a small set of edited highlights the same evening, so your team can post while the event is still trending.',
+      },
+      {
+        q: 'Can you film a highlight video and reels too?',
+        a: 'Yes. One BreathART team can cover photos, an event highlight film and vertical reels for Instagram, LinkedIn and TikTok from the same booking.',
+      },
+    ],
+    content: `December and January are award season in Dubai: company year-end parties, gala dinners, award nights and celebrations. These evenings move fast, the lighting is low and every winner expects a good photo on stage. This guide explains how to plan photo and video coverage that gets every moment, from the events our **BreathART** team covers across Dubai and Abu Dhabi.
+
+![Award winner holding a trophy on stage at a networking evening in Dubai, photographed by BreathART](/assets/corporate-events/ypo-award.webp)
+
+## Moments to plan for
+
+* **Arrivals and the welcome:** guests, the branded backdrop and the venue before it fills up
+* **Opening speech and the CEO's address**
+* **Every award handover:** presenter, winner, trophy and backdrop in one frame
+* **Group photos:** each team, the leadership, all the winners together
+* **Candid guest moments:** laughter, toasts and conversations at the tables
+* **Entertainment and the dance floor**
+* **Venue and brand details:** stage design, table settings, signage and sponsor logos
+
+![Guests enjoying a corporate evening event in Dubai, candid photo by BreathART](/assets/corporate-events/ypo-guests.webp)
+
+## Getting every award right
+
+Award handovers are the photos everyone asks for, and they happen in seconds. Before the night:
+
+* **Share the run of show** and the list of award categories and winners
+* **Agree a handover spot** where the winner, the presenter and the backdrop are all lit
+* **Ask winners to pause** for two seconds and look at the camera after the handshake
+* **Plan the group photo** of all winners at the end, before guests leave
+
+![Opening ceremony stage at a corporate event in Dubai, covered by BreathART](/assets/corporate-events/yda-ceremony.webp)
+
+## Low light and stage lighting
+
+Gala dinners are often dim and colourful, with spotlights on stage. A professional event photographer brings fast lenses and off-camera flash, and works with the venue's AV team so faces look natural, not orange or washed out.
+
+## Brand and venue details
+
+Before doors open, we photograph the empty room, stage design, table settings and branded areas. These clean shots are useful for next year's planning, your venue partners and your sponsors.
+
+![Branded stand at a corporate exhibition in Dubai, photographed by BreathART](/assets/corporate-events/emircom.webp)
+
+![Gallery-style event space with artwork on red walls, photographed by BreathART in Dubai](/assets/corporate-events/art-exhibition.webp)
+
+## Photo, film and reels from one team
+
+A short highlight film and two or three vertical reels keep the energy of the night alive on LinkedIn and Instagram long after the event. Booking photo and video from one team means one brief, one point of contact and a consistent look, like our coverage of AI Everything in Abu Dhabi.
+
+![AI Everything event in Abu Dhabi, filmed and photographed by BreathART](/assets/corporate-events/poster-ai-everything.webp)
+
+## Delivery
+
+* **Same evening, on request:** a small set of edited highlights for social media
+* **Full gallery:** the complete edited set on the date we agree
+* **Film and reels:** delivered on the agreed date
+
+## Plan your event coverage
+
+See our [corporate and event photography](/services/corporate) page for recent work, and our guides to [conference and exhibition photography](/blog/conference-exhibition-photography-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Send your date, venue and expected guest numbers on WhatsApp to **+971 52 640 0679** for a clear, fixed quote.`,
+  },
+  {
     slug: 'newborn-photoshoot-with-parents-dubai',
     title: 'Newborn Photoshoot with Parents in Dubai: Pose Ideas for Mum, Dad & Baby',
     metaTitle: 'Newborn Photoshoot with Parents Dubai | Pose Ideas | BreathART',
