@@ -111,7 +111,6 @@ const themes = [
   { src: `${IMG}th-seashell.webp`, name: 'Seashell Princess', note: 'Pearly shell, coral and soft roses' },
   { src: `${IMG}th-butterfly.webp`, name: 'Butterfly Dreams', note: 'Pastel wings framed with flowers' },
   { src: `${IMG}th-sunflower-bouquet.webp`, name: 'Sunflower Bouquet', note: 'Wrapped like a bunch of sunshine' },
-  { src: `${IMG}th-peacock-krishna.webp`, name: 'Little Krishna', note: 'Peacock feathers and a tiny flute' },
 ];
  
 
@@ -165,6 +164,10 @@ const packages = [
 ];
 
 // Christmas & New Year announcement (header only). Set SEASON_ON to false in components/NewbornSeasonal.js after the season.
+const THEMES_WHATSAPP_LINK =
+  'https://wa.me/971526400679?text=' +
+  encodeURIComponent("Hi BreathArt! I'd like to see more of your newborn themes.");
+
 const XMAS_WHATSAPP_LINK =
   'https://wa.me/971526400679?text=' +
   encodeURIComponent("Hi BreathArt! I'd like to know about your Christmas & New Year newborn offer.");
@@ -517,10 +520,22 @@ export default function NewbornLandingPage() {
               </figcaption>
             </figure>
           ))}
+          <a href={THEMES_WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="nbt-more" aria-label="75+ real newborn themes – enquire on WhatsApp">
+            <strong>75+</strong>
+            <em>Real themes</em>
+            <span>Styled in-house with baby-safe props</span>
+          </a>
         </div>
+        <style>{`
+          .nbt-more{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.2rem;min-height:100%;padding:2rem 1rem;border-radius:18px;text-decoration:none;color:#fff;background:linear-gradient(160deg,#b0806f 0%,#845a4b 100%);box-shadow:0 20px 40px -28px rgba(59,35,26,.6);transition:transform .3s ease}
+          .nbt-more:hover{transform:translateY(-4px)}
+          .nbt-more strong{font-family:var(--serif);font-size:clamp(3.2rem,6vw,5rem);line-height:1;font-weight:600}
+          .nbt-more em{font-family:var(--font-brush),cursive;font-style:normal;font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.1;margin-top:.2rem}
+          .nbt-more span{font-size:.85rem;opacity:.9;max-width:14rem;margin-top:.5rem}
+        `}</style>
         <div className={styles.center}>
-          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className={styles.btnGhost}>
-            <MessageCircle size={18} /> Ask about a theme
+          <a href={THEMES_WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className={styles.btnPrimary}>
+            <MessageCircle size={18} /> Enquire more
           </a>
         </div>
       </section>
