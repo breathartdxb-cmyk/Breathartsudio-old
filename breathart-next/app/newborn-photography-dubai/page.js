@@ -117,7 +117,7 @@ const themes = [
 // Hero photos (full-screen, sliding). mpos = focus point on phones.
 const heroPhotos = [
   { src: `${IMG}hero-nb-smile-bow-wrap.webp`, alt: 'Smiling newborn girl with a bow headband in a peach wrap, photographed by BreathART in Dubai', pos: 'center 55%', mpos: '40% 50%' },
-  { src: `${IMG}hero-nb-white-hat-sleeping.webp`, alt: 'Sleeping newborn in a white knitted hat resting on soft fur', pos: 'center 58%', mpos: 'center 55%' },
+  { src: `${IMG}hero-nb-parents-hands-lifting.webp`, msrc: `${IMG}hero-nb-parents-hands-mobile.webp`, alt: "Mum and dad's hands lifting their sleeping newborn against a white background", pos: 'center 55%', mpos: '18% 60%' },
   { src: `${IMG}hero-nb-lace-wrap-bow.webp`, alt: 'Sleeping newborn girl with a bow headband under a cream lace wrap', pos: 'center 40%', mpos: '50% 40%' },
 ];
 
