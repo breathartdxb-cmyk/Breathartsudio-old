@@ -246,6 +246,8 @@ const FCSS = `
 .nbf{position:relative;min-height:clamp(600px,calc(100vh - 120px),900px);padding:3.5rem 0 4.5rem;overflow:hidden;background:#d9d2cc;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center}
 .nbf-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.8s ease}
 .nbf-slide.on{opacity:1}
+.nbf-mb{display:none}
+@media(max-width:700px){.nbf-dk{display:none}.nbf-mb{display:block}}
 .nbf-slide.on img{animation:nbfKen 9s ease-out forwards}
 .nbf:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(40,28,22,.38) 0%,rgba(40,28,22,.22) 45%,rgba(40,28,22,.08) 75%),linear-gradient(180deg,rgba(30,20,16,.25) 0%,rgba(30,20,16,0) 30%,rgba(30,20,16,0) 70%,rgba(30,20,16,.3) 100%);pointer-events:none}
 .nbf-in{position:relative;z-index:2;max-width:1100px;padding:0 1.2rem}
@@ -306,7 +308,8 @@ export function FullHero({ images, badge, eyebrow, lines, tagline, ctas, rating,
       <section className="nbf" aria-label="Newborn photography in Dubai">
         {images.map((im, k) => (
           <figure key={im.src} className={`nbf-slide${k === i ? ' on' : ''}`} aria-hidden={k !== i}>
-            <Image src={im.src} alt={im.alt} fill priority={k === 0} sizes="100vw" quality={90} style={{ objectFit: 'cover', objectPosition: im.pos || 'center' }} className="nbf-img" />
+            <Image src={im.src} alt={im.alt} fill priority={k === 0} sizes="100vw" quality={90} style={{ objectFit: 'cover', objectPosition: im.pos || 'center' }} className={im.msrc ? 'nbf-img nbf-dk' : 'nbf-img'} />
+            {im.msrc && <Image src={im.msrc} alt="" fill sizes="100vw" quality={90} style={{ objectFit: 'cover', objectPosition: im.mpos || 'center' }} className="nbf-img nbf-mb" />}
           </figure>
         ))}
         <style dangerouslySetInnerHTML={{ __html: images.map((im, k) => (im.mpos ? `@media(max-width:700px){.nbf-slide:nth-of-type(${k + 1}) img{object-position:${im.mpos}!important}}` : '')).join('') }} />
