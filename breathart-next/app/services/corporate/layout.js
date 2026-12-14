@@ -1,28 +1,26 @@
 import { BreadcrumbSchema, WebPageSchema, ServiceSchema } from '../../schema';
 
 export const metadata = {
-  title: 'Corporate & Event Photography Dubai & Abu Dhabi | BreathART',
-  description: 'Corporate headshots, team photos, conferences, product launches, award nights and company events in Dubai & Abu Dhabi. Photo and video, on-site or in studio.',
+  title: 'Corporate Photography Dubai | Event Photographer & Headshots | BreathART',
+  description: 'Corporate photography and event photographer in Dubai & Abu Dhabi: executive headshots, team photos, conferences, launches and award nights. Photo, film and reels.',
   alternates: {
     canonical: '/services/corporate',
   },
   openGraph: {
-    title: 'Corporate & Event Photography Dubai & Abu Dhabi | BreathART',
-    description: 'Corporate headshots, team photos, conferences, product launches, award nights and company events in Dubai & Abu Dhabi. Photo and video, on-site or in studio.',
+    title: 'Corporate Photography Dubai | Event Photographer & Headshots | BreathART',
+    description: 'Corporate photography and event photographer in Dubai & Abu Dhabi: executive headshots, team photos, conferences, launches and award nights. Photo, film and reels.',
     url: 'https://www.breathartstudio.com/services/corporate',
     images: [
       {
-        url: '/assets/gallery/corporate/pexels-ono-kosuki-5648103.webp',
-        width: 1200,
-        height: 630,
-        alt: 'Corporate and event photography in Dubai',
+        url: '/assets/corporate-events/dell-forum.webp',
+        alt: 'Corporate event photography in Dubai by BreathART',
       },
     ],
   },
   twitter: {
-    title: 'Corporate & Event Photography Dubai & Abu Dhabi | BreathART',
-    description: 'Corporate headshots, team photos, conferences, product launches, award nights and company events in Dubai & Abu Dhabi. Photo and video, on-site or in studio.',
-    images: ['/assets/gallery/corporate/pexels-ono-kosuki-5648103.webp'],
+    title: 'Corporate Photography Dubai | Event Photographer & Headshots | BreathART',
+    description: 'Corporate photography and event photographer in Dubai & Abu Dhabi: executive headshots, team photos, conferences, launches and award nights. Photo, film and reels.',
+    images: ['/assets/corporate-events/dell-forum.webp'],
   },
 };
 
