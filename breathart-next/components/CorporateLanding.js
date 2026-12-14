@@ -28,7 +28,16 @@ const faqs = [
   ['Can we get reels for social media?', 'Yes. We edit vertical reels for Instagram, LinkedIn and TikTok from the same shoot.'],
   ['How quickly do we receive the photos?', 'We agree a delivery date before the shoot and deliver on time. Express delivery is available on request.'],
   ['Do you work with companies in Abu Dhabi?', 'Yes, we work with companies across Dubai, Abu Dhabi and the wider UAE.'],
+  ['How much does corporate photography cost in Dubai?', 'It depends on the number of people, hours on site and whether you need video. Send us the date, venue and what you need on WhatsApp and we reply with a clear, fixed quote before you book.'],
+  ['Can you do headshots for our whole team in one day?', 'Yes. We set up a mobile studio at your office and photograph each person in a few minutes, with the same lighting and background so the whole team looks consistent on your website and LinkedIn.'],
+  ['Do you provide both photography and videography for events?', 'Yes. One BreathART team can cover event photography, a highlight film and vertical reels from the same booking, with one brief and one point of contact.'],
 ];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
 
 const css = `
 .ce{background:#14110F;color:#F4EEE8;font-family:var(--font-inter),Inter,sans-serif}
@@ -57,6 +66,12 @@ const css = `
 .ce-sec{padding-top:120px;padding-bottom:120px}
 .ce-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:48px}
 .ce-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ce-seo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;border-top:1px solid #2E2621;padding-top:80px}
+.ce-seo-txt{font-size:16px;line-height:1.75;color:#CFC3B8}
+.ce-seo-txt p{margin:0 0 18px}
+.ce-seo-txt h3{font-family:var(--font-playfair),'Playfair Display',serif;font-weight:500;font-size:24px;color:#F4EEE8;margin:28px 0 10px}
+.ce-seo-txt a{color:#D8B58F;text-decoration:underline}
+@media (max-width:900px){.ce-seo{grid-template-columns:1fr;gap:24px;padding-top:56px}}
 .ce-card img{width:100%;height:300px;object-fit:cover;display:block}
 .ce-card h3{margin:14px 0 6px;font-size:20px;font-weight:500}
 .ce-card p{margin:0;font-size:15px;line-height:1.6;color:#B9ADA3}
@@ -137,6 +152,7 @@ export default function CorporateLanding() {
   return (
     <main className="ce">
       <style dangerouslySetInnerHTML={{ __html: css }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <section className="ce-hero">
         <AutoplayVideo src={`${A}hero.mp4`} poster={`${A}poster-ai-everything.webp`} />
@@ -181,6 +197,24 @@ export default function CorporateLanding() {
         </div>
       </section>
 
+      <section id="about" className="ce-w" style={{ paddingBottom: 120 }}>
+        <div className="ce-seo">
+          <div>
+            <span className="ce-eye">Corporate photography in Dubai</span>
+            <h2 className="ce-serif ce-h2" style={{ marginTop: 14 }}>A corporate and event photographer <span className="ce-it">your team can rely on.</span></h2>
+          </div>
+          <div className="ce-seo-txt">
+            <p>BreathART is a Dubai photography studio in Al Qusais with more than 12 years of experience. Our corporate photography covers everything a business needs to look professional online and in print: executive headshots, team photos, office and brand images, and full coverage of company events, in Dubai, Abu Dhabi and across the UAE.</p>
+            <h3>Corporate headshots and team photos</h3>
+            <p>We bring a mobile studio to your office, so your team is photographed in a few minutes each, with consistent lighting and backgrounds for your website, LinkedIn, press and company profile. Executives can also visit our studio for a private session.</p>
+            <h3>Event photography for conferences, launches and award nights</h3>
+            <p>As an event photographer in Dubai, we cover conferences, exhibitions, product launches, gala dinners, award ceremonies, office inaugurations and year-end parties. We plan the run of show with your team, capture every speaker, VIP and award handover, and can deliver highlights the same day for social media. Read our guides to <a href="/blog/conference-exhibition-photography-dubai">conference and exhibition photography</a>, <a href="/blog/award-night-gala-dinner-photography-dubai">award night and gala dinner photography</a> and <a href="/blog/event-photography-abu-dhabi">event photography in Abu Dhabi</a>.</p>
+            <h3>Corporate videography and social reels</h3>
+            <p>One team covers photos, an event highlight film and vertical reels for Instagram, LinkedIn and TikTok, briefed once and delivered on the date we agree. Every project gets a clear, fixed quote before we start.</p>
+          </div>
+        </div>
+      </section>
+
       <section id="film" className="ce-light">
         <div className="ce-w ce-sec ce-split">
           <div className="a">
@@ -208,7 +242,7 @@ export default function CorporateLanding() {
           </div>
         </div>
         <div className="ce-g3img">
-          <img src={`${A}ypo-panel.webp`} alt="YPO panel conversation" loading="lazy" />
+          <img src={`${A}ypo-panel.webp`} alt="Panel conversation at a YPO event in Dubai, photographed by BreathART" loading="lazy" />
           <img src={`${A}ypo-award.webp`} alt="Award moment at the YPO event" loading="lazy" />
           <img src={`${A}ypo-guests.webp`} alt="Guests at the YPO event" loading="lazy" />
         </div>
@@ -236,10 +270,10 @@ export default function CorporateLanding() {
           <h2 className="ce-serif ce-h2">From our recent events</h2>
         </div>
         <div className="ce-g4">
-          <img className="big" src={`${A}exhibition-crowd.webp`} alt="Exhibition visitors" loading="lazy" />
-          <img src={`${A}emircom.webp`} alt="Emircom stand" loading="lazy" />
-          <img src={`${A}dubai-skyline.webp`} alt="Dubai skyline" loading="lazy" />
-          <img src={`${A}yda-ceremony.webp`} alt="YDA opening ceremony" loading="lazy" />
+          <img className="big" src={`${A}exhibition-crowd.webp`} alt="Visitors at an exhibition in Dubai, corporate event photography by BreathART" loading="lazy" />
+          <img src={`${A}emircom.webp`} alt="Emircom exhibition stand photographed by BreathART" loading="lazy" />
+          <img src={`${A}dubai-skyline.webp`} alt="Dubai skyline, corporate photography location" loading="lazy" />
+          <img src={`${A}yda-ceremony.webp`} alt="YDA opening ceremony, event photography in Dubai by BreathART" loading="lazy" />
           <img src={`${A}ypo-networking.webp`} alt="Guests networking at a YPO event" loading="lazy" />
         </div>
       </section>
