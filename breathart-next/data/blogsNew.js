@@ -124,7 +124,7 @@ See all themes on our [newborn photography Dubai](/newborn-photography-dubai) pa
       },
       {
         q: 'How many poses and outfits can we do in one pre-wedding shoot?',
-        a: 'In a 1 to 2 hour session most couples try 10 to 15 poses and one or two outfits. Two-location packages give you time for an extra outfit change.',
+        a: 'In a 1.5 hour Essential session most couples try 10 to 15 poses and one outfit. The 3 hour Classic and the 4 to 5 hour, two-location Premium packages give you time for extra outfit changes.',
       },
       {
         q: 'Which Dubai locations are best for couple poses?',
@@ -136,7 +136,7 @@ See all themes on our [newborn photography Dubai](/newborn-photography-dubai) pa
       },
       {
         q: 'How much is a pre-wedding photoshoot in Dubai?',
-        a: 'From AED 499 for a 1 to 2 hour session at one location, with 15 to 20 edited photos and all raw photos. AED 799 adds a cinematic romance video, and AED 999 covers two locations.',
+        a: 'From AED 499 for the Essential package: a 1.5 hour shoot at one location with 20 edited photos and unlimited raw photos. Classic is AED 699 with a 3 hour shoot, 30 edited photos and a reel video. Premium is AED 1,299 with a 4 to 5 hour shoot, 2 locations, 35 to 40 edited photos, a reel video and a digital album.',
       },
     ],
     content: `Most couples tell us the same thing before their shoot: "We don't know how to pose." The good news is you don't need to. The best pre-wedding photos come from small, natural actions, not stiff poses. Here are 15 couple pose ideas we use on **pre-wedding photoshoots in Dubai** with **BreathART Photography Studio**, and the locations where they look best.
@@ -203,7 +203,7 @@ For timings, permits and more locations, read our [pre-wedding photoshoot guide]
 
 ## Packages
 
-Couple and pre-wedding packages start from **AED 499** for a 1 to 2 hour session with 15 to 20 edited photos and all raw photos. AED 799 adds a cinematic romance video, and AED 999 covers two locations. You can split payments with Tabby or Tamara.
+Couple and pre-wedding packages start from **AED 499** (Essential: 1.5 hours, 1 location, 20 edited photos and unlimited raw photos). Classic is AED 699 with a 3 hour shoot, 30 edited photos and a reel video. Premium is AED 1,299 with a 4 to 5 hour shoot, 2 locations, 35 to 40 edited photos, a reel video and a digital album. You can split payments with Tabby or Tamara.
 
 Planning a proposal first? Read our [surprise proposal photography guide](/blog/surprise-proposal-photographer-dubai). See more couple work on our [wedding and pre-wedding photography](/services/wedding) page, or message us on WhatsApp at **+971 52 640 0679** with your date and favourite location.`,
   },
@@ -724,14 +724,14 @@ Right after the yes, you are both happy and relaxed, which makes it the perfect 
 
 ## Packages
 
-Couple and pre-wedding packages start from **AED 499** for a 1 to 2 hour session with 15 to 20 edited photos and unlimited raw photos. AED 799 adds a cinematic romance video, and AED 999 covers two locations. You can split payments with Tabby or Tamara.
+Couple and pre-wedding packages start from **AED 499** (Essential: 1.5 hours, 1 location, 20 edited photos and unlimited raw photos). Classic is AED 699 with a 3 hour shoot, 30 edited photos and a reel video. Premium is AED 1,299 with a 4 to 5 hour shoot, 2 locations, 35 to 40 edited photos, a reel video and a digital album. You can split payments with Tabby or Tamara.
 
 See more couple work on our [pre-wedding and wedding photography](/services/wedding) page, read our [pre-wedding photoshoot guide](/blog/pre-wedding-photoshoot-dubai), and message us privately on WhatsApp at **+971 52 640 0679** with your date and idea.`,
   },
   {
     slug: 'best-newborn-photography-studio-uae',
-    title: 'Best Newborn Photography Studio in the UAE: Why Parents in Dubai & Abu Dhabi Choose BreathART',
-    metaTitle: 'Best Newborn Photography Studio in UAE | Dubai & Abu Dhabi | BreathART',
+    title: 'Best Newborn Photography Studio in the UAE: Why Parents Across the Emirates Choose BreathART',
+    metaTitle: 'Best Newborn Photography Studio in UAE | Abu Dhabi, Sharjah & Dubai',
     metaDescription: 'Why parents across the UAE choose BreathART for newborn photography: a Dubai studio in Al Qusais, at-home sessions anywhere in the UAE, safe baby-led posing and a 4.8★ Google rating.',
     category: 'Newborn',
     date: 'October 18, 2026',
@@ -754,7 +754,7 @@ See more couple work on our [pre-wedding and wedding photography](/services/wedd
         a: 'Yes. A lady photographer option is available on request, which many families prefer for at-home sessions and for sessions that include the mother.',
       },
     ],
-    content: `Your baby is only this small for a few short weeks. Choosing who photographs those first days is a big decision, and parents across the UAE ask us the same question again and again: who is the **best newborn photographer in the UAE**? This guide explains what to look for, and why so many families in **Dubai** and **Abu Dhabi** trust **BreathART Photography Studio** with their baby's first portraits.
+    content: `Your baby is only this small for a few short weeks. Choosing who photographs those first days is a big decision, and parents across the UAE ask us the same question again and again: who is the **best newborn photographer in the UAE**? This guide explains what to look for, and why so many families across the Emirates, from [newborn photography in Dubai](/newborn-photography-dubai) to [Abu Dhabi](/blog/newborn-photographer-abu-dhabi), Sharjah and Ajman, trust **BreathART Photography Studio** with their baby's first portraits.
 
 ## What makes a newborn photography studio "the best"?
 
@@ -921,7 +921,7 @@ Message BreathART on WhatsApp at +971 52 640 0679 with your due date or baby's b
         a: 'Yes. We bring professional studio lighting and setups, so the quality matches our studio, with the added comfort of your baby staying in a familiar, calm environment.',
       },
     ],
-    content: `The first two weeks with a newborn are precious, tiring and often best spent at home. That is why more and more Dubai parents are choosing **at-home newborn photography**. At **BreathART Photography Studio**, we bring a complete newborn studio to your door, so you get premium portraits without leaving the house.
+    content: `The first two weeks with a newborn are precious, tiring and often best spent at home. That is why more and more Dubai parents are choosing **at-home newborn photography**. At **BreathART Photography Studio**, we bring a complete newborn studio to your door, so you get premium portraits without leaving the house. For packages and sample photos, see our [newborn photography in Dubai](/newborn-photography-dubai) page.
 
 ## How much does an at-home newborn shoot cost?
 
@@ -1230,7 +1230,7 @@ Message BreathART on WhatsApp at **+971 52 640 0679** with your due date and the
         a: 'Yes. BreathART\'s Basic newborn package is AED 499, and home sessions are available across the UAE (a travel charge may apply, depending on location). It includes a 1–2 hour session, 20 retouched images, 50+ soft-edited images, one premium theme and parents in the photos.',
       },
     ],
-    content: `When parents look at newborn galleries, the first thing they notice is the editing. Some photos look soft and real; others look over-smoothed, orange or "plastic". At **BreathART Photography Studio** we believe your newborn photos should look like **your baby on their best day** — not like a filter. This guide explains how we edit, what we change, and what we never change.
+    content: `When parents look at newborn galleries, the first thing they notice is the editing. Some photos look soft and real; others look over-smoothed, orange or "plastic". At **BreathART Photography Studio** we believe your newborn photos should look like **your baby on their best day** — not like a filter. This guide explains how we edit, what we change, and what we never change. For packages and sample photos, see our [newborn photography in Dubai](/newborn-photography-dubai) page.
 
 ## What "natural newborn editing" means
 
@@ -1381,7 +1381,7 @@ BreathART Photography Studio is in **Al Qusais, Dubai**, and photographs familie
     faqs: [
       {
         q: 'How much does a pre-wedding photoshoot cost in Dubai?',
-        a: 'BreathART couple and pre-wedding packages start from AED 499 for a 1–2 hour session at one outdoor location with 15–20 fully edited photos and unlimited raw photos. AED 799 adds a cinematic romance video, and AED 999 covers two locations with 20–30 edited photos and a video.',
+        a: 'BreathART couple and pre-wedding packages start from AED 499 (Essential: 1.5 hours, 1 location, 20 edited photos and unlimited raw photos). Classic is AED 699 with a 3 hour shoot, 30 edited photos and a reel video. Premium is AED 1,299 with a 4–5 hour shoot, 2 locations, 35–40 edited photos, a reel video and a digital album.',
       },
       {
         q: 'What are the best pre-wedding photoshoot locations in Dubai?',
@@ -1421,9 +1421,11 @@ The most comfortable months are **October to April**. Plan your session for the 
 
 ## Pre-wedding & couple packages
 
-* **Package 01 — AED 499:** 1–2 hour creative session, one outdoor location, 15–20 fully edited photos, unlimited raw photos
-* **Package 02 — AED 799:** one outdoor location, 15–20 edited photos, unlimited raw photos, a cinematic romance video
-* **Package 03 — AED 999:** two outdoor locations, 20–30 edited photos, unlimited raw photos, a cinematic romance video
+* **Essential — AED 499:** 1.5 hour shoot, 1 location, 20 edited photos, unlimited raw photos
+* **Classic — AED 699:** 3 hour shoot, 30 edited photos, 1 reel video, unlimited raw photos
+* **Premium — AED 1,299:** 4–5 hour shoot, 2 locations, 35–40 edited photos, 1 reel video, unlimited raw photos, 1 digital album
+
+Travel expenses are not included.
 
 Pay by card or cash, or split it with Tabby or Tamara. See all [couple packages](/offers).
 
@@ -1534,7 +1536,7 @@ Ready for a quote? Visit our [wedding photography page](/services/wedding) or me
         a: 'Basic (AED 499) suits parents who want 20 retouched photos and one theme. Silver Nest (AED 699) adds siblings, more photos, a reel and a digital album. Golden Nest (AED 999) is our most complete storytelling package with 3–4 themes and a highlight video. Diamond Nest (AED 1,800) adds unlimited time and a premium printed album.',
       },
     ],
-    content: `Planning a **newborn photoshoot in Dubai** and trying to understand the price? Packages can look very different from one studio to the next, and the cheapest offer is not always the best value. This guide explains what affects the cost, how studio and home sessions compare, and exactly what you get with each package at **BreathART Photography Studio** in Al Qusais, Dubai.
+    content: `Planning a **newborn photoshoot in Dubai** and trying to understand the price? Packages can look very different from one studio to the next, and the cheapest offer is not always the best value. This guide explains what affects the cost, how studio and home sessions compare, and exactly what you get with each package at **BreathART Photography Studio** in Al Qusais, Dubai. For packages and sample photos, see our [newborn photography in Dubai](/newborn-photography-dubai) page.
 
 ## What affects the price of a newborn photoshoot
 
@@ -2009,7 +2011,7 @@ Send your **date, venue and hours** on WhatsApp at **+971 52 640 0679** for a qu
         a: 'At BreathART, newborn packages start from AED 499 (Basic). Silver Nest is AED 699, Golden Nest AED 999 and Diamond Nest AED 1,800. A travel charge may apply for home sessions, depending on your location, and you can pay with Tabby or Tamara.',
       },
     ],
-    content: `Planning a **newborn photoshoot in Dubai** and not sure where to start? This complete guide answers the questions new parents ask us most: the best age, when to book, studio or home, what to bring, how we keep babies safe, which themes to choose and what it costs. It is written by **BreathART Photography Studio**, a newborn and family studio in Al Qusais, Dubai, with home sessions across the UAE.
+    content: `Planning a **newborn photoshoot in Dubai** and not sure where to start? This complete guide answers the questions new parents ask us most: the best age, when to book, studio or home, what to bring, how we keep babies safe, which themes to choose and what it costs. It is written by **BreathART Photography Studio**, a newborn and family studio in Al Qusais, Dubai, with home sessions across the UAE. For packages and sample photos, see our [newborn photography in Dubai](/newborn-photography-dubai) page.
 
 ![Newborn baby sleeping in a swing under a starry night backdrop, a setup by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/lp-star-swing.webp)
 
