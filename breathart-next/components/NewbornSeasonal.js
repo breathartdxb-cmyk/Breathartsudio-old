@@ -319,7 +319,7 @@ export function FullHero({ images, badge, eyebrow, lines, tagline, ctas, rating,
         <div className="nbf-in">
           {badge}
           <span className="nbf-eyebrow">{eyebrow}</span>
-          <h1>{lines.map((l) => <span key={l}>{l}</span>)}</h1>
+          <h1>{lines.map((l, i) => <span key={l}>{l}{i < lines.length - 1 ? ' ' : ''}</span>)}</h1>
           <p className="nbf-tag">{tagline}</p>
           <div className="nbf-ctas">{ctas}</div>
           {rating && <div className="nbf-rate"><i aria-hidden="true">★★★★★</i>{rating}</div>}
