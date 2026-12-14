@@ -2,25 +2,27 @@ import { blogs } from '@/data/blogs';
 
 const baseUrl = 'https://www.breathartstudio.com';
 
+// lastmod = the date each page's content last really changed.
+// When you change a page, update its date here so Google trusts these dates.
 const pages = [
-  { path: '', freq: 'weekly', priority: 1.0 },
-  { path: '/newborn-photography-dubai', freq: 'weekly', priority: 0.9 },
-  { path: '/services', freq: 'monthly', priority: 0.8 },
-  { path: '/services/family-couple', freq: 'monthly', priority: 0.8 },
-  { path: '/services/wedding', freq: 'monthly', priority: 0.8 },
-  { path: '/services/photography', freq: 'monthly', priority: 0.7 },
-  { path: '/services/videography', freq: 'monthly', priority: 0.7 },
-  { path: '/services/corporate', freq: 'monthly', priority: 0.7 },
-  { path: '/services/events', freq: 'monthly', priority: 0.6 },
-  { path: '/services/real-estate', freq: 'monthly', priority: 0.6 },
-  { path: '/services/events-by-breathart', freq: 'monthly', priority: 0.5 },
-  { path: '/services/gifts', freq: 'monthly', priority: 0.6 },
-  { path: '/offers', freq: 'weekly', priority: 0.8 },
-  { path: '/about', freq: 'monthly', priority: 0.7 },
-  { path: '/contact', freq: 'monthly', priority: 0.8 },
-  { path: '/blog', freq: 'weekly', priority: 0.7 },
-  { path: '/privacy-policy', freq: 'yearly', priority: 0.2 },
-  { path: '/terms-and-conditions', freq: 'yearly', priority: 0.2 },
+  { path: '', lastmod: '2026-11-24', freq: 'weekly', priority: 1.0 },
+  { path: '/newborn-photography-dubai', lastmod: '2026-12-10', freq: 'weekly', priority: 0.9 },
+  { path: '/services', lastmod: '2026-11-19', freq: 'monthly', priority: 0.8 },
+  { path: '/services/family-couple', lastmod: '2026-12-09', freq: 'monthly', priority: 0.8 },
+  { path: '/services/wedding', lastmod: '2026-12-14', freq: 'monthly', priority: 0.8 },
+  { path: '/services/photography', lastmod: '2026-12-09', freq: 'monthly', priority: 0.7 },
+  { path: '/services/videography', lastmod: '2026-12-09', freq: 'monthly', priority: 0.7 },
+  { path: '/services/corporate', lastmod: '2026-12-07', freq: 'monthly', priority: 0.7 },
+  { path: '/services/events', lastmod: '2026-12-09', freq: 'monthly', priority: 0.6 },
+  { path: '/services/real-estate', lastmod: '2026-12-09', freq: 'monthly', priority: 0.6 },
+  { path: '/services/events-by-breathart', lastmod: '2026-12-09', freq: 'monthly', priority: 0.5 },
+  { path: '/services/gifts', lastmod: '2026-12-09', freq: 'monthly', priority: 0.6 },
+  { path: '/offers', lastmod: '2026-11-12', freq: 'weekly', priority: 0.8 },
+  { path: '/about', lastmod: '2026-11-19', freq: 'monthly', priority: 0.7 },
+  { path: '/contact', lastmod: '2026-11-16', freq: 'monthly', priority: 0.8 },
+  { path: '/blog', lastmod: '2026-12-08', freq: 'weekly', priority: 0.7 },
+  { path: '/privacy-policy', lastmod: '2026-10-18', freq: 'yearly', priority: 0.2 },
+  { path: '/terms-and-conditions', lastmod: '2026-10-18', freq: 'yearly', priority: 0.2 },
 ];
 
 function toDate(value) {
@@ -31,7 +33,7 @@ function toDate(value) {
 export default function sitemap() {
   const staticPages = pages.map((p) => ({
     url: `${baseUrl}${p.path}`,
-    lastModified: new Date(),
+    lastModified: toDate(p.lastmod),
     changeFrequency: p.freq,
     priority: p.priority,
   }));
