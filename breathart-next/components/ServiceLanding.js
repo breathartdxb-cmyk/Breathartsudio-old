@@ -4,6 +4,7 @@ import home from '../app/(home)/home.module.css';
 import s from './serviceLanding.module.css';
 import GiftCards from './GiftCards';
 import HeroSlider from './HeroSlider';
+import CoupleFilm from './CoupleFilm';
 
 const wa = (msg) => `https://wa.me/971526400679?text=${encodeURIComponent(msg)}`;
 
@@ -38,6 +39,65 @@ const allServices = [
   { label: 'Gifts & Vouchers', href: '/services/gifts' },
 ];
 
+
+// Wedding landing extras: price chip in the hero, packages cards, shorter gallery, phone contact bar.
+const WL_CSS = `
+.wl-chip{flex-basis:100%;margin:0 0 .4rem;color:#fff;font-size:15px;letter-spacing:.04em;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.wl-chip b{color:#e7c79f;font-weight:600}
+.wl-chip i{font-style:normal;color:#f3c35b}
+.wl-pk{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wl-card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #e8dccf;padding:34px 28px 28px;box-shadow:0 24px 50px -40px rgba(43,36,32,.55)}
+.wl-mid{background:#1d1714;color:#ece4dc;border-color:#1d1714}
+.wl-pk-name{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#a27f5c;font-weight:600}
+.wl-mid .wl-pk-name{color:#c9a27a}
+.wl-pk-price{display:block;font-family:var(--font-playfair),Georgia,serif;font-weight:400;font-size:2.6rem;margin:.5rem 0 1.1rem;line-height:1}
+.wl-card ul{list-style:none;margin:0 0 1.6rem;padding:0;display:grid;gap:.6rem;flex:1;align-content:start}
+.wl-card li{padding-left:1.5rem;position:relative;line-height:1.45;font-size:.97rem}
+.wl-card li:before{content:'✓';position:absolute;left:0;color:#c9a27a;font-weight:700}
+.wl-pk-btn{display:block;text-align:center;background:#c9a27a;color:#1d1714;padding:14px 18px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.wl-card:not(.wl-mid) .wl-pk-btn{background:#1d1714;color:#fff}
+.wl-more-cb{position:absolute;opacity:0;pointer-events:none}
+.wl-gal figure:nth-child(n+25){display:none}
+.wl-more-cb:checked + .wl-gal figure{display:block}
+.wl-more-btn{display:table;margin:2rem auto 0;border:1.5px solid #2b2420;color:#2b2420;padding:13px 30px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.wl-more-cb:checked ~ .wl-more-btn{display:none}
+.wl-pk-label{display:block;font-family:var(--font-playfair),Georgia,serif;font-size:1.9rem;margin-top:.3rem}
+.wl-notes{max-width:1180px;margin:22px auto 0;padding:18px 24px;list-style:none;background:#f6efe8;border:1px solid #eadfd3;display:grid;gap:8px;font-size:.95rem;color:#5a4e46}
+.wl-notes li:before{content:'✦';color:#c9a27a;margin-right:10px}
+.wl-pay{max-width:1180px;margin:22px auto 0;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 14px;padding:12px 20px;border:1px dashed #d9c3ad;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#5a4e46;font-weight:600}
+.wl-pay img{height:48px;width:auto;margin:-6px -4px}
+.wl-rate{max-width:1180px;margin:22px auto 0;display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:#1d1714;color:#ece4dc;padding:22px 28px}
+.wl-rate > strong{font-family:var(--font-playfair),Georgia,serif;font-weight:400;font-size:3.2rem;line-height:1;color:#fff}
+.wl-rate p{margin:4px 0 0;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.wl-stars{color:#f3c35b;font-size:20px;letter-spacing:3px}
+.wl-rate a{margin-left:auto;color:#c9a27a;font-weight:600;text-decoration:none;letter-spacing:.06em}
+.wl-film{background:#1d1714;padding:clamp(3.5rem,7vw,6rem) clamp(1rem,3vw,2.5rem)}
+.wl-film h2,.wl-film p{color:#ece4dc}
+.cf-wrap{position:relative;max-width:1180px;margin:0 auto;aspect-ratio:16/9;background:#000;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.cf-wrap video{width:100%;height:100%;object-fit:cover;display:block}
+.cf-sound{position:absolute;left:18px;bottom:18px;border:0;border-radius:999px;padding:10px 16px;background:rgba(255,255,255,.9);color:#1d1714;font-weight:600;font-size:14px;cursor:pointer}
+.wl-film-cta{text-align:center;margin-top:2rem}
+.wl-locs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1180px;margin:0 auto 2.2rem}
+.wl-loc{position:relative;margin:0;aspect-ratio:4/5;overflow:hidden;background:#e4d7c8}
+.wl-loc img{transition:transform .9s ease}
+.wl-loc:hover img{transform:scale(1.05)}
+.wl-loc figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 18px 16px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.72));color:#fff}
+.wl-loc strong{display:block;font-family:var(--font-playfair),Georgia,serif;font-weight:400;font-size:1.35rem}
+.wl-loc span{display:block;font-size:.85rem;opacity:.9;margin-top:2px}
+
+@media(max-width:900px){.wl-pk{grid-template-columns:1fr;max-width:520px}}
+@media(max-width:640px){
+ .wl-chip{text-align:center;font-size:13.5px}
+ .wl-locs{grid-template-columns:repeat(2,1fr);gap:8px}
+ .wl-loc strong{font-size:1.05rem}
+ .wl-loc span{display:none}
+ .wl-rate{gap:14px;padding:18px}
+ .wl-rate a{margin-left:0;flex-basis:100%}
+ .cf-sound{left:10px;bottom:10px;font-size:12.5px;padding:8px 12px}
+ .wl-gal figure:nth-child(n+13){display:none}
+}
+`;
+
 export default function ServiceLanding({ data }) {
   const d = data;
   const msg = d.waMessage;
@@ -53,19 +113,94 @@ export default function ServiceLanding({ data }) {
             <p className={home.eyebrow}>Portfolio</p>
             <h2 className={home.h2}>{d.galleryTitle || 'Selected work'}</h2>
           </div>
-          <div className={s.gallery}>
+          {d.heroSlides && <input type="checkbox" id="wl-more" className="wl-more-cb" aria-hidden="true" tabIndex={-1} />}
+          <div className={`${s.gallery}${d.heroSlides ? ' wl-gal' : ''}`}>
             {d.gallery.map((g) => (
               <figure key={g.src} className={s.galleryItem} style={d.galleryRatio ? { aspectRatio: d.galleryRatio } : undefined}>
                 <Image src={g.src} alt={g.alt} fill sizes="(max-width: 640px) 50vw, 25vw" style={{ objectFit: d.galleryFit || 'cover' }} />
               </figure>
             ))}
           </div>
+          {d.heroSlides && (
+            <label htmlFor="wl-more" className="wl-more-btn">
+              See all {d.gallery.length} photos
+            </label>
+          )}
         </section>
+  );
+
+  // Wedding: packages near the top, so visitors from ads see prices quickly.
+  const pk = d.heroSlides && d.guide?.packages;
+  const packagesSection = pk && (
+    <section id="packages" className={home.section}>
+      <div className={home.sectionHead}>
+        <p className={home.eyebrow}>Couple &amp; pre-wedding packages</p>
+        <h2 className={home.h2}>Simple prices, beautiful photos</h2>
+        <p className={home.lead}>All packages include a BreathART photographer, location guidance and hand-edited photos. Weddings and nikah are quoted separately.</p>
+      </div>
+      <div className="wl-pk">
+        {pk.map((p, i) => (
+          <div key={p.name} className={`wl-card${i === 1 ? ' wl-mid' : ''}`}>
+            <span className="wl-pk-name">{p.name}</span>
+            {p.label && <span className="wl-pk-label">{p.label}</span>}
+            <strong className="wl-pk-price">{p.price}</strong>
+            <ul>
+              {p.items.map((it) => (
+                <li key={it}>{it}</li>
+              ))}
+            </ul>
+            <a href={wa(`Hi BreathART! I'd like to book the ${p.label || p.name} couple shoot package (${p.price}).`)} target="_blank" rel="noopener noreferrer" className="wl-pk-btn">
+              Book on WhatsApp
+            </a>
+          </div>
+        ))}
+      </div>
+      {d.guide.packageNotes && (
+        <ul className="wl-notes">
+          {d.guide.packageNotes.map((n) => (
+            <li key={n}>{n}</li>
+          ))}
+        </ul>
+      )}
+      <div className="wl-pay">
+        <span>We accept</span>
+        <Image src="/assets/logo/tabby-logo.svg" alt="Tabby" width={84} height={48} />
+        <Image src="/assets/logo/tamara-logo.webp" alt="Tamara" width={84} height={48} />
+        <span>Pay later in instalments</span>
+      </div>
+      <div className="wl-rate">
+        <strong>4.9</strong>
+        <div>
+          <span className="wl-stars" aria-hidden="true">★★★★★</span>
+          <p>Rated 4.9 on Google</p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=BreathART+Photography+Studio+Al+Qusais+Dubai" target="_blank" rel="noopener noreferrer">
+          Read our Google reviews →
+        </a>
+      </div>
+    </section>
+  );
+
+  // Wedding: couple showreel right after the intro.
+  const filmSection = d.film && (
+    <section className="wl-film" aria-label="Couple film">
+      <div className={home.sectionHead}>
+        <p className={home.eyebrow}>Watch</p>
+        <h2 className={home.h2}>{d.film.title}</h2>
+      </div>
+      <CoupleFilm src={d.film.src} srcMobile={d.film.srcMobile} poster={d.film.poster} label={d.film.title} />
+      <div className="wl-film-cta">
+        <a href={wa(msg)} target="_blank" rel="noopener noreferrer" className={home.btnGold}>
+          Book your couple shoot
+        </a>
+      </div>
+    </section>
   );
 
   return (
     <main className={home.page}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      {d.heroSlides && <style dangerouslySetInnerHTML={{ __html: WL_CSS }} />}
 
       {/* Hero */}
       {d.heroSlides ? (
@@ -73,11 +208,16 @@ export default function ServiceLanding({ data }) {
           slides={d.heroSlides}
           ctas={
             <>
+              {d.priceFrom && (
+                <p className="wl-chip">
+                  Couple shoots from <b>AED {d.priceFrom}</b> <span aria-hidden="true">·</span> <i aria-hidden="true">★</i> Rated 4.9 on Google
+                </p>
+              )}
               <a href={wa(msg)} target="_blank" rel="noopener noreferrer" className="hs-gold">
                 Book on WhatsApp
               </a>
-              <a href="#work" className="hs-out">
-                View our work
+              <a href={d.guide?.packages ? '#packages' : '#work'} className="hs-out">
+                {d.guide?.packages ? 'See packages' : 'View our work'}
               </a>
             </>
           }
@@ -124,6 +264,8 @@ export default function ServiceLanding({ data }) {
       </section>
 )}
 
+      {filmSection}
+
       {/* Offerings */}
       <section className={home.section}>
         <div className={home.sectionHead}>
@@ -142,7 +284,8 @@ export default function ServiceLanding({ data }) {
         </div>
       </section>
 
-      {/* Gallery right after the offerings on the wedding page */}
+      {/* Wedding: packages, then gallery, right after the offerings */}
+      {packagesSection}
       {d.heroSlides && gallerySection}
 
       {d.guide && (
@@ -152,8 +295,24 @@ export default function ServiceLanding({ data }) {
             <h2 className={home.h2}>{d.guide.title}</h2>
             {d.guide.lead && <p className={home.lead}>{d.guide.lead}</p>}
           </div>
-          <div className={`${s.offerGrid} ${s.guideGrid} ${d.guide.blocks.length === 2 ? s.guideTwo : ''}`}>
-            {d.guide.blocks.map((b) => (
+          {d.guide.locations && (
+            <>
+              <h3 className={s.guideSub}>Best locations in Dubai</h3>
+              <div className="wl-locs">
+                {d.guide.locations.map((l) => (
+                  <figure key={l.name} className="wl-loc">
+                    <Image src={l.src} alt={`Couple photoshoot at ${l.name}, Dubai, by BreathART`} fill sizes="(max-width: 640px) 50vw, 33vw" style={{ objectFit: 'cover' }} />
+                    <figcaption>
+                      <strong>{l.name}</strong>
+                      <span>{l.note}</span>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </>
+          )}
+          <div className={`${s.offerGrid} ${s.guideGrid} ${d.guide.blocks.length === 2 && !d.guide.locations ? s.guideTwo : ''}`} style={d.guide.locations ? { gridTemplateColumns: '1fr', maxWidth: 760, margin: '0 auto' } : undefined}>
+            {d.guide.blocks.filter((b) => !(d.guide.locations && /locations/i.test(b.title))).map((b) => (
               <div key={b.title} className={s.offer}>
                 <h3>{b.title}</h3>
                 <ul className={s.guideList}>
@@ -164,7 +323,7 @@ export default function ServiceLanding({ data }) {
               </div>
             ))}
           </div>
-          {d.guide.packages && (
+          {d.guide.packages && !pk && (
             <>
               <h3 className={s.guideSub}>Packages</h3>
               <div className={`${s.offerGrid} ${s.guideGrid}`}>
@@ -273,7 +432,7 @@ export default function ServiceLanding({ data }) {
         </div>
       </section>
 
-      {!d.hideReviews && (
+      {!d.hideReviews && !pk && (
         <>
       {/* Reviews */}
       <section className={home.section}>
