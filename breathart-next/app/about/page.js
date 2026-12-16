@@ -9,14 +9,14 @@ const WA = `https://wa.me/971526400679?text=${encodeURIComponent("Hi BreathART! 
 export const metadata = {
   title: 'About BreathART Group & BreathART Photography Studio | UAE & India',
   description:
-    'BreathART Group is a UAE-headquartered group of companies operating in the UAE and India — photography, AI-powered business consultancy, trade licence services and AI education — now expanding to the GCC and Europe.',
+    'About BreathART Photography Studio, Al Qusais, Dubai — part of BreathART Group. Newborn, family, wedding and corporate photography since 2012.',
   alternates: { canonical: '/about' },
   openGraph: {
     title: 'About BreathART Group | UAE & India',
     description:
       'A UAE-headquartered group of companies in photography, AI consultancy, trade licensing and AI education. Operating in the UAE and India, expanding to the GCC and Europe.',
     url: `${SITE}/about`,
-    images: [{ url: '/assets/hero/hero_event.png', alt: 'BreathART Group' }],
+    images: [{ url: '/assets/corporate-events/ypo-award.webp', alt: 'BreathART Group' }],
   },
 };
 
