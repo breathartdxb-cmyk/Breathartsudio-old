@@ -1,18 +1,18 @@
 import { BreadcrumbSchema, WebPageSchema, ServiceSchema } from '../../schema';
 
 export const metadata = {
-  title: 'Videography Services Dubai & Abu Dhabi — Wedding, Corporate & Reels | BreathART',
+  title: 'Videographer Dubai | Wedding, Corporate & Reels | BreathART',
   description: 'Cinematic wedding films, corporate and brand videos, social media reels, event coverage and drone filming by BreathART in Dubai, Abu Dhabi and across the UAE.',
   alternates: {
     canonical: '/services/videography',
   },
   openGraph: {
-    title: 'Videography Services Dubai & Abu Dhabi — Wedding, Corporate & Reels | BreathART',
+    title: 'Videographer Dubai | Wedding, Corporate & Reels | BreathART',
     description: 'Cinematic wedding films, corporate and brand videos, social media reels, event coverage and drone filming by BreathART in Dubai, Abu Dhabi and across the UAE.',
     url: 'https://www.breathartstudio.com/services/videography',
     images: [
       {
-        url: '/assets/gallery/wedding/pexels-habib-hosseini-3673463.webp',
+        url: '/assets/gallery/wedding/couple-showreel-poster.webp',
         width: 1200,
         height: 630,
         alt: 'BreathArt Cinematic Videography Services Dubai',
@@ -20,9 +20,9 @@ export const metadata = {
     ],
   },
   twitter: {
-    title: 'Videography Services Dubai & Abu Dhabi — Wedding, Corporate & Reels | BreathART',
+    title: 'Videographer Dubai | Wedding, Corporate & Reels | BreathART',
     description: 'Cinematic wedding films, corporate and brand videos, social media reels, event coverage and drone filming by BreathART in Dubai, Abu Dhabi and across the UAE.',
-    images: ['/assets/gallery/wedding/pexels-habib-hosseini-3673463.webp'],
+    images: ['/assets/gallery/wedding/couple-showreel-poster.webp'],
   },
 };
 
