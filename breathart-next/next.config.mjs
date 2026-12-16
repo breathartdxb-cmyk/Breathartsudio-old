@@ -27,6 +27,12 @@ const nextConfig = {
         destination: '/newborn-photography-dubai',
         permanent: true,
       },
+      // Old corporate blog that competed with the corporate page for the same searches
+      {
+        source: '/blog/corporate-photography-dubai-headshots',
+        destination: '/services/corporate',
+        permanent: true,
+      },
     ];
   },
 };
