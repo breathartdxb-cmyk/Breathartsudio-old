@@ -198,7 +198,7 @@ export default function Navbar() {
       subItems: [
         { heading: 'Newborn', href: '/newborn-photography-dubai' },
         { heading: 'Wedding & Romance', href: '/services/wedding' },
-        { heading: 'Family & Couple', href: '/services/family-couple' },
+        { heading: 'Maternity, Cake Smash & Family', href: '/services/family-couple' },
         { heading: 'Events By BreathArt', href: '/services/events' },
         { heading: 'Corporate & Events', href: '/services/corporate' },
         { heading: 'Real Estate Showcase', href: '/services/real-estate' },
@@ -242,7 +242,7 @@ export default function Navbar() {
                       <span className="mega-desc" style={{ color: '#000', fontSize: '0.9rem', fontWeight: '600' }}>Wedding &amp; Romance</span>
                     </Link>
                     <Link href="/services/family-couple" style={{ padding: '0.25rem 0', display: 'block' }}>
-                      <span className="mega-desc" style={{ color: '#000', fontSize: '0.9rem', fontWeight: '600' }}>Family &amp; Couple</span>
+                      <span className="mega-desc" style={{ color: '#000', fontSize: '0.9rem', fontWeight: '600' }}>Maternity, Cake Smash &amp; Family</span>
                     </Link>
                     <Link href="/services/corporate" style={{ padding: '0.25rem 0', display: 'block' }}>
                       <span className="mega-desc" style={{ color: '#000', fontSize: '0.9rem', fontWeight: '600' }}>Corporate &amp; Events</span>

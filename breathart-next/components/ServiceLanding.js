@@ -29,7 +29,7 @@ const steps = [
 
 const allServices = [
   { label: 'Newborn & Maternity', href: '/newborn-photography-dubai' },
-  { label: 'Family & Cake Smash', href: '/services/family-couple' },
+  { label: 'Maternity & Cake Smash', href: '/services/family-couple' },
   { label: 'Wedding', href: '/services/wedding' },
   { label: 'Corporate & Events', href: '/services/corporate' },
   { label: 'Events', href: '/services/events' },
