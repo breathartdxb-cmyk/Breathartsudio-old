@@ -12,7 +12,7 @@ const pages = [
   { path: '/services/wedding', lastmod: '2026-12-14', freq: 'monthly', priority: 0.8 },
   { path: '/services/photography', lastmod: '2026-12-09', freq: 'monthly', priority: 0.7 },
   { path: '/services/videography', lastmod: '2026-12-09', freq: 'monthly', priority: 0.7 },
-  { path: '/services/corporate', lastmod: '2026-12-07', freq: 'monthly', priority: 0.7 },
+  { path: '/services/corporate', lastmod: '2026-12-15', freq: 'monthly', priority: 0.7 },
   { path: '/services/events', lastmod: '2026-12-09', freq: 'monthly', priority: 0.6 },
   { path: '/services/real-estate', lastmod: '2026-12-09', freq: 'monthly', priority: 0.6 },
   { path: '/services/events-by-breathart', lastmod: '2026-12-09', freq: 'monthly', priority: 0.5 },
