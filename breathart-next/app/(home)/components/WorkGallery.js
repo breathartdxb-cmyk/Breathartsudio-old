@@ -15,18 +15,30 @@ const E = '/assets/gallery/event/';
 const G = '/assets/gallery/newborn/';
 
 const items = [
-  { src: `${W}pexels-abdallah-naser-2156661580-34317944.webp`, alt: 'Bride and groom on palace steps', cat: 'Wedding', home: true },
+  { src: `${W}breathart-pre-wedding-burj-khalifa-pink-gown.webp`, alt: 'Pre-wedding couple below the Burj Khalifa', cat: 'Wedding', home: true },
   { src: `${NB}8th.jpeg`, alt: 'Sleeping newborn on a soft white fur', cat: 'Newborn', home: true },
-  { src: `${C}pexels-silverkblack-36733421.webp`, alt: 'Executive headshot in a suit', cat: 'Corporate', home: true },
+  { src: '/assets/corporate-events/ypo-award.webp', alt: 'Award moment at a corporate event in Dubai', cat: 'Corporate', home: true },
   { src: '/assets/hero/2_optimized.webp', alt: 'Bride and groom under a floral arch', cat: 'Wedding', home: true },
   { src: `${F}photo-32.webp`, alt: 'Black and white family portrait with newborn', cat: 'Family', home: true },
-  { src: `${C}pexels-pro5-vn-1368185933-25950425.webp`, alt: 'Professional woman portrait', cat: 'Corporate', home: true },
-  { src: `${W}pexels-braiki-dhia-eddine-2159140624-35819262.webp`, alt: 'Wedding guests celebrating', cat: 'Wedding', home: true },
+  { src: '/assets/corporate-events/poster-ai-everything.webp', alt: 'AI Everything event in Abu Dhabi', cat: 'Corporate', home: true },
+  { src: `${W}breathart-couple-shoot-museum-of-the-future-lift.webp`, alt: 'Couple shoot at the Museum of the Future', cat: 'Wedding', home: true },
   { src: `${NB}lp-sunflower-chair.webp`, alt: 'Baby in a sunflower themed setup', cat: 'Newborn', home: true },
-  { src: `${C}pexels-pavel-danilyuk-8761513.webp`, alt: 'Business presentation in a meeting room', cat: 'Corporate', home: true },
-  { src: `${W}pexels-abdallah-mahmoud-2153337567-32671354.webp`, alt: 'Couple portrait in a garden', cat: 'Wedding', home: true },
+  { src: '/assets/corporate-events/ypo-panel.webp', alt: 'Panel discussion at a networking event in Dubai', cat: 'Corporate', home: true },
+  { src: `${W}breathart-couple-shoot-heritage-carved-door.webp`, alt: 'Couple by a carved heritage door in Old Dubai', cat: 'Wedding', home: true },
   { src: `${F}bk-parents-forehead.webp`, alt: 'Parents forehead to forehead holding their sleeping newborn', cat: 'Family', home: true },
   { src: `${E}pexels-panditwiguna-2788487.webp`, alt: 'Elegant event table setup', cat: 'Events', home: true },
+
+  // Wedding & couple
+  { src: `${W}breathart-couple-shoot-picnic-guitar.webp`, alt: 'Romantic couple picnic with a guitar', cat: 'Wedding' },
+  { src: `${W}breathart-pre-wedding-red-dress-angel-wings-burj-khalifa.webp`, alt: 'Pre-wedding couple at the angel wings in Downtown Dubai', cat: 'Wedding' },
+  { src: `${W}breathart-couple-shoot-beach-lift.webp`, alt: 'Couple beach shoot in Dubai', cat: 'Wedding' },
+  { src: `${W}breathart-couple-shoot-vintage-trolley-floral.webp`, alt: 'Couple on the vintage Dubai Trolley', cat: 'Wedding' },
+
+  // Corporate
+  { src: '/assets/corporate-events/dell-forum.webp', alt: 'Dell Technologies Forum', cat: 'Corporate' },
+  { src: '/assets/corporate-events/yda-launch.webp', alt: 'Car launch event in Dubai', cat: 'Corporate' },
+  { src: '/assets/corporate-events/exhibition-crowd.webp', alt: 'Exhibition visitors in Dubai', cat: 'Corporate' },
+  { src: '/assets/corporate-events/ypo-guests.webp', alt: 'Guests at a corporate evening event', cat: 'Corporate' },
 
   // Newborn
   { src: `${G}A98C22F0-2F0E-4A32-B285-1E23FB0AD1E3.webp`, alt: 'Newborn in a honey bee outfit', cat: 'Newborn' },
@@ -39,6 +51,10 @@ const items = [
   { src: `${G}bk-pink-hammock.webp`, alt: 'Sleeping newborn in a pink knit hat in a hanging wrap with a teddy', cat: 'Newborn' },
 
   // Family
+  { src: `${F}cake-smash-girl-crawling-smile.webp`, alt: 'Cake smash first birthday shoot in our studio', cat: 'Family' },
+  { src: `${F}maternity-couple-dance-twirl.webp`, alt: 'Maternity couple shoot in Dubai', cat: 'Family' },
+  { src: `${F}family-girl-golden-wings-burj-khalifa.webp`, alt: 'Family photoshoot at the golden wings in Downtown Dubai', cat: 'Family' },
+  { src: `${F}cake-smash-lavender-arms-up.webp`, alt: 'Outdoor lavender cake smash shoot', cat: 'Family' },
   { src: `${F}IMG_9770.webp`, alt: 'Parents cuddling their newborn', cat: 'Family' },
   { src: `${F}IMG_9773.webp`, alt: 'Family studio portrait with a newborn', cat: 'Family' },
   { src: `${F}bk-102-taise.webp`, alt: 'Smiling parents holding their baby', cat: 'Family' },
