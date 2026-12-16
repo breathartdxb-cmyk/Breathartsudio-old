@@ -113,15 +113,41 @@ export default function ServiceLanding({ data }) {
             <p className={home.eyebrow}>Portfolio</p>
             <h2 className={home.h2}>{d.galleryTitle || 'Selected work'}</h2>
           </div>
-          {d.heroSlides && <input type="checkbox" id="wl-more" className="wl-more-cb" aria-hidden="true" tabIndex={-1} />}
-          <div className={`${s.gallery}${d.heroSlides ? ' wl-gal' : ''}`}>
+          {d.galleryGroups && (
+            <>
+              <nav className={s.galNav} aria-label="Gallery categories">
+                {d.galleryGroups.map((grp) => (
+                  <a key={grp.id} href={`#${grp.id}`}>
+                    {grp.title} <span>{grp.items.length}</span>
+                  </a>
+                ))}
+              </nav>
+              {d.galleryGroups.map((grp) => (
+                <div key={grp.id} id={grp.id} className={s.galGroup}>
+                  <div className={s.galGroupHead}>
+                    <h3>{grp.title}</h3>
+                    {grp.text && <p>{grp.text}</p>}
+                  </div>
+                  <div className={`${s.gallery} ${s.galleryTall}`}>
+                    {grp.items.map((g) => (
+                      <figure key={g.src} className={`${s.galleryItem}${g.wide ? ` ${s.galleryWide}` : ''}`}>
+                        <Image src={g.src} alt={g.alt} fill sizes={g.wide ? '(max-width: 640px) 100vw, 50vw' : '(max-width: 640px) 50vw, 25vw'} style={{ objectFit: 'cover', objectPosition: g.pos || 'center 30%' }} />
+                      </figure>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </>
+          )}
+          {!d.galleryGroups && d.heroSlides && <input type="checkbox" id="wl-more" className="wl-more-cb" aria-hidden="true" tabIndex={-1} />}
+          {!d.galleryGroups && <div className={`${s.gallery}${d.heroSlides ? ' wl-gal' : ''}`}>
             {d.gallery.map((g) => (
               <figure key={g.src} className={s.galleryItem} style={d.galleryRatio ? { aspectRatio: d.galleryRatio } : undefined}>
                 <Image src={g.src} alt={g.alt} fill sizes="(max-width: 640px) 50vw, 25vw" style={{ objectFit: d.galleryFit || 'cover' }} />
               </figure>
             ))}
-          </div>
-          {d.heroSlides && (
+          </div>}
+          {!d.galleryGroups && d.heroSlides && (
             <label htmlFor="wl-more" className="wl-more-btn">
               See all {d.gallery.length} photos
             </label>
@@ -343,7 +369,7 @@ export default function ServiceLanding({ data }) {
           )}
           <div className={home.ctaRow} style={{ justifyContent: 'center', marginTop: '2rem' }}>
             <a href={wa(msg)} target="_blank" rel="noopener noreferrer" className={home.btnGold}>
-              Book a couple shoot
+              {d.guide.cta || 'Book a couple shoot'}
             </a>
             {d.guide.more && (
               <Link href={d.guide.more.href} className={home.linkDark}>

@@ -105,6 +105,71 @@
   transform: scale(1.05);
 }
 
+/* Categorised gallery */
+.galNav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: -0.5rem 0 2.5rem;
+}
+.galNav a {
+  border: 1px solid #c9a96e;
+  border-radius: 999px;
+  padding: 0.55rem 1.2rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #2b1a13;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+.galNav a:hover {
+  background: #2b1a13;
+  color: #fff;
+}
+.galNav a span {
+  opacity: 0.6;
+  margin-left: 0.3rem;
+}
+.galGroup {
+  scroll-margin-top: 110px;
+  margin-bottom: 3.5rem;
+}
+.galGroup:last-child {
+  margin-bottom: 0;
+}
+.galGroupHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #d8c6ae;
+  padding-bottom: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+.galGroupHead h3 {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  margin: 0;
+  color: #2b1a13;
+}
+.galGroupHead p {
+  margin: 0;
+  max-width: 520px;
+  font-size: 0.92rem;
+  color: #6b5a4e;
+}
+.galleryTall .galleryItem {
+  aspect-ratio: 2 / 3;
+}
+.galleryTall .galleryWide {
+  grid-column: span 2;
+  aspect-ratio: 4 / 3;
+}
+
 /* Price band */
 .priceBand {
   display: flex;
