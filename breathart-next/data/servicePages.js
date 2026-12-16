@@ -597,7 +597,7 @@ export const pages = {
     feature: {
       title: 'Specialist teams, one standard of quality',
       text: 'Each service has its own team, supported by a network of 100+ creators — so you get specialist skills, fresh ideas and reliable, on-time delivery.',
-      points: ['Packages from AED 499', 'Home sessions across the UAE', 'Studio or on location', '4.8★ on Google'],
+      points: ['Packages from AED 499', 'Home sessions across the UAE', 'Studio or on location', '4.9★ on Google'],
       main: img(`${NB}NB-406 SOPHIE (72) copy.jpg`, 'Newborn baby'),
       side: [img(`${CE}ypo-award.webp`, 'Corporate event photography'), img(`${F}IMG_9601.webp`, 'Family portrait')],
     },
