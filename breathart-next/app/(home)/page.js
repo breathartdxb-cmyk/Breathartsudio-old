@@ -10,8 +10,8 @@ const C = '/assets/gallery/corporate/';
 
 const heroPanels = [
   { label: 'Newborn & Family', img: '/assets/gallery/family/bk-279-suhad.webp', href: '/newborn-photography-dubai', alt: 'Parents with their newborn baby' },
-  { label: 'Weddings', img: `${W}pexels-ahmetcotur-29560843.webp`, href: '/services/wedding', alt: 'Bride and groom dancing at their wedding' },
-  { label: 'Corporate', img: `${C}pexels-itay-verchik-1150587-16970452.webp`, href: '/services/corporate', alt: 'Professional corporate headshot' },
+  { label: 'Weddings', img: `${W}breathart-pre-wedding-burj-khalifa-pink-gown.webp`, href: '/services/wedding', alt: 'Pre-wedding couple below the Burj Khalifa, photographed by BreathART' },
+  { label: 'Corporate', img: '/assets/corporate-events/ypo-networking.webp', href: '/services/corporate', alt: 'Guests networking at a corporate event in Dubai, covered by BreathART' },
 ];
 
 const stats = [
@@ -34,10 +34,10 @@ const features = [
       'Cinematic wedding films & highlights',
       'Photo + video packages',
     ],
-    main: { src: `${W}pexels-dilara-dogar-713705919-30439697.webp`, alt: 'Bride and groom portrait in Dubai' },
+    main: { src: `${W}breathart-pre-wedding-burj-khalifa-pink-dress.webp`, alt: 'Couple in a pink dress below the Burj Khalifa, pre-wedding shoot in Dubai' },
     side: [
-      { src: `${W}pexels-habib-hosseini-3673463.webp`, alt: 'Bride behind her veil' },
-      { src: `${W}pexels-sumeyye-acar-1402897839-32954759.webp`, alt: 'Bridal bouquet detail' },
+      { src: `${W}breathart-couple-shoot-heritage-carved-door.webp`, alt: 'Couple by a carved heritage door in Old Dubai' },
+      { src: `${W}breathart-wedding-dubai-details.webp`, alt: 'Bridal bouquet and wedding details' },
     ],
     cta: { label: 'Plan your wedding', href: wa("Hi BreathArt! I'd like to enquire about wedding photography.") },
     link: { label: 'View wedding services', href: '/services/wedding' },
@@ -55,10 +55,10 @@ const features = [
       'Conferences, launches & corporate events',
       'Brand campaigns & social media content',
     ],
-    main: { src: `${C}pexels-pexels-user-766999688-18794228.webp`, alt: 'Executive portrait in a pink suit' },
+    main: { src: '/assets/corporate-events/ypo-guests.webp', alt: 'Guests at a corporate networking evening in Dubai' },
     side: [
-      { src: `${C}pexels-pavel-danilyuk-7654168.webp`, alt: 'Team working together in an office' },
-      { src: '/assets/hero/hero_event.png', alt: 'Corporate conference event' },
+      { src: '/assets/corporate-events/dell-forum.webp', alt: 'Dell Technologies Forum covered by BreathART' },
+      { src: '/assets/corporate-events/exhibition-crowd.webp', alt: 'Visitors at an exhibition in Dubai' },
     ],
     cta: { label: 'Request a corporate quote', href: wa("Hi BreathArt! I'd like a quote for corporate photography.") },
     link: { label: 'View corporate services', href: '/services/corporate' },
@@ -87,8 +87,8 @@ const features = [
 ];
 
 const moreServices = [
-  { title: 'Events & Printing', text: 'Event coverage plus professional photo printing.', img: '/assets/gallery/event/pexels-panditwiguna-2788487.webp', href: '/services/events' },
-  { title: 'Videography', text: 'Brand films, reels and event highlights.', img: `${W}pexels-mlkbnl-11379041.webp`, href: '/services/videography' },
+  { title: 'Events & Printing', text: 'Event coverage plus professional photo printing.', img: '/assets/corporate-events/yda-ceremony.webp', href: '/services/events' },
+  { title: 'Videography', text: 'Brand films, reels and event highlights.', img: `${W}couple-showreel-poster.webp`, href: '/services/videography' },
   { title: 'Commercial & Real Estate', text: 'Product, interior and property photography.', img: '/assets/gallery/real-estate/0014.webp', href: '/services/real-estate' },
 ];
 
