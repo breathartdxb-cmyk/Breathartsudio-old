@@ -10,7 +10,7 @@ const NB = '/assets/services/newborn/newborn-and-maternity/';
 const W = '/assets/gallery/wedding/';
 const C = '/assets/gallery/corporate/';
 const DESC =
-  'All BreathART services in one place: family, newborn, maternity, cake smash, wedding, corporate, commercial and real estate photography, videography, events and photo printing in Dubai, Abu Dhabi and across the UAE.';
+  'Newborn, maternity, cake smash, family, wedding, corporate and event photography and videography in Dubai, Abu Dhabi and across the UAE. Studio or on location.';
 
 export const metadata = {
   title: 'Photography & Videography Services in Dubai & Abu Dhabi | BreathART',
@@ -20,7 +20,7 @@ export const metadata = {
     title: 'Photography & Videography Services in Dubai & Abu Dhabi | BreathART',
     description: DESC,
     url: `${SITE}/services`,
-    images: [{ url: `${W}pexels-ahmetcotur-29560843.webp`, alt: 'BreathART photography services' }],
+    images: [{ url: `${W}breathart-pre-wedding-burj-khalifa-pink-gown.webp`, alt: 'BreathART photography services' }],
   },
 };
 
@@ -42,17 +42,17 @@ const services = [
   },
   {
     id: 'service-family',
-    label: 'Family & Cake Smash',
-    title: 'Family, couple & cake smash sessions',
-    text: 'Relaxed family portraits, couple shoots and joyful first-birthday cake smash sessions with custom themes and colours.',
-    points: ['Family & generations portraits', 'Cake smash with custom themes', 'Couple & anniversary shoots', 'Studio or outdoor locations'],
-    main: { src: '/assets/gallery/family/IMG_9601.webp', alt: 'Family portrait with a baby' },
+    label: 'Maternity, Cake Smash & Family',
+    title: 'Maternity, cake smash & family sessions',
+    text: 'Outdoor and studio maternity shoots, joyful first-birthday cake smash sessions with custom themes, and relaxed family portraits.',
+    points: ['Maternity & pregnancy announcements', 'Cake smash with custom themes', 'Family portraits at iconic Dubai spots', 'Studio, outdoor or at home'],
+    main: { src: '/assets/gallery/family/maternity-couple-dance-twirl.webp', alt: 'Maternity couple photoshoot in Dubai' },
     side: [
-      { src: '/assets/gallery/family/photo-32.webp', alt: 'Black and white family portrait' },
-      { src: '/assets/gallery/family/nb-360-kat.webp', alt: 'Parents hands around baby feet' },
+      { src: '/assets/gallery/family/cake-smash-girl-crawling-smile.webp', alt: 'First birthday cake smash in our studio' },
+      { src: '/assets/gallery/family/family-girl-golden-wings-burj-khalifa.webp', alt: 'Family shoot at the golden wings, Downtown Dubai' },
     ],
     href: '/services/family-couple',
-    linkLabel: 'View family services',
+    linkLabel: 'View maternity, cake smash & family',
     msg: "Hi BreathART! I'd like to book a family / cake smash photoshoot.",
     reverse: true,
   },
@@ -62,10 +62,10 @@ const services = [
     title: 'Wedding photography & films',
     text: 'From the nikah to the last dance — calm, discreet coverage of your wedding day, engagement and pre-wedding shoots across the UAE.',
     points: ['Full wedding day & nikah coverage', 'Engagement & pre-wedding shoots', 'Cinematic wedding films', 'Photo + video packages'],
-    main: { src: `${W}pexels-dilara-dogar-713705919-30439697.webp`, alt: 'Bride and groom portrait' },
+    main: { src: `${W}breathart-pre-wedding-burj-khalifa-pink-dress.webp`, alt: 'Pre-wedding couple below the Burj Khalifa' },
     side: [
-      { src: `${W}pexels-abdallah-naser-2156661580-34317944.webp`, alt: 'Couple on palace steps' },
-      { src: `${W}pexels-sumeyye-acar-1402897839-32954759.webp`, alt: 'Bridal bouquet detail' },
+      { src: `${W}breathart-couple-shoot-heritage-carved-door.webp`, alt: 'Couple by a carved heritage door in Old Dubai' },
+      { src: `${W}breathart-wedding-dubai-details.webp`, alt: 'Bridal bouquet detail' },
     ],
     href: '/services/wedding',
     linkLabel: 'View wedding services',
@@ -78,10 +78,10 @@ const services = [
     title: 'Corporate photography & headshots',
     text: 'Professional imagery for UAE businesses — planned around your schedule, at your office or in our studio, with on-time delivery.',
     points: ['Executive & team headshots', 'Office & culture photography', 'Conferences & corporate events', 'LinkedIn & website portraits'],
-    main: { src: `${C}pexels-pexels-user-766999688-18794228.webp`, alt: 'Executive portrait' },
+    main: { src: '/assets/corporate-events/ypo-award.webp', alt: 'Award moment at a corporate event in Dubai' },
     side: [
-      { src: `${C}pexels-silverkblack-36733421.webp`, alt: 'Business headshot' },
-      { src: `${C}pexels-pavel-danilyuk-7654168.webp`, alt: 'Team working in an office' },
+      { src: '/assets/corporate-events/dell-forum.webp', alt: 'Dell Technologies Forum covered by BreathART' },
+      { src: '/assets/corporate-events/ypo-networking.webp', alt: 'Guests networking at a Dubai event' },
     ],
     href: '/services/corporate',
     linkLabel: 'View corporate services',
@@ -109,9 +109,9 @@ const services = [
     title: 'Videography & reels',
     text: 'Wedding films, brand and corporate videos, social media reels and event highlights — planned, shot and edited by our video team.',
     points: ['Wedding films & highlights', 'Corporate & brand videos', 'Instagram & TikTok reels', 'Event highlight videos'],
-    main: { src: '/assets/gallery/event/pexels-cherubs-22669860.webp', alt: 'Conference event filmed by BreathART' },
+    main: { src: '/assets/corporate-events/poster-ai-everything.webp', alt: 'AI Everything Abu Dhabi filmed by BreathART' },
     side: [
-      { src: `${W}pexels-ahmetcotur-29560843.webp`, alt: 'Couple dancing at their wedding' },
+      { src: `${W}couple-showreel-poster.webp`, alt: 'Couple film by BreathART' },
       { src: '/assets/hero/3_optimized.webp', alt: 'Wedding ring exchange' },
     ],
     href: '/services/videography',
@@ -126,7 +126,7 @@ const services = [
     title: 'Events & photo printing',
     text: 'Coverage for birthdays, baby showers, corporate events and private celebrations — plus professional photo printing so your memories live beyond the screen.',
     points: ['Birthdays & baby showers', 'Corporate & brand events', 'Professional photo printing', 'Frames & prints for your home'],
-    main: { src: '/assets/gallery/event/pexels-panditwiguna-2788487.webp', alt: 'Elegant event table setup' },
+    main: { src: '/assets/corporate-events/yda-ceremony.webp', alt: 'Opening ceremony at a corporate event in Dubai' },
     side: [
       { src: '/assets/gallery/event/pexels-miriam-salgado-157461221-10733602_1.webp', alt: 'Celebration event' },
       { src: '/assets/gallery/event/WhatsApp_Image_2026-06-25_at_17.28.30.webp', alt: 'Event atmosphere' },
@@ -211,7 +211,7 @@ export default function ServicesPage() {
       {/* Hero */}
       <section className={styles.hero}>
         <Image
-          src={`${W}pexels-ahmetcotur-29560843.webp`}
+          src={`${W}breathart-pre-wedding-burj-khalifa-pink-gown.webp`}
           alt="Wedding couple dancing, photographed by BreathART"
           fill
           priority
