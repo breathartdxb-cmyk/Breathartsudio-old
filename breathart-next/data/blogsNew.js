@@ -235,6 +235,8 @@ Planning a proposal first? Read our [surprise proposal photography guide](/blog/
     ],
     content: `December and January are award season in Dubai: company year-end parties, gala dinners, award nights and celebrations. These evenings move fast, the lighting is low and every winner expects a good photo on stage. This guide explains how to plan photo and video coverage that gets every moment, from the events our **BreathART** team covers across Dubai and Abu Dhabi.
 
+You can also browse more real coverage on our [event photography in Dubai](/services/events) page.
+
 ![Award winner holding a trophy on stage at a networking evening in Dubai, photographed by BreathART](/assets/corporate-events/ypo-award.webp)
 
 ## Moments to plan for
@@ -588,6 +590,8 @@ Newborn packages start from **AED 499**, with Silver Nest at AED 699, Golden Nes
       },
     ],
     content: `Conferences, exhibitions and product launches move fast. Speakers change every twenty minutes, the important handshake happens once, and your marketing team wants photos on LinkedIn before the coffee break ends. This guide explains how to plan coverage that gets you the right images, based on the events our team covers across Dubai and Abu Dhabi.
+
+More of our conference, launch and private event work is on the [event photography in Dubai](/services/events) page.
 
 ![Visitors walking through an exhibition hall in Dubai, photographed by BreathART](/assets/corporate-events/exhibition-crowd.webp)
 
@@ -1133,6 +1137,8 @@ Message BreathART on WhatsApp at +971 52 640 0679, or see our [newborn photograp
       },
     ],
     content: `Pregnancy goes by faster than anyone expects. A **maternity photoshoot in Dubai** is a beautiful way to remember the months before your baby arrives — and with the right planning, it is relaxed, comfortable and a lot of fun. This guide covers everything mothers ask us at **BreathART Photography Studio**: when to book, what to wear, studio or outdoor, and how much it costs.
+
+See our latest [maternity photoshoots in Dubai](/services/family-couple#maternity), with real sessions at Dubai Creek Harbour, Downtown and in our studio.
 
 ## When should I book my maternity photoshoot?
 

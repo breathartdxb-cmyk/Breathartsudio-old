@@ -109,6 +109,8 @@ Not sure which theme to pick? Send us a message on WhatsApp at **+971 52 640 067
     date: 'July 1, 2026',
     content: `Dubai and the wider UAE offer some of the most striking, photogenic backdrops in the world — from futuristic skylines and golden desert dunes to pristine beaches and centuries-old heritage districts. If you're planning your big day and searching for the **best wedding photography locations in Dubai**, this guide from **BreathArt Photography** breaks down the top spots our photographers recommend, along with tips on timing, permits, and styling so your wedding album turns out picture-perfect.
 
+Planning a shoot at one of these spots? See our [pre-wedding and wedding photography packages in Dubai](/services/wedding), from AED 499.
+
 Whether you're a Dubai resident or planning a **destination wedding in the UAE**, choosing the right location is just as important as choosing the right photographer.
 
 ## Why Location Matters for Your Wedding Photos
@@ -188,6 +190,8 @@ From the iconic Burj Khalifa skyline to the quiet beauty of the desert dunes, Du
     category: 'Event',
     date: 'July 2, 2026',
     content: `Dubai's calendar is packed year-round with product launches, gala dinners, milestone birthdays, and private celebrations — and capturing these moments properly takes more than just a good camera. Whether you're hosting a corporate conference at a five-star hotel or a child's birthday party at home, professional **event photography in Dubai** ensures every detail, expression, and highlight is preserved beautifully.
+
+For packages and real event work, see our [event photography in Dubai](/services/events) page, or [corporate event photography](/services/corporate) for conferences and launches.
 
 At **BreathArt Photography**, we specialize in covering every type of event across Dubai and the UAE — from boardrooms to ballrooms. Here's everything you need to know about choosing the right **event photographer in Dubai** for your next occasion.
 
