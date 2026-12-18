@@ -688,3 +688,185 @@
   font-weight: 600;
   white-space: nowrap;
 }
+
+/* Editorial collage (wedding + corporate): framed main photo with two overlapping prints */
+.mediaEd {
+  display: block;
+  position: relative;
+  --frame: #faf6f1;
+}
+.featureDark .mediaEd {
+  --frame: var(--espresso-2);
+}
+.mediaEd .featureSide {
+  display: contents;
+}
+.mediaEd .featureMain {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 64%;
+  height: 86%;
+  border-radius: 2px;
+  overflow: visible;
+  z-index: 1;
+}
+.mediaEd .featureMain > img {
+  border-radius: 2px;
+}
+.mediaEd .featureMain::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translate(-18px, -18px);
+  border: 1px solid var(--gold-soft, #c9a46a);
+  opacity: 0.7;
+  z-index: -1;
+  pointer-events: none;
+}
+.mediaEd .featureMain::after {
+  content: 'BreathART · Dubai';
+  position: absolute;
+  left: -46px;
+  bottom: 0;
+  transform-origin: left bottom;
+  transform: rotate(-90deg);
+  font-size: 0.66rem;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--gold-soft, #c9a46a);
+  white-space: nowrap;
+}
+.mediaEd .featureSideImg {
+  position: absolute;
+  border: 7px solid var(--frame);
+  border-radius: 2px;
+  box-shadow: 0 28px 50px -24px rgba(30, 18, 12, 0.55);
+  z-index: 2;
+}
+.mediaEd .featureSideImg:nth-child(1) {
+  right: 0;
+  top: 6%;
+  width: 40%;
+  height: 44%;
+}
+.mediaEd .featureSideImg:nth-child(2) {
+  right: 9%;
+  bottom: 0;
+  width: 44%;
+  height: 46%;
+}
+.mediaEd:hover .featureMain img {
+  transform: none;
+}
+.featureReverse .mediaEd .featureMain {
+  left: auto;
+  right: 0;
+}
+.featureReverse .mediaEd .featureMain::before {
+  transform: translate(18px, -18px);
+}
+.featureReverse .mediaEd .featureMain::after {
+  left: calc(100% + 40px);
+}
+.featureReverse .mediaEd .featureSideImg:nth-child(1) {
+  right: auto;
+  left: 0;
+}
+.featureReverse .mediaEd .featureSideImg:nth-child(2) {
+  right: auto;
+  left: 9%;
+}
+@media (max-width: 600px) {
+  .mediaEd .featureMain { width: 70%; }
+  .mediaEd .featureMain::after { display: none; }
+  .mediaEd .featureMain::before { transform: translate(-10px, -10px); }
+  .featureReverse .mediaEd .featureMain::before { transform: translate(10px, -10px); }
+  .mediaEd .featureSideImg { border-width: 5px; }
+  .mediaEd .featureSideImg:nth-child(1) { width: 42%; height: 40%; }
+  .mediaEd .featureSideImg:nth-child(2) { width: 46%; height: 42%; }
+}
+
+/* Wedding: staggered film-style triptych with gold hairline frames */
+.mediaTrip {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  gap: 18px;
+  align-items: center;
+  padding: 12px;
+}
+.mediaTrip .featureSide {
+  display: contents;
+}
+.mediaTrip .featureMain,
+.mediaTrip .featureSideImg {
+  position: relative;
+  border-radius: 0;
+  overflow: visible;
+  outline: 1px solid rgba(226, 203, 163, 0.55);
+  outline-offset: 7px;
+}
+.mediaTrip .featureMain img,
+.mediaTrip .featureSideImg img {
+  border-radius: 0;
+}
+.mediaTrip .featureMain {
+  order: 2;
+  height: 100%;
+}
+.mediaTrip .featureSideImg {
+  height: 74%;
+}
+.mediaTrip .featureSideImg:nth-child(1) {
+  order: 1;
+  align-self: start;
+  margin-top: 8%;
+}
+.mediaTrip .featureSideImg:nth-child(2) {
+  order: 3;
+  align-self: end;
+  margin-bottom: 8%;
+}
+.mediaTrip::after {
+  content: 'BreathART · Couple stories';
+  position: absolute;
+  left: 50%;
+  bottom: -26px;
+  transform: translateX(-50%);
+  font-size: 0.66rem;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+  white-space: nowrap;
+}
+.mediaTrip {
+  position: relative;
+}
+.mediaTrip:hover .featureMain img {
+  transform: none;
+}
+@media (max-width: 600px) {
+  .mediaTrip {
+    gap: 10px;
+    padding: 6px;
+    margin-bottom: 26px;
+  }
+  .mediaTrip .featureMain,
+  .mediaTrip .featureSideImg {
+    outline-offset: 4px;
+  }
+}
+
+/* Phone hero: same three photos as desktop, with phone crops on each subject */
+@media (max-width: 700px) {
+  .triptych {
+    gap: 2px;
+  }
+  .triptych .panel img {
+    object-position: var(--mop, var(--op)) !important;
+    filter: none;
+  }
+  .mediaEd {
+    height: 430px;
+  }
+}

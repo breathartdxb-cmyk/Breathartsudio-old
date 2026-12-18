@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from './home.module.css';
+import { SEASON_ON, SeasonalStyles, XmasBar, Snow } from '@/components/NewbornSeasonal';
+import { HomeExtrasStyles, TrustChips, GoogleRateBadge, GoogleG, HomeFilms, FaqCollapse } from '@/components/HomeExtras';
 import WorkGallery from './components/WorkGallery';
 
 const wa = (msg) => `https://wa.me/971526400679?text=${encodeURIComponent(msg)}`;
@@ -9,14 +11,21 @@ const W = '/assets/gallery/wedding/';
 const C = '/assets/gallery/corporate/';
 
 const heroPanels = [
-  { label: 'Newborn & Family', img: '/assets/gallery/family/bk-279-suhad.webp', href: '/newborn-photography-dubai', alt: 'Parents with their newborn baby' },
-  { label: 'Weddings', img: `${W}breathart-pre-wedding-burj-khalifa-pink-gown.webp`, href: '/services/wedding', alt: 'Pre-wedding couple below the Burj Khalifa, photographed by BreathART' },
-  { label: 'Corporate', img: '/assets/corporate-events/ypo-networking.webp', href: '/services/corporate', alt: 'Guests networking at a corporate event in Dubai, covered by BreathART' },
+  { label: 'Newborn & Family', img: '/assets/gallery/family/bk-279-suhad.webp', mpos: '52% 50%', href: '/newborn-photography-dubai', alt: 'Parents with their newborn baby' },
+  { label: 'Weddings', img: `${W}breathart-pre-wedding-burj-khalifa-red-gown-twirl.webp`, pos: '50% 60%', mpos: '53% 60%', href: '/services/wedding', alt: 'Couple dancing below the Burj Khalifa, pre-wedding shoot by BreathART' },
+  { label: 'Corporate', img: '/assets/corporate-events/headshot-smile.webp', pos: '50% 25%', mpos: '44% 25%', href: '/services/corporate', alt: 'Corporate headshot in Dubai by BreathART' },
+];
+
+const XMAS_LINK = wa("Hi BreathArt! I'd like to know about your Christmas & New Year offer.");
+
+const films = [
+  { title: 'Couple films', src: '/assets/gallery/wedding/couple-showreel.mp4', poster: '/assets/gallery/wedding/couple-showreel-poster.webp', label: 'BreathART couple showreel', href: '/services/wedding', linkLabel: 'Wedding & couple packages' },
+  { title: 'Corporate & event films', src: '/assets/corporate-events/corporate-showreel.mp4', poster: '/assets/corporate-events/corporate-showreel-poster.webp', label: 'BreathART corporate event showreel', href: '/services/corporate', linkLabel: 'Corporate services' },
 ];
 
 const stats = [
   { big: '12+', small: 'Years of experience' },
-  { big: '4.9★', small: 'Rated on Google' },
+  { big: '4.9★', small: 'Rated on Google', g: true },
   { big: '100+', small: 'Creators in our network' },
   { big: 'UAE', small: 'Home & on-location sessions' },
 ];
@@ -34,10 +43,10 @@ const features = [
       'Cinematic wedding films & highlights',
       'Photo + video packages',
     ],
-    main: { src: `${W}breathart-pre-wedding-burj-khalifa-pink-dress.webp`, alt: 'Couple in a pink dress below the Burj Khalifa, pre-wedding shoot in Dubai' },
+    main: { src: `${W}breathart-couple-shoot-vintage-trolley-floral.webp`, pos: '50% 45%', alt: 'Couple on the vintage Dubai Trolley, shoot by BreathART' },
     side: [
-      { src: `${W}breathart-couple-shoot-heritage-carved-door.webp`, alt: 'Couple by a carved heritage door in Old Dubai' },
-      { src: `${W}breathart-wedding-dubai-details.webp`, alt: 'Bridal bouquet and wedding details' },
+      { src: `${W}breathart-couple-shoot-beach-lift.webp`, pos: '50% 40%', alt: 'Couple beach shoot in Dubai' },
+      { src: `${W}breathart-couple-shoot-dubai-creek-sunglasses.webp`, pos: '50% 35%', alt: 'Couple shoot by Dubai Creek' },
     ],
     cta: { label: 'Plan your wedding', href: wa("Hi BreathArt! I'd like to enquire about wedding photography.") },
     link: { label: 'View wedding services', href: '/services/wedding' },
@@ -55,10 +64,10 @@ const features = [
       'Conferences, launches & corporate events',
       'Brand campaigns & social media content',
     ],
-    main: { src: '/assets/corporate-events/ypo-guests.webp', alt: 'Guests at a corporate networking evening in Dubai' },
+    main: { src: '/assets/corporate-events/headshot-bw.webp', pos: '50% 25%', alt: 'Executive headshot in Dubai' },
     side: [
-      { src: '/assets/corporate-events/dell-forum.webp', alt: 'Dell Technologies Forum covered by BreathART' },
-      { src: '/assets/corporate-events/exhibition-crowd.webp', alt: 'Visitors at an exhibition in Dubai' },
+      { src: '/assets/corporate-events/ypo-panel.webp', pos: '30% 50%', alt: 'Panel discussion at a corporate event in Dubai' },
+      { src: '/assets/corporate-events/team-meeting.webp', pos: '40% 50%', alt: 'Team meeting photographed by BreathART in Dubai' },
     ],
     cta: { label: 'Request a corporate quote', href: wa("Hi BreathArt! I'd like a quote for corporate photography.") },
     link: { label: 'View corporate services', href: '/services/corporate' },
@@ -87,8 +96,8 @@ const features = [
 ];
 
 const moreServices = [
-  { title: 'Events & Printing', text: 'Event coverage plus professional photo printing.', img: '/assets/corporate-events/yda-ceremony.webp', href: '/services/events' },
-  { title: 'Videography', text: 'Brand films, reels and event highlights.', img: `${W}couple-showreel-poster.webp`, href: '/services/videography' },
+  { title: 'Events & Printing', text: 'Event coverage plus professional photo printing.', img: '/assets/corporate-events/ypo-networking.webp', href: '/services/events' },
+  { title: 'Videography', text: 'Brand films, reels and event highlights.', img: `${W}breathart-pre-wedding-downtown-dubai-kiss.webp`, pos: '50% 40%', href: '/services/videography' },
   { title: 'Commercial & Real Estate', text: 'Product, interior and property photography.', img: '/assets/gallery/real-estate/0014.webp', href: '/services/real-estate' },
 ];
 
@@ -121,14 +130,14 @@ function Feature({ f }) {
       className={`${styles.feature} ${f.dark ? styles.featureDark : ''} ${f.reverse ? styles.featureReverse : ''}`}
     >
       <div className={styles.featureInner}>
-        <div className={styles.featureMedia}>
+        <div className={`${styles.featureMedia} ${f.key === 'corporate' ? styles.mediaEd : ''} ${f.key === 'wedding' ? styles.mediaTrip : ''}`}>
           <div className={styles.featureMain}>
-            <Image src={f.main.src} alt={f.main.alt} fill sizes="(max-width: 900px) 60vw, 34vw" style={{ objectFit: 'cover' }} />
+            <Image src={f.main.src} alt={f.main.alt} fill sizes="(max-width: 900px) 60vw, 34vw" style={{ objectFit: 'cover', objectPosition: f.main.pos }} />
           </div>
           <div className={styles.featureSide}>
             {f.side.map((s) => (
               <div key={s.src} className={styles.featureSideImg}>
-                <Image src={s.src} alt={s.alt} fill sizes="(max-width: 900px) 36vw, 16vw" style={{ objectFit: 'cover' }} />
+                <Image src={s.src} alt={s.alt} fill sizes="(max-width: 900px) 36vw, 16vw" style={{ objectFit: 'cover', objectPosition: s.pos }} />
               </div>
             ))}
           </div>
@@ -219,6 +228,9 @@ export default function HomePage() {
   return (
     <main className={styles.page}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqSchema) }} />
+      <HomeExtrasStyles />
+      <SeasonalStyles />
+      {SEASON_ON && <Snow />}
       {/* ---------- Hero: triptych ---------- */}
       <section className={styles.hero}>
         <div className={styles.triptych}>
@@ -231,7 +243,7 @@ export default function HomePage() {
                 priority={i === 0}
                 fetchPriority={i === 0 ? 'high' : 'auto'}
                 sizes="(max-width: 900px) 34vw, 34vw"
-                style={{ objectFit: 'cover' }}
+                style={{ objectFit: 'cover', objectPosition: 'var(--op)', '--op': p.pos || '50% 50%', '--mop': p.mpos || p.pos || '50% 50%' }}
               />
               <span className={styles.panelLabel}>{p.label}</span>
             </Link>
@@ -239,6 +251,11 @@ export default function HomePage() {
         </div>
         <div className={styles.heroOverlay} />
         <div className={styles.heroContent}>
+          {SEASON_ON && (
+            <a className="nbx-badge" href={XMAS_LINK} target="_blank" rel="noopener noreferrer">
+              🎄 Christmas &amp; New Year Offer <span>· Ask on WhatsApp</span>
+            </a>
+          )}
           <p className={styles.heroEyebrow}>BreathART Photography Studio · Al Qusais, Dubai</p>
           <h1 className={styles.heroTitle}>
             Dubai photography studio for life&apos;s <em>finest</em> moments
@@ -252,14 +269,17 @@ export default function HomePage() {
               Explore our work
             </a>
           </div>
+          <TrustChips />
         </div>
       </section>
+
+      {SEASON_ON && <XmasBar href={XMAS_LINK} />}
 
       {/* ---------- Stats ---------- */}
       <section className={styles.stats}>
         {stats.map((s) => (
           <div key={s.big} className={styles.stat}>
-            <strong>{s.big}</strong>
+            <strong className={s.g ? 'hx-statg' : undefined}>{s.g && <GoogleG size={26} />}{s.big}</strong>
             <span>{s.small}</span>
           </div>
         ))}
@@ -270,6 +290,9 @@ export default function HomePage() {
         <Feature key={f.key} f={f} />
       ))}
 
+      {/* ---------- Showreels ---------- */}
+      <HomeFilms films={films} />
+
       {/* ---------- More services ---------- */}
       <section className={styles.section}>
         <div className={styles.sectionHead}>
@@ -279,7 +302,7 @@ export default function HomePage() {
         <div className={styles.moreGrid}>
           {moreServices.map((s) => (
             <Link key={s.title} href={s.href} className={styles.moreCard}>
-              <Image src={s.img} alt={`${s.title} in Dubai`} fill sizes="(max-width: 900px) 100vw, 33vw" style={{ objectFit: 'cover' }} />
+              <Image src={s.img} alt={`${s.title} in Dubai`} fill sizes="(max-width: 900px) 100vw, 33vw" style={{ objectFit: 'cover', objectPosition: s.pos }} />
               <div className={styles.moreBody}>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
@@ -319,10 +342,9 @@ export default function HomePage() {
       <section className={`${styles.section} ${styles.tinted}`} id="reviews">
         <div className={styles.sectionHead}>
           <p className={styles.eyebrow}>Kind words</p>
-          <h2 className={styles.h2}>Rated 4.9 out of 5 on Google</h2>
-          <p className={styles.lead}>
-            <span className={styles.stars}>★★★★★</span> Real words from our families and couples
-          </p>
+          <h2 className={styles.h2}>Rated 4.9 on Google</h2>
+          <GoogleRateBadge />
+          <p className={styles.lead}>Real words from our families and couples</p>
         </div>
         <div className={styles.reviewGrid}>
           {reviews.map((r) => (
@@ -346,6 +368,7 @@ export default function HomePage() {
             Quick answers about our studio in Al Qusais, Dubai, home sessions across the UAE, prices and booking.
           </p>
         </div>
+        <FaqCollapse />
         <div className={styles.faqs}>
           {homeFaqs.map((f) => (
             <details key={f.q} className={styles.faq} open>
