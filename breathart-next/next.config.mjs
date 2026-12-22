@@ -27,6 +27,12 @@ const nextConfig = {
         destination: '/newborn-photography-dubai',
         permanent: true,
       },
+      // Newborn guide blog merged into the newborn page (it competed for the same searches)
+      {
+        source: '/blog/newborn-photoshoot-dubai-guide',
+        destination: '/newborn-photography-dubai',
+        permanent: true,
+      },
       // Old corporate blog that competed with the corporate page for the same searches
       {
         source: '/blog/corporate-photography-dubai-headshots',
