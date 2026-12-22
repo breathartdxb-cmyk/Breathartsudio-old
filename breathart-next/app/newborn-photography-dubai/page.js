@@ -229,6 +229,26 @@ const faqs = [
     a: 'Just your baby, a feed and anything that helps them settle. Themes, wraps, outfits and props are all provided.',
   },
   {
+    q: 'When should I book my newborn photographer in Dubai?',
+    a: 'Book during pregnancy, ideally in the third trimester. Send us your due date on WhatsApp and we keep a place for you; once your baby arrives, you message us and we confirm the exact day within the first two weeks.',
+  },
+  {
+    q: 'How long does a newborn session take?',
+    a: 'Allow about 2 to 4 hours, depending on the package. Newborn sessions follow the baby\'s rhythm, so we pause for every feed, cuddle and nappy change.',
+  },
+  {
+    q: 'Do you cover Sharjah, Abu Dhabi and the other emirates?',
+    a: 'Yes. Our studio is in Al Qusais, Dubai, close to Sharjah, and we do home newborn sessions in Dubai, Sharjah, Ajman, Abu Dhabi and across the UAE. A travel charge may apply, depending on your location.',
+  },
+  {
+    q: 'Can I ask for a lady photographer?',
+    a: 'Yes. A female photographer is available on request, which many families prefer for home sessions and for photos that include mum.',
+  },
+  {
+    q: 'When will we receive our photos?',
+    a: 'You choose your favourites from the session, and we hand-edit them with soft, natural tones that keep your baby looking like your baby. Your final gallery is ready to share, print and keep.',
+  },
+  {
     q: 'How much does a newborn photoshoot cost?',
     a: `Newborn packages start from ${STARTING_PRICE} (Basic). Silver Nest is AED 699, Golden Nest AED 999 and Diamond Nest AED 1,800. A travel charge may apply for home sessions, depending on your location. You can pay later with Tabby or Tamara.`,
   },
@@ -652,6 +672,74 @@ export default function NewbornLandingPage() {
         </div>
       </section>
  
+      {/* ---------- Newborn photoshoot guide (text for parents and for Google) ---------- */}
+      <section className={styles.section}>
+        <div className={styles.center}>
+          <span className={styles.eyebrow}>A guide for Dubai parents</span>
+          <h2 className={styles.h2}>Your newborn photoshoot in Dubai, step by step</h2>
+          <p className={styles.lead}>
+            Everything new parents ask us before a newborn photography session: the best age, when to book, studio or
+            home, what to bring and how we keep your baby safe.
+          </p>
+        </div>
+        <div className={styles.nbGuide}>
+          <div>
+            <h3>The best age for newborn photos</h3>
+            <p>
+              The ideal time for a newborn photoshoot is <strong>within the first 5 to 14 days</strong> after birth. Babies
+              sleep deeply, stay curled up as they were in the womb and settle easily into gentle poses. After about three
+              weeks they are more awake and stretch out more, so the classic sleepy poses become harder. Missed the first
+              two weeks? Older babies still make beautiful photos, with more awake expressions and family portraits.
+            </p>
+          </div>
+          <div>
+            <h3>When to book your newborn photographer</h3>
+            <p>
+              <strong>Book during pregnancy</strong>, ideally in the third trimester. Share your due date on WhatsApp and we
+              keep a place for you. Babies do not always arrive on time, so early booking keeps the first two weeks free for
+              your session.
+            </p>
+          </div>
+          <div>
+            <h3>Studio or home newborn session?</h3>
+            <p>
+              <strong>Our newborn studio in Al Qusais, Dubai</strong> is kept warm and calm, with themes, wraps, props and
+              outfits ready, and it is only minutes from Sharjah. <strong>A home session</strong> means mum and baby stay
+              comfortable in their own space: we bring lighting, props and wraps anywhere in Dubai, Sharjah, Ajman,
+              Abu Dhabi and the rest of the UAE. Read more about{' '}
+              <Link href="/blog/at-home-newborn-photography-dubai">at-home newborn photography in Dubai</Link>.
+            </p>
+          </div>
+          <div>
+            <h3>How a newborn session goes</h3>
+            <p>
+              We start with a warm room and soft music. Feeding and settling always come first, and we pause whenever your
+              baby needs a feed, a cuddle or a nappy change. Our photographers are trained in safe newborn handling and
+              never force a pose. We move through your chosen setups one by one, then invite parents and siblings in for
+              family portraits while the baby is most settled.
+            </p>
+          </div>
+          <div>
+            <h3>What to bring</h3>
+            <p>
+              Enough milk or formula for two or three feeds, nappies, wipes and a pacifier if your baby uses one. For family
+              photos, choose simple, solid colours such as cream, white, beige or soft pastels. Bring any special item you
+              want in the photos, such as a name sign or a hospital bracelet. Use our{' '}
+              <Link href="/blog/newborn-photoshoot-checklist-dubai">newborn photoshoot checklist</Link> to prepare.
+            </p>
+          </div>
+          <div>
+            <h3>Safety comes first</h3>
+            <p>
+              Every pose is handled by a photographer trained in newborn safety, the studio is warm and clean, and a parent
+              or our team keeps a hand close at all times. Some poses you see online are made by combining two photos so the
+              baby is always supported. Read our{' '}
+              <Link href="/blog/newborn-photography-safety-guide-uae">newborn photography safety guide</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* ---------- FAQ ---------- */}
       <section className={`${styles.section} ${styles.tinted}`}>
         <div className={styles.center}>

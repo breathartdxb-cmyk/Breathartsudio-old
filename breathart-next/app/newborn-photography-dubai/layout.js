@@ -1,9 +1,9 @@
 import localFont from 'next/font/local';
 import { BreadcrumbSchema, WebPageSchema, ServiceSchema } from '../schema';
 
-const TITLE = 'Newborn Photography Dubai from AED 499 | Home Sessions UAE';
+const TITLE = 'Newborn Photography Dubai | Newborn Photoshoot from AED 499';
 const DESCRIPTION =
-  'Newborn photoshoot in Dubai from AED 499. Studio or home sessions across the UAE, trained newborn photographers, lady photographer on request. Rated 4.9.';
+  'Newborn photography in Dubai by trained newborn photographers. Studio in Al Qusais or home sessions in Dubai, Sharjah & across the UAE. From AED 499. Rated 4.9.';
 const OG_IMAGE = '/assets/services/newborn/newborn-and-maternity/8th.jpeg';
 
 export const metadata = {
