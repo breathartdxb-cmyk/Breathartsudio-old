@@ -518,6 +518,46 @@ export const pages = {
       img(`${F}maternity-couple-dance-twirl.webp`, 'Maternity reel shoot in Dubai'),
       img(`${R}0014.webp`, 'Interior for a property video'),
     ],
+    guide: {
+      id: 'videography-guide',
+      eyebrow: 'Plan your video',
+      title: 'Videographer in Dubai, Sharjah & Abu Dhabi',
+      lead: 'One BreathART video team for businesses, events and families: planned with you, filmed with professional cameras and sound, and edited for every platform.',
+      blocks: [
+        {
+          title: 'Video for businesses',
+          items: [
+            'Brand films and company profiles for your website',
+            'Corporate interviews, testimonials and training videos',
+            'Product and launch videos for ads and e-commerce',
+            'Monthly reel shoots: one half-day, a month of content',
+            'Vertical 9:16, horizontal 16:9 and square cuts from one shoot',
+          ],
+        },
+        {
+          title: 'Events, weddings & families',
+          items: [
+            'Conference, exhibition and award-night highlight films',
+            'Wedding films, pre-wedding and engagement reels',
+            'Maternity, birthday and family reels',
+            'Same-day or next-day highlight reels on request',
+            'Photo and video from one team, briefed once',
+          ],
+        },
+        {
+          title: 'Where we film',
+          items: [
+            'Dubai: offices, venues, hotels and outdoor locations',
+            'Sharjah: our Al Qusais studio is minutes from the border',
+            'Abu Dhabi: conferences, launches and corporate events',
+            'Ajman and the northern emirates on request',
+            'Drone footage where permitted, with approvals',
+          ],
+        },
+      ],
+      cta: 'Get a video quote',
+      more: { href: '/services/events', label: 'See event photography & video' },
+    },
     priceTitle: 'Video packages for every budget',
     priceText: 'From a single social reel to a full wedding film or brand campaign — tell us what you need and we will share a clear quote.',
     faqs: [
@@ -525,6 +565,10 @@ export const pages = {
       { q: 'Can you make reels for Instagram and TikTok?', a: 'Yes — we deliver vertical reels ready to post, plus horizontal versions if needed.' },
       { q: 'Do you offer photo and video together?', a: 'Yes, combined photo + video packages are available for weddings, events and corporate shoots.' },
       { q: 'Do you provide drone footage?', a: 'Yes, aerial footage is available where permitted and with the required approvals.' },
+      { q: 'Do you offer videography in Sharjah and Abu Dhabi?', a: 'Yes. Our studio is in Al Qusais, Dubai, minutes from Sharjah, and our video team films across Sharjah, Abu Dhabi, Ajman and the rest of the UAE.' },
+      { q: 'How much does a videographer cost in Dubai?', a: 'It depends on the hours of filming, the number of cameras and the edits you need. Send us the date, location and what you want to film on WhatsApp and we reply with a clear, fixed quote.' },
+      { q: 'Can you add captions and subtitles?', a: 'Yes. We add burned-in captions to reels, in English and in Arabic on request, so videos work with the sound off.' },
+      { q: 'Do you record professional sound for interviews?', a: 'Yes. We use wireless microphones for interviews and speeches, so every word is clear.' },
     ],
     ctaTitle: 'Let’s plan your video',
   },
