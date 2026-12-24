@@ -1,14 +1,14 @@
 import { BreadcrumbSchema, WebPageSchema, ServiceSchema } from '../../schema';
 
 export const metadata = {
-  title: 'Corporate Photography Dubai | Event Photographer & Headshots | BreathART',
-  description: 'Corporate photography and event photographer in Dubai & Abu Dhabi: executive headshots, team photos, conferences, launches and award nights. Photo, film and reels.',
+  title: 'Corporate Photography Dubai | Headshots & Team Photos | BreathART',
+  description: 'Corporate photographer in Dubai for executive headshots, team photos, office and brand images. On-site mobile studio across Dubai, Sharjah & Abu Dhabi. Rated 4.9.',
   alternates: {
     canonical: '/services/corporate',
   },
   openGraph: {
-    title: 'Corporate Photography Dubai | Event Photographer & Headshots | BreathART',
-    description: 'Corporate photography and event photographer in Dubai & Abu Dhabi: executive headshots, team photos, conferences, launches and award nights. Photo, film and reels.',
+    title: 'Corporate Photography Dubai | Headshots & Team Photos | BreathART',
+    description: 'Corporate photographer in Dubai for executive headshots, team photos, office and brand images. On-site mobile studio across Dubai, Sharjah & Abu Dhabi. Rated 4.9.',
     url: 'https://www.breathartstudio.com/services/corporate',
     images: [
       {
@@ -18,8 +18,8 @@ export const metadata = {
     ],
   },
   twitter: {
-    title: 'Corporate Photography Dubai | Event Photographer & Headshots | BreathART',
-    description: 'Corporate photography and event photographer in Dubai & Abu Dhabi: executive headshots, team photos, conferences, launches and award nights. Photo, film and reels.',
+    title: 'Corporate Photography Dubai | Headshots & Team Photos | BreathART',
+    description: 'Corporate photographer in Dubai for executive headshots, team photos, office and brand images. On-site mobile studio across Dubai, Sharjah & Abu Dhabi. Rated 4.9.',
     images: ['/assets/corporate-events/dell-forum.webp'],
   },
 };
