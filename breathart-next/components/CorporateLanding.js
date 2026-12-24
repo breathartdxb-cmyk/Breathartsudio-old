@@ -30,6 +30,10 @@ const faqs = [
   ['Do you work with companies in Abu Dhabi?', 'Yes, we work with companies across Dubai, Abu Dhabi and the wider UAE.'],
   ['How much does corporate photography cost in Dubai?', 'It depends on the number of people, hours on site and whether you need video. Send us the date, venue and what you need on WhatsApp and we reply with a clear, fixed quote before you book.'],
   ['Can you do headshots for our whole team in one day?', 'Yes. We set up a mobile studio at your office and photograph each person in a few minutes, with the same lighting and background so the whole team looks consistent on your website and LinkedIn.'],
+  ['How much do corporate headshots cost in Dubai?', 'It depends on the number of people and whether we shoot at your office or our Al Qusais studio. Tell us your team size and date on WhatsApp and we reply with a fixed price per person or per day.'],
+  ['What should employees wear for corporate headshots?', 'Solid colours work best: avoid small checks, thin stripes and big logos. Bring a blazer or jacket even if your office is casual, and avoid colours that match the backdrop.'],
+  ['Are the headshots retouched?', 'Yes. Every selected headshot gets light professional retouching: even skin tone, stray hairs and marks removed, while keeping each person looking natural.'],
+  ['Can executives come to your studio for headshots?', 'Yes. Executives and individual professionals can book a private headshot session at our studio in Al Qusais, Dubai, close to Sharjah.'],
   ['Do you provide both photography and videography for events?', 'Yes. One BreathART team can cover event photography, a highlight film and vertical reels from the same booking, with one brief and one point of contact.'],
 ];
 
@@ -159,8 +163,8 @@ export default function CorporateLanding() {
         <div className="ce-hero-in">
           <div className="ce-w" style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             <span className="ce-eye">Corporate &amp; events · Dubai &amp; Abu Dhabi</span>
-            <h1 className="ce-serif ce-h1">Corporate &amp; Event Photography <span className="ce-it">in Dubai</span></h1>
-            <p style={{ margin: 0, fontSize: 18, lineHeight: 1.6, color: '#E2D8CF', maxWidth: 660 }}>Headshots, conferences, launches, exhibitions and office inaugurations — photo, film and social reels by one BreathART team, briefed once and delivered on the date we agree.</p>
+            <h1 className="ce-serif ce-h1">Corporate Photography &amp; Headshots <span className="ce-it">in Dubai</span></h1>
+            <p style={{ margin: 0, fontSize: 18, lineHeight: 1.6, color: '#E2D8CF', maxWidth: 660 }}>Corporate headshots, team photos, office and brand images, plus conferences, launches and company events: photo, film and social reels by one BreathART team, briefed once and delivered on the date we agree.</p>
             <div className="ce-row" style={{ paddingTop: 6 }}>
               <a className="ce-btn" href={WA} target="_blank" rel="noopener noreferrer">GET A QUOTE ON WHATSAPP</a>
               <a className="ce-btn2" href={TEL}>CALL +971 52 640 0679</a>
@@ -207,8 +211,12 @@ export default function CorporateLanding() {
             <p>BreathART is a Dubai photography studio in Al Qusais with more than 12 years of experience. Our corporate photography covers everything a business needs to look professional online and in print: executive headshots, team photos, office and brand images, and full coverage of company events, in Dubai, Abu Dhabi and across the UAE.</p>
             <h3>Corporate headshots and team photos</h3>
             <p>We bring a mobile studio to your office, so your team is photographed in a few minutes each, with consistent lighting and backgrounds for your website, LinkedIn, press and company profile. Executives can also visit our studio for a private session.</p>
+            <h3>What a corporate headshot session includes</h3>
+            <p>Before the shoot we agree the look with you: a plain studio backdrop in grey, white or your brand colour, or a natural office background. Each person gets a few poses and can see the photos on a laptop straight away. You receive a tight head-and-shoulders crop for LinkedIn and badges and a wider crop for your website, in square and portrait formats, with light professional retouching that keeps everyone looking like themselves. New joiners can be photographed later in the same style, so your team page always matches. Planning a team photo day? Read our guide on <a href="https://www.linkedin.com/pulse/planning-team-headshot-day-dubai-practical-mlyif/" target="_blank" rel="noopener noreferrer">how to plan a team headshot day in Dubai</a>.</p>
+            <h3>Office, brand and workplace photography</h3>
+            <p>Beyond headshots, we photograph your office, reception, meeting rooms and people at work, for recruitment ads, your About page, annual reports and LinkedIn posts. These candid workplace images are often more useful for marketing than headshots alone, and we can capture both on the same day.</p>
             <h3>Event photography for conferences, launches and award nights</h3>
-            <p>As an event photographer in Dubai, we cover conferences, exhibitions, product launches, gala dinners, award ceremonies, office inaugurations and year-end parties. We plan the run of show with your team, capture every speaker, VIP and award handover, and can deliver highlights the same day for social media. Read our guides to <a href="/blog/conference-exhibition-photography-dubai">conference and exhibition photography</a>, <a href="/blog/award-night-gala-dinner-photography-dubai">award night and gala dinner photography</a> and <a href="/blog/event-photography-abu-dhabi">event photography in Abu Dhabi</a>.</p>
+            <p>For full event coverage, see our <a href="/services/events">event photographer in Dubai</a> page. As an event photographer in Dubai, we cover conferences, exhibitions, product launches, gala dinners, award ceremonies, office inaugurations and year-end parties. We plan the run of show with your team, capture every speaker, VIP and award handover, and can deliver highlights the same day for social media. Read our guides to <a href="/blog/conference-exhibition-photography-dubai">conference and exhibition photography</a>, <a href="/blog/award-night-gala-dinner-photography-dubai">award night and gala dinner photography</a> and <a href="/blog/event-photography-abu-dhabi">event photography in Abu Dhabi</a>.</p>
             <h3>Corporate videography and social reels</h3>
             <p>One team covers photos, an event highlight film and vertical reels for Instagram, LinkedIn and TikTok, briefed once and delivered on the date we agree. Every project gets a clear, fixed quote before we start.</p>
           </div>
