@@ -21,7 +21,7 @@ Soft pastels, a crescent moon and tiny star details create a dreamy, peaceful lo
 
 ## 2. Arabian Heritage
 
-![Arabian heritage newborn photoshoot with lanterns and dallah in Dubai](/assets/services/newborn/newborn-and-maternity/1photo.jpeg)
+![Arabian heritage newborn photoshoot with lanterns and dallah in Dubai](/assets/services/newborn/newborn-and-maternity/1photo.webp)
 
 Lanterns, a traditional dallah, rich fabrics and golden accents celebrate the culture of the UAE. It is a favourite with Emirati and Arab families, and with expat parents who want a keepsake of their baby's Dubai beginnings.
 

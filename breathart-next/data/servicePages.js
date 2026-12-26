@@ -512,7 +512,7 @@ export const pages = {
       img(`${W}breathart-pre-wedding-burj-khalifa-pink-gown.webp`, 'Pre-wedding film shoot below the Burj Khalifa'),
       img(`${CE}dell-forum.webp`, 'Dell Technologies Forum event coverage'),
       img(`${CE}yda-launch.webp`, 'Car launch event video in Dubai'),
-      img(`${CM}olena-bohovyk-GOVTETevRm8-unsplash.jpg.jpeg`, 'Product shot'),
+      img(`${CM}product-still-life.webp`, 'Product shot'),
       img(`${W}breathart-couple-shoot-picnic-guitar.webp`, 'Couple picnic reel shoot'),
       img(`${CE}ypo-networking.webp`, 'Networking event highlight film'),
       img(`${F}maternity-couple-dance-twirl.webp`, 'Maternity reel shoot in Dubai'),
@@ -596,7 +596,7 @@ export const pages = {
       text: 'We use wide-angle and HDR techniques, careful styling and consistent editing so every room and product looks its best — and true to life.',
       points: ['Wide-angle & HDR', 'Consistent editing', 'Product & lifestyle setups', 'On-time delivery'],
       main: img(`${R}0011.webp`, 'Modern kitchen interior'),
-      side: [img(`${CM}olena-bohovyk-GOVTETevRm8-unsplash.jpg.jpeg`, 'Product still life'), img(`${R}minimal.webp`, 'Architectural detail')],
+      side: [img(`${CM}product-still-life.webp`, 'Product still life'), img(`${R}minimal.webp`, 'Architectural detail')],
     },
     gallery: [
       img(`${R}0012.webp`, 'Luxury space'),
