@@ -152,7 +152,7 @@ const allShowcaseImages = [
     category: "Newborn",
   },
   {
-    src: "/assets/hero/photo.png",
+    src: "/assets/hero/photo.webp",
     alt: "Newborn 12",
     title: "Dreaming",
     category: "Newborn",
@@ -330,7 +330,7 @@ const allShowcaseImages = [
   },
   // Corporate
   {
-    src: "/assets/services/service_corporate.png",
+    src: "/assets/services/service_corporate.webp",
     alt: "Corporate 1",
     title: "Corporate Photography",
     category: "Corporate",
@@ -410,7 +410,7 @@ const allShowcaseImages = [
     category: "Commercial",
   },
   {
-    src: "/assets/gallery/commercial/olena-bohovyk-GOVTETevRm8-unsplash.jpg.jpeg",
+    src: "/assets/gallery/commercial/product-still-life.webp",
     alt: "Commercial 6",
     title: "Cosmetics Still Life",
     category: "Commercial",
@@ -467,7 +467,7 @@ const SERVICES = [
     title: "Event",
     icon: <Camera size={24} />,
     desc: "Comprehensive visual records for grand events, private celebrations, luxury galas, and social anniversaries with cohesive, luxurious aesthetics.",
-    image: "/assets/services/service_event.png",
+    image: "/assets/services/service_event.webp",
     images: [
       "/assets/gallery/event/pexels-b_s-media-production-568838161-34171711.webp",
       "/assets/gallery/event/pexels-caleboquendo-11329860.webp",
