@@ -8,7 +8,7 @@ import ContactForm from '../../../components/ContactForm';
 const slides = [
   {
     id: 1,
-    image: '/assets/hero/photo.png',
+    image: '/assets/hero/photo.webp',
     tag: 'love',
     title1: 'BONDING',
     title2: 'TOGETHER',
