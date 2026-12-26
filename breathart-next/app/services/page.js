@@ -96,7 +96,7 @@ const services = [
     points: ['Product & e-commerce photos', 'Brand & social media content', 'Real estate & interiors', 'Hotels, restaurants & retail'],
     main: { src: '/assets/gallery/real-estate/0014.webp', alt: 'Luxury interior photography' },
     side: [
-      { src: '/assets/gallery/commercial/olena-bohovyk-GOVTETevRm8-unsplash.jpg.jpeg', alt: 'Product still life' },
+      { src: '/assets/gallery/commercial/product-still-life.webp', alt: 'Product still life' },
       { src: '/assets/gallery/real-estate/0011.webp', alt: 'Modern kitchen interior' },
     ],
     href: '/services/real-estate',
