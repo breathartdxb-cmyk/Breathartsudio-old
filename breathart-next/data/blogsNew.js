@@ -3,6 +3,109 @@
 
 export const newBlogs = [
   {
+    slug: 'premature-baby-newborn-photoshoot-dubai',
+    title: 'Newborn Photoshoot for a Premature Baby in Dubai: Is It Safe, When to Book and What to Expect',
+    metaTitle: 'Premature Baby Newborn Photoshoot Dubai | Is It Safe & When?',
+    metaDescription: 'Is a newborn photoshoot safe for a premature baby? When to schedule it using corrected age, how we keep preemies safe and warm, and why a home session helps. Dubai & UAE.',
+    category: 'Newborn',
+    date: 'December 26, 2026',
+    image: '/assets/services/newborn/newborn-and-maternity/nbg-tiny-fingers-hand-hold.webp',
+    faqs: [
+      {
+        q: 'Is a newborn photoshoot safe for a premature baby?',
+        a: 'Yes, once your baby is home from hospital and your paediatrician or neonatologist is happy for them to have visitors. We keep the session short and simple, use only gentle, fully supported poses, keep the room warm and follow strict hygiene. We never photograph a baby who is unwell, and we always follow your doctor\'s advice.',
+      },
+      {
+        q: 'When should we schedule a newborn shoot for a premature baby?',
+        a: 'We plan by corrected age, which counts from your original due date. For many preemies, a good time is when your baby is home, feeding well and gaining weight, often around the original due date or within the first few weeks after it. Every baby is different, so please check the timing with your baby\'s doctor first.',
+      },
+      {
+        q: 'Is a home session better for a premature baby?',
+        a: 'Usually, yes. Premature babies can be more vulnerable to infections, so photographing at home avoids car journeys and public places. Our team brings lighting, freshly washed wraps and props to your home anywhere in Dubai, Sharjah and the UAE.',
+      },
+      {
+        q: 'What poses do you use for preemies?',
+        a: 'Only simple, comfortable, fully supported poses: wrapped and lying on the back, swaddled in a basket with a hand always close, or held in mum\'s or dad\'s arms. We do not use complex or hanging poses for premature babies. Some creative images are made by safely combining two photos.',
+      },
+      {
+        q: 'Can we include our NICU journey in the photos?',
+        a: 'Yes, if you would like to. Many parents bring their baby\'s first tiny nappy, the NICU name card, hospital bracelet or a small knitted hat. If your baby still has a feeding tube or monitor, we can include it as part of their story or frame the photos around it, whichever you prefer.',
+      },
+    ],
+    content: `If your baby arrived early, you may have spent days or weeks in the NICU before finally bringing them home. Newborn photos may have been the last thing on your mind. Many parents of premature babies in Dubai later ask us the same questions: **is a newborn photoshoot safe for a preemie, when can we schedule it, and what is different?** This guide answers all three.
+
+*This guide is general information, not medical advice. Your baby's paediatrician or neonatologist knows your baby best, so always check with them before booking.*
+
+![A tiny newborn hand holding a parent's finger, photographed by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/nbg-tiny-fingers-hand-hold.webp)
+
+## Is it safe?
+
+Yes, a newborn photoshoot can be safe for a premature baby, as long as three things are in place:
+
+* **Your baby is home from hospital** and your doctor is happy for them to have visitors
+* **Your baby is well** on the day: feeding, breathing and settling normally
+* **The photographer adapts the session** to a preemie: shorter, warmer, simpler and with extra hygiene
+
+If your baby is unwell or has a temperature, we simply move the session. There is no rush that is worth your baby's comfort.
+
+## When can we schedule it? Use corrected age
+
+For premature babies we plan by **corrected age**, which counts from your original due date rather than the birth date. Doctors use corrected age to follow a preemie's development, and it is also the best guide for photos.
+
+For many premature babies, a good time for newborn photos is:
+
+* When your baby is **home, feeding well and steadily gaining weight**
+* Often **around the original due date, or within the first few weeks after it**
+
+At this stage many preemies still sleep deeply and curl up comfortably, much like a full-term baby in the first two weeks. If your baby comes home later, awake and alert photos with parents are just as beautiful.
+
+Book whenever you feel ready, even from the NICU. Send us your baby's birth date and original due date on WhatsApp, and we keep your session flexible until your doctor gives the go-ahead.
+
+## What we do differently for preemies
+
+**Hygiene first.** Premature babies can be more vulnerable to infections. Our photographer arrives healthy, washes and sanitises hands before touching your baby, and uses only **freshly washed wraps and blankets**. We ask that nobody who is unwell joins the session.
+
+**A home session.** We usually recommend photographing at **home**, so your baby avoids car journeys and public places. Our team brings lighting, wraps and props anywhere in Dubai, Sharjah and the UAE. Read more about [at-home newborn photography](/blog/at-home-newborn-photography-dubai).
+
+**Warm, not hot.** Preemies find it harder to keep warm. We keep the room comfortably warm and wrap your baby, while checking they never get too hot.
+
+**Shorter, calmer sessions.** We follow your baby's feeding schedule and keep the session shorter, with plenty of pauses. Your baby leads; we follow.
+
+**Only gentle, supported poses.** For premature babies we use simple, comfortable poses only:
+
+* Wrapped and lying on the back on a soft, safe surface
+* Swaddled in a basket or bowl, with a hand always close
+* Held in mum's or dad's arms, skin to skin or wrapped
+* Close-ups of tiny hands, feet and lashes
+
+We do not use complex or hanging poses for preemies. Some creative images you see online are made by safely combining two photos, so the baby is always supported. Our [newborn photography safety guide](/blog/newborn-photography-safety-guide-uae) explains how we handle every baby.
+
+![Parent holding a newborn close, forehead to forehead, photographed by BreathART in Dubai](/assets/services/newborn/newborn-and-maternity/fam-forehead-touch-baby-in-arms.webp)
+
+## Telling your baby's story
+
+Your baby's early arrival is part of who they are. If you would like to, bring a few NICU keepsakes to the session:
+
+* The **first tiny nappy** or a small knitted hat
+* The **NICU name card** or incubator card
+* The **hospital bracelet**
+* A photo or scan from the hospital
+
+If your baby still has a feeding tube or monitor, we can include it gently as part of their story or frame the photos around it, whichever feels right to you.
+
+## A checklist before you book
+
+* Ask your baby's doctor if they are happy for your baby to have a photoshoot and visitors
+* Share your baby's **birth date and original due date** with us
+* Choose a **home session** if possible
+* Plan the session for after a feed, at your baby's best time of day
+* Keep the session small: parents, and siblings only if they are well
+
+## Book with care
+
+At BreathART Photography Studio we photograph [newborn photography in Dubai](/newborn-photography-dubai) at home or in our Al Qusais studio, across Dubai, Sharjah and the UAE, with trained newborn photographers and a lady photographer on request. Packages start from **AED 499**. WhatsApp us at **+971 52 640 0679** with your baby's birth date and due date, and we will plan a gentle session around your little one.`,
+  },
+  {
     slug: 'newborn-photoshoot-after-c-section-dubai',
     title: 'Newborn Photoshoot After a C-Section in Dubai: A Gentle Guide for Mums',
     metaTitle: 'Newborn Photoshoot After C-Section Dubai | Gentle Guide for Mums',
