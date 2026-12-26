@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
+    // Vercel's free image-optimisation quota is used up, so new images returned 402.
+    // Serve the (already compressed) files directly instead.
+    unoptimized: true,
     formats: ['image/avif', 'image/webp'],
     qualities: [25, 50, 75, 90, 100],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
