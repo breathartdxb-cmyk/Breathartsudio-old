@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 
 const defaultImages = [
-  '/assets/hero/photo.png',
+  '/assets/hero/photo.webp',
   '/assets/hero/2_optimized.webp',
   '/assets/hero/3_optimized.webp',
   '/assets/hero/4_optimized.webp'
