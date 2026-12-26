@@ -3,6 +3,83 @@
 
 export const newBlogs = [
   {
+    slug: 'newborn-photoshoot-after-c-section-dubai',
+    title: 'Newborn Photoshoot After a C-Section in Dubai: A Gentle Guide for Mums',
+    metaTitle: 'Newborn Photoshoot After C-Section Dubai | Gentle Guide for Mums',
+    metaDescription: 'Had a C-section? How to plan a comfortable newborn photoshoot in Dubai: best timing, home or studio, what to wear and how we keep mum and baby comfortable.',
+    category: 'Newborn',
+    date: 'December 26, 2026',
+    image: '/assets/services/newborn/newborn-and-maternity/nbg-mum-white-dress-cuddle.webp',
+    faqs: [
+      {
+        q: 'Can I have a newborn photoshoot after a C-section?',
+        a: 'Yes. We plan the session around your recovery: you can stay seated or lying down, we do the lifting and posing, and you only join the family photos when you feel ready. Always follow your doctor\'s advice about your recovery.',
+      },
+      {
+        q: 'When should I book a newborn shoot after a C-section?',
+        a: 'The ideal time for newborn photos is still the first 5 to 14 days. Most mums choose a day towards the end of the second week, when they feel a little more comfortable. If you need more time, older babies still make beautiful photos.',
+      },
+      {
+        q: 'Is a home session better after a C-section?',
+        a: 'For many mums, yes. A home session means no car seat, no driving and no stairs: our team brings lighting, wraps and props to your home anywhere in Dubai, Sharjah and the UAE. A travel charge may apply depending on your location.',
+      },
+      {
+        q: 'Do I have to be in the photos?',
+        a: 'No. Mum photos are completely optional. Many mums choose a few gentle, seated portraits with the baby, which take only a few minutes. A lady photographer is available on request.',
+      },
+      {
+        q: 'How long does the session take?',
+        a: 'Our Basic package is a 1 to 2 hour session; longer packages take 2 to 4 hours. You can rest, feed and take breaks whenever you need to.',
+      },
+    ],
+    content: `A C-section is major surgery, and the first weeks with your baby already come with enough to think about. Many mums who give birth by caesarean in Dubai assume a **newborn photoshoot** is out of the question. It is not. With a little planning, a newborn session can be one of the calmest, easiest parts of those early weeks. This guide explains how we plan sessions around your recovery.
+
+![Mum in a white dress gently cuddling her newborn during a BreathART session in Dubai](/assets/services/newborn/newborn-and-maternity/nbg-mum-white-dress-cuddle.webp)
+
+## Timing: still the first two weeks
+
+The best newborn photos are taken in the first **5 to 14 days**, when babies sleep deeply and curl up naturally. After a C-section, most mums choose a day towards the end of the second week, once they are home and feel a little more settled. Book while you are pregnant, share your due date (or your planned C-section date), and we confirm the exact day once your baby arrives.
+
+If you need more time, that is completely fine. Babies photographed at three or four weeks still make beautiful photos, with more awake expressions.
+
+*Always follow your doctor's advice about your recovery and when you are ready for visitors and outings.*
+
+## Home or studio?
+
+* **Home session:** for many C-section mums this is the easiest choice. There is no car seat, no driving, no stairs and no packing. Our team brings lighting, wraps, outfits and props to your home anywhere in Dubai, Sharjah and the UAE. Read more about [at-home newborn photography in Dubai](/blog/at-home-newborn-photography-dubai).
+* **Studio session:** our studio in Al Qusais, Dubai, is kept warm and calm, with everything ready when you arrive. If someone can drive you and you feel up to it, many mums enjoy the short outing.
+
+## How we keep mum comfortable
+
+* **You stay seated or lying down.** Our photographers do all the lifting, settling and posing of the baby.
+* **No bending or carrying.** Your partner or our team passes the baby to you for any photos you want to be in.
+* **Breaks whenever you need them,** for feeding, rest or medication.
+* **Gentle mum portraits only.** Seated or reclining poses that do not put pressure on your tummy.
+* **A lady photographer on request,** which many mums prefer for home sessions.
+
+![Newborn baby resting safely in a parent's hands during a BreathART newborn shoot](/assets/services/newborn/newborn-and-maternity/nbg-baby-resting-on-dads-hand.webp)
+
+## What to wear after a C-section
+
+Comfort comes first. Choose soft, loose clothing that does not press on your scar:
+
+* A **flowing dress** or a **loose top with soft trousers**, in cream, white, beige or soft pastels
+* Nothing with a tight waistband
+* Front-opening tops make feeding during the session easier
+
+## Let dad and siblings take the lead
+
+Partners can take a bigger role in the photos: dad holding the baby, skin-to-skin photos, or tiny hands resting in his palm. Many families love these photos most. Mum can join for a few quiet portraits at the end, or not at all.
+
+## What to prepare
+
+Keep it simple. Have milk or formula ready, nappies and wipes, and anything meaningful you want in the photos, like a name sign or the hospital bracelet. Our [newborn photoshoot checklist](/blog/newborn-photoshoot-checklist-dubai) covers the rest, and our [newborn photography safety guide](/blog/newborn-photography-safety-guide-uae) explains how we handle your baby.
+
+## Book your session
+
+At BreathART Photography Studio we photograph [newborn photography in Dubai](/newborn-photography-dubai) at our Al Qusais studio or at home across Dubai, Sharjah and the UAE. Packages start from **AED 499**, and you can pay with Tabby or Tamara. Send us your due date on WhatsApp at **+971 52 640 0679** and we will plan a session that fits your recovery.`,
+  },
+  {
     slug: 'gift-for-new-parents-dubai',
     title: 'Best Gift for New Parents in Dubai: Why a Newborn Photoshoot Beats Another Baby Outfit',
     metaTitle: 'Best Gift for New Parents Dubai | Newborn Photoshoot Gift',
