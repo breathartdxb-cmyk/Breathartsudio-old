@@ -85,7 +85,7 @@ const features = [
       'Lady photographer on request',
       'Maternity, cake smash & family shoots',
     ],
-    main: { src: `${NB}1photo.jpeg`, alt: 'Newborn in a Ramadan-themed Emirati setup' },
+    main: { src: `${NB}1photo.webp`, alt: 'Newborn in a Ramadan-themed Emirati setup' },
     side: [
       { src: `${NB}th-sunflower-bouquet.webp`, alt: 'Newborn in a sunflower bouquet setup' },
       { src: '/assets/gallery/family/IMG_9601.webp', alt: 'Family portrait with a baby' },
