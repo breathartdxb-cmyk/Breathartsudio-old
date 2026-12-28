@@ -4,8 +4,8 @@ import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 
 // Newborn page: photo-strip hero + Christmas & New Year offer + gentle snow.
-// To switch the festive parts off after the season, set SEASON_ON to false.
-export const SEASON_ON = true;
+// To switch the festive parts on or off, change SEASON_ON in components/season.js.
+export { SEASON_ON } from './season';
 
 const CSS = `
 .nbx-bar{position:relative;display:block;background:linear-gradient(90deg,#6e1a1a,#a3302a 50%,#6e1a1a);color:#fff;text-align:center;padding:12px 56px;font-size:15px;letter-spacing:.02em;line-height:1.5;text-decoration:none;overflow:hidden}
