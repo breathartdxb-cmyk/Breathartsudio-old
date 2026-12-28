@@ -173,8 +173,8 @@ export default function Footer() {
               <li><Link href="/newborn-photography-dubai">Newborn Photography</Link></li>
               <li><Link href="/services/family-couple">Maternity, Cake Smash &amp; Family</Link></li>
               <li><Link href="/services/wedding">Wedding Photography</Link></li>
-              <li><Link href="/services/corporate">Corporate &amp; Events</Link></li>
-              <li><Link href="/services/events">Events &amp; Printing</Link></li>
+              <li><Link href="/services/corporate">Corporate Photography &amp; Headshots</Link></li>
+              <li><Link href="/services/events">Event Photography</Link></li>
               <li><Link href="/services/videography">Videography</Link></li>
             </ul>
           </div>
