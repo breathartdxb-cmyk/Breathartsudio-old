@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from './home.module.css';
-import { SEASON_ON, SeasonalStyles, XmasBar, Snow } from '@/components/NewbornSeasonal';
+import { SeasonalStyles, XmasBar, Snow } from '@/components/NewbornSeasonal';
+import { SEASON_ON } from '@/components/season';
 import { HomeExtrasStyles, TrustChips, GoogleRateBadge, GoogleG, HomeFilms, FaqCollapse } from '@/components/HomeExtras';
 import WorkGallery from './components/WorkGallery';
 
