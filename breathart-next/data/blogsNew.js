@@ -468,7 +468,7 @@ A short highlight film and two or three vertical reels keep the energy of the ni
 
 ## Plan your event coverage
 
-See our [corporate and event photography](/services/corporate) page for recent work, and our guides to [conference and exhibition photography](/blog/conference-exhibition-photography-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Send your date, venue and expected guest numbers on WhatsApp to **+971 52 640 0679** for a clear, fixed quote.`,
+See our [event photographer in Dubai](/services/events) page for recent work, book [corporate headshots in Dubai](/services/corporate) for your speakers and team, and read our guides to [conference and exhibition photography](/blog/conference-exhibition-photography-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Send your date, venue and expected guest numbers on WhatsApp to **+971 52 640 0679** for a clear, fixed quote.`,
   },
   {
     slug: 'newborn-photoshoot-with-parents-dubai',
@@ -832,7 +832,7 @@ Agree delivery before the event:
 
 ## Plan your coverage
 
-See our [corporate and event photography](/services/corporate) page for recent work, and our guides to [event photography in Dubai](/blog/event-photography-services-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Send your date, venue and expected guest numbers on WhatsApp to **+971 52 640 0679** for a clear, fixed quote.`,
+See our [event photographer in Dubai](/services/events) page for recent work, [corporate photography in Dubai](/services/corporate) for headshots and team photos, and our guides to [event photography in Dubai](/blog/event-photography-services-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Send your date, venue and expected guest numbers on WhatsApp to **+971 52 640 0679** for a clear, fixed quote.`,
   },
   {
     slug: 'surprise-proposal-photographer-dubai',
@@ -1292,9 +1292,17 @@ Message BreathART on WhatsApp at +971 52 640 0679, or see our [newborn photograp
     metaTitle: 'Maternity Photoshoot Dubai | From AED 499 | BreathART',
     metaDescription: 'Maternity photoshoot in Dubai: when to book, what to wear, studio vs outdoor, and packages from AED 499. Al Qusais studio, sessions across the UAE.',
     category: 'Maternity',
-    date: 'October 26, 2026',
-    image: '/assets/services/newborn/newborn-and-maternity/pregnant-woman-with-protea-flowers-concept-style-pregnancy.jpg',
+    date: 'December 28, 2026',
+    image: '/assets/gallery/family/maternity-couple-burj-khalifa-skyline.webp',
     faqs: [
+      {
+        q: 'Do you provide maternity gowns?',
+        a: 'Yes. A selection of maternity gowns is available for studio and outdoor sessions, and we help you choose colours that suit your theme and location. You are also welcome to bring your own outfits.',
+      },
+      {
+        q: 'Can my husband and children join the maternity shoot?',
+        a: 'Yes, partners and children are very welcome. Some of the most loved maternity photos include a partner\'s hands around the bump or an older sibling kissing the belly.',
+      },
       {
         q: 'When is the best time for a maternity photoshoot?',
         a: 'Most mothers book their maternity photoshoot between 28 and 34 weeks of pregnancy. The bump is clearly visible, and most women still feel comfortable enough to stand, sit and move for a relaxed session.',
@@ -1334,11 +1342,17 @@ If you are expecting twins, or your doctor has advised rest, we recommend shooti
 
 Both are lovely — it depends on the look you want.
 
+![Maternity couple photoshoot with the Burj Khalifa skyline in Dubai, by BreathART](/assets/gallery/family/maternity-couple-burj-khalifa-skyline.webp)
+
 ### Studio maternity photography
 
 Our studio in **Al Qusais, Dubai** gives you full control: soft, flattering light, air-conditioning, privacy, and styled themed setups. Studio sessions are perfect in the summer months and for elegant, fine-art portraits with flowing gowns.
 
 ### Outdoor maternity photography
+
+
+
+![Outdoor maternity shoot on the Dubai waterfront, partner kissing the bump](/assets/gallery/family/maternity-couple-waterfront-belly-kiss.webp)
 
 Dubai has stunning backdrops — beaches, desert dunes, parks and the city skyline. Outdoor sessions work best from **October to April**, either early in the morning or at **golden hour** before sunset, when the light is warm and soft. All BreathART maternity packages include **indoor or outdoor session options**.
 
@@ -1356,9 +1370,15 @@ Prefer to stay close to home? Our team can come to you anywhere in the UAE. Read
 
 Not sure what to wear? Message us before your shoot and we will share outfit ideas for your chosen theme.
 
+![Mum-to-be in a pink maternity gown under a white arch in Dubai](/assets/gallery/family/maternity-pink-gown-white-arch.webp)
+
 ## Include your partner and children
 
 Some of the most emotional maternity portraits include the whole family — a partner's hands around the bump, or an older sibling kissing the belly. Siblings are welcome; we keep the session relaxed and playful so little ones stay happy.
+
+![Expecting couple hugging with their baby scan during a BreathART maternity shoot](/assets/gallery/family/maternity-couple-sonogram-hug.webp)
+
+See more real sessions in our [maternity photography gallery](/services/family-couple#maternity).
 
 ## Maternity photoshoot packages and prices in Dubai
 
@@ -2171,7 +2191,7 @@ We send a clear written quote with everything listed, so you can compare like wi
 * Clear written quotes for every event
 * Rated **4.9 on Google**
 
-Planning an event in Dubai too? Read our [event photography services in Dubai](/blog/event-photography-services-dubai) guide, see [corporate photography](/services/corporate) for headshots and team photos, or visit our [events page](/services/events). For family occasions in the capital, see our [newborn photographer in Abu Dhabi](/blog/newborn-photographer-abu-dhabi) guide.
+Planning an event in Dubai too? Read our [event photography services in Dubai](/blog/event-photography-services-dubai) guide, see [corporate photography in Dubai](/services/corporate) for headshots and team photos, or visit our [events page](/services/events). For family occasions in the capital, see our [newborn photographer in Abu Dhabi](/blog/newborn-photographer-abu-dhabi) guide.
 
 Send your **date, venue and hours** on WhatsApp at **+971 52 640 0679** for a quote for your Abu Dhabi event.`,
   },
@@ -2244,6 +2264,6 @@ The days around **2 December** are among the busiest of the year for photographe
 * Clear written quotes
 * Rated **4.9 on Google**
 
-See our [events page](/services/events), [corporate photography](/services/corporate) and the guides to [event photography in Dubai](/blog/event-photography-services-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Message us on WhatsApp at **+971 52 640 0679** to book your National Day coverage.`,
+See our [events page](/services/events), [corporate photography in Dubai](/services/corporate) and the guides to [event photography in Dubai](/blog/event-photography-services-dubai) and [event photography in Abu Dhabi](/blog/event-photography-abu-dhabi). Message us on WhatsApp at **+971 52 640 0679** to book your National Day coverage.`,
   },
 ];

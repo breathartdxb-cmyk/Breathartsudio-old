@@ -191,7 +191,7 @@ From the iconic Burj Khalifa skyline to the quiet beauty of the desert dunes, Du
     date: 'July 2, 2026',
     content: `Dubai's calendar is packed year-round with product launches, gala dinners, milestone birthdays, and private celebrations — and capturing these moments properly takes more than just a good camera. Whether you're hosting a corporate conference at a five-star hotel or a child's birthday party at home, professional **event photography in Dubai** ensures every detail, expression, and highlight is preserved beautifully.
 
-For packages and real event work, see our [event photography in Dubai](/services/events) page, or [corporate event photography](/services/corporate) for conferences and launches.
+For packages and real event work, see our [event photography in Dubai](/services/events) page, or [corporate photography in Dubai](/services/corporate) for executive headshots and team photos.
 
 At **BreathArt Photography**, we specialize in covering every type of event across Dubai and the UAE — from boardrooms to ballrooms. Here's everything you need to know about choosing the right **event photographer in Dubai** for your next occasion.
 
@@ -215,7 +215,7 @@ Dubai is one of the world's busiest business hubs, and **corporate event photogr
 * Award ceremonies and gala dinners
 * Networking events and brand activations
 * Office parties, team celebrations, and CSR events
-* Executive headshots and team photos on the sidelines of events
+* [Corporate headshots](/services/corporate) and team photos on the sidelines of events
 
 **Why it matters:** High-quality corporate event photos are used across LinkedIn, press releases, annual reports, and marketing decks. A professional **corporate event photographer in Dubai** understands lighting setups in hotel ballrooms and conference centers, as well as the importance of capturing key moments like keynote speeches, ribbon-cuttings, and VIP arrivals.
 
