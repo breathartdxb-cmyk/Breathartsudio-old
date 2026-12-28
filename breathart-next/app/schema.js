@@ -124,7 +124,7 @@ export function WebSiteSchema() {
 export function LocalBusinessSchema() {
   const schema = {
     '@context': 'https://schema.org',
-    '@type': 'PhotographyBusiness',
+    '@type': ['LocalBusiness', 'PhotographyBusiness'],
     name: SITE_NAME,
     url: SITE_URL,
     logo: LOGO_URL,
