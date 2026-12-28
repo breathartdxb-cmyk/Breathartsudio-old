@@ -1,13 +1,13 @@
 import { BreadcrumbSchema, WebPageSchema } from '../schema';
 
 export const metadata = {
-  title: { absolute: 'BreathART Photography | Newborn & Family, Dubai & Abu Dhabi' },
+  title: { absolute: 'Photography Studio Dubai | Newborn, Wedding & Corporate | BreathART' },
   description: 'Photography studio in Al Qusais, Dubai: newborn, maternity, family, wedding and corporate shoots, with home sessions across the UAE. Rated 4.9 on Google.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'BreathART Photography | Newborn & Family, Dubai & Abu Dhabi',
+    title: 'Photography Studio Dubai | Newborn, Wedding & Corporate | BreathART',
     description: 'Photography studio in Al Qusais, Dubai: newborn, maternity, family, wedding and corporate shoots, with home sessions across the UAE. Rated 4.9 on Google.',
     url: 'https://www.breathartstudio.com/',
     images: [
