@@ -509,6 +509,43 @@ export const pages = {
       cta: 'Get an event quote',
       more: { href: '/services/corporate', label: 'See corporate photography & headshots' },
     },
+    guide2: {
+      id: 'event-calendar',
+      eyebrow: 'Event photographer Dubai',
+      title: 'The Dubai event calendar: when to book your photographer',
+      lead: 'Dubai’s busiest event months fill up fast. Book early for these seasons so you get the photo and video team you want.',
+      blocks: [
+        {
+          title: 'October to December',
+          items: [
+            'Exhibition and conference season at venues across Dubai and Abu Dhabi',
+            'Product launches and brand activations as the weather cools',
+            'UAE National Day celebrations in early December',
+            'Year-end parties, award nights and gala dinners',
+          ],
+        },
+        {
+          title: 'January to April',
+          items: [
+            'Outdoor events, family days and team-building while it is still cool',
+            'Ramadan iftar and suhoor gatherings for companies and families',
+            'Eid celebrations and community events',
+            'Kids’ birthdays and baby showers in parks and gardens',
+          ],
+        },
+        {
+          title: 'Booking tips',
+          items: [
+            'Book 3–4 weeks ahead for busy months, earlier for large conferences',
+            'Share the run-of-show, VIPs and key moments before the day',
+            'Decide early if you want video, reels or same-week social previews',
+            'Tell us about venue access, parking and badge requirements',
+          ],
+        },
+      ],
+      cta: 'Check our availability',
+      more: { label: 'Event photography in Abu Dhabi', href: '/blog/event-photography-abu-dhabi' },
+    },
     priceTitle: 'Event packages from AED 1,299',
     priceText: '4–5 hours of coverage with edited photos, highlight video and social reel. Larger events, conferences and multi-day coverage are quoted on request.',
     faqs: [
@@ -518,6 +555,8 @@ export const pages = {
       { q: 'Do you provide video as well?', a: 'Yes — highlight videos and social reels are included in our event packages, and full event films are available.' },
       { q: 'Can we get photos quickly for social media?', a: 'Yes. Tell us when you book and we will prioritise a small set of edited previews, so you can post while the event is still fresh.' },
       { q: 'Can you print photos at the event?', a: 'Yes, ask us about photo printing and framing options for your event.' },
+      { q: 'How far in advance should we book an event photographer in Dubai?', a: 'For most events, 2–4 weeks ahead is enough. For the busy October to December season, conferences and award nights, book as early as possible to secure your date and team.' },
+      { q: 'Do you cover Ramadan iftars and Eid events?', a: 'Yes. We photograph corporate and family iftar and suhoor gatherings, Eid celebrations and community events across Dubai and the UAE.' },
       { q: 'Do you cover events outside Dubai?', a: 'Yes, we cover events across the UAE, including Abu Dhabi, Sharjah and Ajman.' },
       { q: 'How soon will we receive the full gallery?', a: 'We agree a delivery date before the event and deliver on time.' },
     ],
