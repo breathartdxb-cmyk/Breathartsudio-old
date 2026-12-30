@@ -380,6 +380,38 @@ export default function ServiceLanding({ data }) {
         </section>
       )}
 
+      {d.guide2 && (
+        <section id={d.guide2.id} className={home.section}>
+          <div className={home.sectionHead}>
+            <p className={home.eyebrow}>{d.guide2.eyebrow}</p>
+            <h2 className={home.h2}>{d.guide2.title}</h2>
+            {d.guide2.lead && <p className={home.lead}>{d.guide2.lead}</p>}
+          </div>
+          <div className={`${s.offerGrid} ${s.guideGrid}`}>
+            {d.guide2.blocks.map((b) => (
+              <div key={b.title} className={s.offer}>
+                <h3>{b.title}</h3>
+                <ul className={s.guideList}>
+                  {b.items.map((it) => (
+                    <li key={it}>{it}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className={home.ctaRow} style={{ justifyContent: 'center', marginTop: '2rem' }}>
+            <a href={wa(msg)} target="_blank" rel="noopener noreferrer" className={home.btnGold}>
+              {d.guide2.cta || 'Get a quote'}
+            </a>
+            {d.guide2.more && (
+              <Link href={d.guide2.more.href} className={home.linkDark}>
+                {d.guide2.more.label} →
+              </Link>
+            )}
+          </div>
+        </section>
+      )}
+
       {d.giftCards && <GiftCards cards={d.giftCards} />}
 
       {/* Feature */}
