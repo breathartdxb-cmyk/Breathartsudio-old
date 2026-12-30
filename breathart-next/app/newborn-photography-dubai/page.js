@@ -122,6 +122,10 @@ const heroPhotos = [
 ];
 
 const nbGallery = [
+  { src: `${IMG}nbg-smiling-newborn-sleepy-hat.webp`, alt: "Smiling sleeping newborn resting chin on hands in a cream sleepy hat, BreathART newborn studio Dubai", pos: 'center 45%' },
+  { src: `${IMG}nbg-parents-forehead-newborn-white.webp`, alt: "Parents in white touching foreheads while holding their newborn, studio newborn photoshoot in Dubai", pos: '55% center' },
+  { src: `${IMG}nbg-hands-holding-newborn-headband.webp`, alt: "Mum and dad's hands holding their swaddled newborn girl with a cream headband", pos: '45% center' },
+  { src: `${IMG}nbg-mum-newborn-pink-teddy-bonnet.webp`, alt: "Mum in a pink dress cuddling her sleeping newborn in a pink teddy bonnet", pos: 'center 40%' },
   { src: `${IMG}nbg-awake-baby-muslin-wrap.webp`, alt: "Wide-eyed newborn lying on a cream backdrop under a muslin wrap", pos: 'center' },
   { src: `${IMG}nbg-mum-white-dress-cuddle.webp`, alt: "Mum in a white lace dress cuddling her sleeping newborn", pos: 'center 30%' },
   { src: `${IMG}nbg-froggy-pose-cream-hat.webp`, alt: "Newborn resting chin on hands in a cream knitted hat", pos: 'center 40%' },
