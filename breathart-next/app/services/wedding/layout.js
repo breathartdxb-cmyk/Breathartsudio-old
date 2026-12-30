@@ -1,14 +1,14 @@
 import { BreadcrumbSchema, WebPageSchema, ServiceSchema } from '../../schema';
 
 export const metadata = {
-  title: 'Pre-Wedding & Wedding Photographer Dubai | Couple Shoots | BreathART',
-  description: 'Pre-wedding and couple photoshoots in Dubai from AED 499: desert, Downtown and Old Dubai locations. Plus nikah, engagement and wedding photography and films.',
+  title: 'Wedding Photographer Dubai | Pre-Wedding & Couple Shoots | BreathART',
+  description: 'Wedding photographer in Dubai for nikah, Indian and Kerala weddings, mehndi and receptions, with photo and video from one team. Pre-wedding and couple shoots from AED 499.',
   alternates: {
     canonical: '/services/wedding',
   },
   openGraph: {
-    title: 'Pre-Wedding & Wedding Photographer Dubai | Couple Shoots | BreathART',
-    description: 'Pre-wedding and couple photoshoots in Dubai from AED 499: desert, Downtown and Old Dubai locations. Plus nikah, engagement and wedding photography and films.',
+    title: 'Wedding Photographer Dubai | Pre-Wedding & Couple Shoots | BreathART',
+    description: 'Wedding photographer in Dubai for nikah, Indian and Kerala weddings, mehndi and receptions, with photo and video from one team. Pre-wedding and couple shoots from AED 499.',
     url: 'https://www.breathartstudio.com/services/wedding',
     images: [
       {
@@ -20,8 +20,8 @@ export const metadata = {
     ],
   },
   twitter: {
-    title: 'Pre-Wedding & Wedding Photographer Dubai | Couple Shoots | BreathART',
-    description: 'Pre-wedding and couple photoshoots in Dubai from AED 499: desert, Downtown and Old Dubai locations. Plus nikah, engagement and wedding photography and films.',
+    title: 'Wedding Photographer Dubai | Pre-Wedding & Couple Shoots | BreathART',
+    description: 'Wedding photographer in Dubai for nikah, Indian and Kerala weddings, mehndi and receptions, with photo and video from one team. Pre-wedding and couple shoots from AED 499.',
     images: ['/assets/gallery/wedding/breathart-pre-wedding-dubai-cover.webp'],
   },
 };
@@ -44,7 +44,7 @@ export default function WeddingLayout({ children }) {
         ]}
       />
       <WebPageSchema
-        name="Pre-Wedding & Wedding Photography Dubai"
+        name="Wedding Photographer Dubai | Pre-Wedding & Couple Shoots"
         description="Explore BreathArt's fine-art wedding and pre-wedding photography in Dubai."
         url="/services/wedding"
       />
