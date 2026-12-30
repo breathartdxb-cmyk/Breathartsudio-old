@@ -5,11 +5,11 @@ const baseUrl = 'https://www.breathartstudio.com';
 // lastmod = the date each page's content last really changed.
 // When you change a page, update its date here so Google trusts these dates.
 const pages = [
-  { path: '', lastmod: '2026-11-24', freq: 'weekly', priority: 1.0 },
+  { path: '', lastmod: '2026-12-28', freq: 'weekly', priority: 1.0 },
   { path: '/newborn-photography-dubai', lastmod: '2026-12-22', freq: 'weekly', priority: 0.9 },
   { path: '/services', lastmod: '2026-11-19', freq: 'monthly', priority: 0.8 },
   { path: '/services/family-couple', lastmod: '2026-12-16', freq: 'monthly', priority: 0.8 },
-  { path: '/services/wedding', lastmod: '2026-12-14', freq: 'monthly', priority: 0.8 },
+  { path: '/services/wedding', lastmod: '2026-12-30', freq: 'monthly', priority: 0.8 },
   { path: '/services/photography', lastmod: '2026-12-09', freq: 'monthly', priority: 0.7 },
   { path: '/services/videography', lastmod: '2026-12-24', freq: 'monthly', priority: 0.7 },
   { path: '/services/corporate', lastmod: '2026-12-24', freq: 'monthly', priority: 0.7 },
