@@ -3,6 +3,109 @@
 
 export const newBlogs = [
   {
+    slug: 'couple-photoshoot-dubai',
+    title: 'Couple Photoshoot in Dubai: Anniversary, Honeymoon and "Just Us" Ideas',
+    metaTitle: 'Couple Photoshoot Dubai | Anniversary & Honeymoon Ideas | BreathART',
+    metaDescription: 'Planning a couple photoshoot in Dubai? Ideas for anniversaries, honeymoons, birthdays and picnic shoots, the best locations, what to wear and packages from AED 499.',
+    category: 'Wedding',
+    date: 'December 30, 2026',
+    image: '/assets/gallery/wedding/breathart-couple-picnic-shoot-guitar.webp',
+    faqs: [
+      {
+        q: 'How much does a couple photoshoot cost in Dubai?',
+        a: 'BreathART couple packages start from AED 499 for a 1.5 hour shoot at 1 location with 20 edited photos and unlimited raw photos. Classic is AED 699 with a 3 hour shoot, 30 edited photos and a reel video, and Premium is AED 1,299 with a 4–5 hour shoot, 2 locations, 35–40 edited photos, a reel video and a digital album. Travel expenses are not included.',
+      },
+      {
+        q: 'Do we need to be engaged or married for a couple shoot?',
+        a: 'No. Couple shoots are for any couple: anniversaries, honeymoons, birthdays, a new home, a farewell before moving away, or simply photos of the two of you together.',
+      },
+      {
+        q: 'What should we wear for a couple photoshoot in Dubai?',
+        a: 'Choose two or three coordinated colours rather than identical outfits, avoid big logos and pick comfortable shoes for walking. All BreathART couple packages include a free long gown if needed, in blue or black, one size.',
+      },
+      {
+        q: 'What is the best time for a couple photoshoot in Dubai?',
+        a: 'October to April is the most comfortable season. The hour before sunset gives soft golden light, and early morning gives empty streets and beaches.',
+      },
+    ],
+    content: `Not every couple shoot is about a wedding. Some of the most relaxed and natural photos we take are of couples who just want **beautiful photos of the two of them** — for an anniversary, a honeymoon, a birthday or simply because the last good photo together was years ago. This guide from **BreathART Photography Studio** in Al Qusais, Dubai, covers ideas, locations, outfits and prices for a **couple photoshoot in Dubai**.
+
+![Couple picnic photoshoot under a tree with a guitar and fruit basket, by BreathART in Dubai](/assets/gallery/wedding/breathart-couple-picnic-shoot-guitar.webp)
+
+## Reasons couples book a photoshoot
+
+* **Anniversary:** the first, the fifth or the twenty-fifth. A shoot is a gift you both keep.
+* **Honeymoon or holiday in Dubai:** the skyline, the beach and the desert in one session.
+* **Birthday surprise:** book it secretly and tell your partner on the day.
+* **New chapter:** a new home, a new baby on the way or a move to another country.
+* **"Just us":** no occasion needed. Most couples have hundreds of photos of each other and almost none together.
+
+## Couple photoshoot ideas that work in Dubai
+
+**Picnic shoot.** A blanket, a basket of fruit and flowers, maybe a guitar. Picnic shoots feel relaxed because you have something to do with your hands, and the photos look warm and personal.
+
+**Skyline walk.** Downtown Dubai and the Burj Khalifa give the classic Dubai postcard. Walking, laughing and twirling photos look more natural than stiff posing.
+
+![Joyful couple with arms wide open under the dandelion sculptures near the Burj Khalifa](/assets/gallery/wedding/breathart-couple-shoot-burj-khalifa-dandelions-joy.webp)
+
+**Heritage and old Dubai.** Al Fahidi, Al Seef and the Dubai Creek give arches, carved doors and warm colours — perfect for elegant outfits and black-and-white portraits.
+
+![Couple under the heritage arches in Old Dubai](/assets/gallery/wedding/breathart-couple-shoot-old-dubai-arches.webp)
+
+**Beach at sunrise.** Bare feet, soft light and an empty shoreline. Early morning is calm, cool and crowd-free.
+
+**Bring your pet.** Some of our favourite couple sessions include the family dog. It brings out real smiles straight away.
+
+![Couple walking their pug along the waterfront in Dubai](/assets/gallery/wedding/breathart-couple-shoot-waterfront-pug.webp)
+
+**Something playful.** A lift, a dance step or a run towards each other. Fun moments make the photos you actually print.
+
+## Best locations for a couple photoshoot in Dubai
+
+* **Downtown Dubai and the Burj Khalifa** — the skyline, the boulevard and the fountain promenade
+* **Museum of the Future** — futuristic curves, palms and Arabic calligraphy
+* **Old Dubai, Al Fahidi and Al Seef** — heritage lanes, arches and the creek
+* **Beaches and the waterfront** — relaxed, natural light
+* **Parks and gardens** — great for picnic shoots
+* **Our studio in Al Qusais** — private and weather-proof
+
+Some locations need a permit; we advise you when you book. See more location ideas in our [top wedding photography locations in Dubai](/blog/top-wedding-photography-locations-dubai-uae) guide.
+
+## What to wear
+
+* Pick **two or three colours that go together** rather than identical outfits.
+* Avoid big logos and busy patterns.
+* Flowing dresses look beautiful in the wind and when you twirl.
+* Bring comfortable shoes for walking between spots.
+* All our couple packages include a **free long gown** if you need one (blue or black, one size).
+
+## How to feel relaxed in front of the camera
+
+Most couples tell us they are "not photogenic". You don't need to be. We guide every pose, give you small things to do — walk, whisper, laugh at a private joke — and photograph the moments in between. Within ten minutes most couples forget the camera is there.
+
+![Couple sharing a close moment under the trees at golden hour](/assets/gallery/wedding/breathart-couple-shoot-golden-hour-trees.webp)
+
+## When to shoot
+
+* **October to April** is the most comfortable season in Dubai.
+* **The hour before sunset** gives the softest, warmest light.
+* **Early morning** means empty streets and beaches.
+
+## Couple photoshoot packages
+
+* **Essential — AED 499:** 1.5 hours, 1 location, 20 edited photos, unlimited raw photos
+* **Classic — AED 699:** 3 hours, 30 edited photos, 1 reel video, unlimited raw photos
+* **Premium — AED 1,299:** 4–5 hours, 2 locations, 35–40 edited photos, 1 reel video, unlimited raw photos, 1 digital album
+
+Travel expenses are not included. Pay by card or cash, or split with **Tabby or Tamara**. A lady photographer is available on request.
+
+## Book your couple shoot
+
+See our couple and pre-wedding work on the [couple and wedding photography page](/services/wedding), read the [pre-wedding photoshoot guide](/blog/pre-wedding-photoshoot-dubai) or get [pose ideas for couples](/blog/pre-wedding-photoshoot-poses-ideas-dubai). Planning a proposal? Read our [surprise proposal photography guide](/blog/surprise-proposal-photographer-dubai).
+
+Message us on WhatsApp at **+971 52 640 0679** with your date and the kind of shoot you have in mind. BreathART is rated **4.9 on Google**.`,
+  },
+  {
     slug: 'premature-baby-newborn-photoshoot-dubai',
     title: 'Newborn Photoshoot for a Premature Baby in Dubai: Is It Safe, When to Book and What to Expect',
     metaTitle: 'Premature Baby Newborn Photoshoot Dubai | Is It Safe & When?',
