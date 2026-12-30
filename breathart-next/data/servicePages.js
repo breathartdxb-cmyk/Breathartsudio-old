@@ -16,8 +16,8 @@ export const pages = {
     label: 'Wedding & Pre-Wedding Photography',
     schemaName: 'Wedding, Pre-Wedding & Couple Photography',
     eyebrow: 'Wedding & pre-wedding photography · Dubai & Abu Dhabi',
-    h1: 'Wedding & Pre-Wedding Photographer in Dubai',
-    lead: 'Pre-wedding and couple photoshoots at Dubai’s best locations, plus nikah, wedding day and engagement photography and films — by a calm, experienced BreathART team. Couple shoots from AED 499.',
+    h1: 'Wedding Photographer in Dubai · Pre-Wedding & Couple Shoots',
+    lead: 'Wedding day, nikah, mehndi and reception photography and films across the UAE, plus pre-wedding and couple photoshoots at Dubai’s best locations — by a calm, experienced BreathART team. Couple shoots from AED 499, weddings by clear written quote.',
     waMessage: "Hi BreathART! I'd like a quote for a pre-wedding / wedding photoshoot.",
     priceFrom: 499,
     film: { title: 'Our couple films', src: `${W}couple-showreel.mp4`, poster: `${W}couple-showreel-poster.webp` },
@@ -26,7 +26,7 @@ export const pages = {
     introEyebrow: 'Wedding · Pre-wedding · Couple shoots',
     introTitle: 'Your love story, told like a film',
     heroSlides: [
-      { ...img(`${W}breathart-couple-shoot-dubai-waterfront-white-shell.webp`, 'Couple embracing by a white sculpture on the Dubai waterfront, by BreathART'), pos: 'center 60%', mobilePos: '52% center', keyword: 'Wedding & Pre-Wedding Photographer in Dubai', tagline: 'Love, Framed in Light' },
+      { ...img(`${W}breathart-couple-shoot-dubai-waterfront-white-shell.webp`, 'Couple embracing by a white sculpture on the Dubai waterfront, by BreathART'), pos: 'center 60%', mobilePos: '52% center', keyword: 'Wedding Photographer in Dubai', tagline: 'Love, Framed in Light' },
       { ...img(`${W}breathart-pre-wedding-downtown-dubai-bridge-lift.webp`, 'Groom lifting the bride-to-be on a bridge in Downtown Dubai'), mobileOnly: true, mobilePos: 'center 40%', keyword: 'Pre-Wedding Photoshoot in Downtown Dubai', tagline: 'Swept Off Your Feet' },
       { ...img(`${W}breathart-couple-shoot-picnic-guitar.webp`, 'Couple at a romantic picnic with a guitar and fruit basket'), pos: 'center 35%', mobilePos: '38% center', keyword: 'Couple Picnic Photoshoot in Dubai', tagline: 'Effortlessly Yours' },
       { ...img(`${W}breathart-pre-wedding-burj-khalifa-pink-gown.webp`, 'Couple embracing in a flowing pink gown below the Burj Khalifa'), mobileOnly: true, mobilePos: 'center 30%', keyword: 'Pre-Wedding Photoshoot at Burj Khalifa', tagline: 'Moments Above the City' },
@@ -100,6 +100,43 @@ export const pages = {
       ],
       more: { label: 'Read our full pre-wedding photoshoot guide', href: '/blog/pre-wedding-photoshoot-dubai' },
     },
+    guide2: {
+      id: 'wedding-day',
+      eyebrow: 'Wedding photographer Dubai',
+      title: 'Wedding day photography and films in Dubai',
+      lead: 'From a small nikah at home to a full wedding with several events, we plan the coverage with you and send a clear written quote before you book.',
+      blocks: [
+        {
+          title: 'Weddings we photograph',
+          items: [
+            'Nikah and Arab weddings, with respectful, discreet coverage',
+            'Indian, Kerala and Pakistani weddings: mehndi, haldi, wedding and reception',
+            'Church, court and small intimate weddings',
+            'Ladies-only events and bridal preparation with a lady photographer',
+          ],
+        },
+        {
+          title: 'What your coverage can include',
+          items: [
+            'Getting ready, ceremony, couple portraits, family groups and reception',
+            'One or two photographers, so both sides of the family are covered',
+            'Photo and video from one team: highlight film, full video and reels',
+            'Bridal portraits, premium printed albums and frames',
+          ],
+        },
+        {
+          title: 'How a wedding quote works',
+          items: [
+            'Share your date, venue, hours and whether you want photo, video or both',
+            'We reply with a written quote listing exactly what is included',
+            'No hidden charges on the day',
+            'Pay by card or cash, or split with Tabby or Tamara',
+          ],
+        },
+      ],
+      cta: 'Get a wedding quote',
+      more: { label: 'What a wedding photographer in Dubai costs', href: '/blog/wedding-photographer-dubai-cost' },
+    },
     feature: {
       title: 'A calm team that makes couples feel at ease',
       text: 'Most couples are not used to being photographed. We guide every pose, plan the route and timing with you, and work quietly on the wedding day so you and your guests can enjoy it.',
@@ -160,8 +197,11 @@ export const pages = {
     ],
     priceTitle: 'Couple shoots from AED 499, weddings by quote',
     priceText: 'Pre-wedding and couple packages are AED 499, 699 and 1,299. Weddings are quoted on hours, team size and deliverables. Pay by card or cash, or split with Tabby or Tamara.',
-    faqTitle: 'Pre-wedding and wedding questions',
+    faqTitle: 'Wedding, pre-wedding and couple questions',
     faqs: [
+      { q: 'How much does a wedding photographer cost in Dubai?', a: 'Every wedding is different, so BreathART gives a clear written quote based on your hours, the number of photographers and videographers, the events you want covered and any album. Share your date and venue on WhatsApp at +971 52 640 0679 to get your quote.' },
+      { q: 'Do you photograph nikah, mehndi and Indian or Kerala weddings?', a: 'Yes. We cover nikah ceremonies, mehndi and henna nights, haldi, Indian, Kerala and Pakistani weddings, church and court weddings, and receptions across the UAE.' },
+      { q: 'Can we book wedding photography and video together?', a: 'Yes. Photo and video from one BreathART team means one plan and one timeline on the day. You can add a highlight film, a full-length video and reels.' },
       { q: 'How much does a pre-wedding photoshoot cost in Dubai?', a: 'BreathART couple packages start from AED 499 (Essential: 1.5 hours, 1 location, 20 edited photos and unlimited raw photos). Classic is AED 699 with a 3 hour shoot, 30 edited photos and a reel video. Premium is AED 1,299 with a 4–5 hour shoot, 2 locations, 35–40 edited photos, a reel video and a digital album. Travel expenses are not included.' },
       { q: 'What are the best pre-wedding photoshoot locations in Dubai?', a: 'Popular choices are the desert dunes at sunset, Downtown Dubai with the Burj Khalifa, Old Dubai and Al Fahidi, Dubai Marina and JBR beach, and quiet parks. Some locations need a permit, so we help you plan the route.' },
       { q: 'When is the best time for a couple photoshoot in Dubai?', a: 'October to April is the most comfortable season. Book the hour before sunset (golden hour) or early morning for soft light and fewer people.' },

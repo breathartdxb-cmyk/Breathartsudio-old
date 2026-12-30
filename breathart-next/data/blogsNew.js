@@ -1718,7 +1718,7 @@ Message us with your **date, venue, number of hours and whether you want photo, 
  
 A pre-wedding or engagement shoot is a great way to meet your photographer and feel relaxed in front of the camera before the big day. Our couple packages start from **AED 499** — read the [pre-wedding photoshoot guide](/blog/pre-wedding-photoshoot-dubai), browse the [top wedding photography locations in Dubai](/blog/top-wedding-photography-locations-dubai-uae) and see all [packages and offers](/offers).
  
-Ready for a quote? Visit our [wedding photography page](/services/wedding) or message us on WhatsApp at **+971 52 640 0679** with your date and venue.`,
+Ready for a quote? See our [wedding photographer in Dubai](/services/wedding#wedding-day) coverage or message us on WhatsApp at **+971 52 640 0679** with your date and venue.`,
   },
   {
     slug: 'newborn-photoshoot-price-dubai',
