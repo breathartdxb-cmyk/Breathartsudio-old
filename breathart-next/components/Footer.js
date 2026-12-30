@@ -241,7 +241,7 @@ export default function Footer() {
           <p style={{ margin: 0 }}>&copy; {new Date().getFullYear()} BreathART Photography Studio · A BreathART Group company.</p>
           <p style={{ margin: 0 }}>
             Developed by{' '}
-            <a href="https://www.instagram.com/intellex.web" target="_blank" rel="noopener noreferrer">Intellex</a>
+            <a href="https://www.le-markets.com/" target="_blank" rel="noopener">LE Markets</a>
           </p>
         </div>
       </div>
